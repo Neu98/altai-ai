@@ -24,7 +24,10 @@ jobs:
         run: |
           mkdir site
           for file in portal-0{1..5}.zip; do unzip -qn "$file" -d site; done
-          test "$(find site -type f | wc -l)" -eq 813
+          unzip -qo portal-viewer.zip -d site
+          test "$(find site -type f | wc -l)" -eq 912
+          test "$(find site -name '*.pdf' | wc -l)" -eq 172
+          test -s site/assets/pdfjs/pdf.worker.min.mjs
           test -s site/index.html
           test -s site/research-practice.html
           test "$(find site -name practice.json | wc -l)" -eq 102
