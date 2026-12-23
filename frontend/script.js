@@ -274,6 +274,35 @@ function appRoot() {
   return document.querySelector("#app");
 }
 
+const gradeInfo = {
+  5: ["Различать исходные данные и ответ ИИ, замечать ошибки и выбирать способ проверки.",
+      "Программа определила растение по фотографии. Какие признаки листа стоит сверить с определителем, прежде чем записать название?"],
+  6: ["Сравнивать наблюдения из разных источников и объяснять, какие данные подтверждают вывод.",
+      "Телефон показывает точку на карте парка. Выбери два ориентира на плане и проверь, совпадает ли точка с местом наблюдателя."],
+  7: ["Проверять гипотезы с помощью измерений, выбирать сопоставимые опыты и находить ошибки в выводах ИИ.",
+      "На мокрой дорожке тормозной путь самоката оказался длиннее. Выбери из журнала два заезда, по которым можно проверить влияние покрытия. Какие условия должны совпасть?"],
+  8: ["Проверять обещания из рекламы и роликов, оценивать показания приборов и объяснять, для каких условий справедлив вывод.",
+      "В ролике обещают зарядить телефон от лимона и показывают вольтметр. Что доказывает его показание? Каких измерений ещё не хватает?"]
+};
+
+window.addEventListener("click", event => {
+  const button = event.target.closest("[data-grade-info]");
+  const dialog = document.getElementById("grade-info");
+  if (!dialog) return;
+  if (button) {
+    const grade = button.dataset.gradeInfo;
+    const [skills, example] = gradeInfo[grade];
+    dialog.querySelector("h2").textContent = classes[grade].title + " · " + (classes[grade].hours === 17 ? "17 часов" : "34 часа");
+    dialog.querySelector("[data-skills]").textContent = skills;
+    dialog.querySelector("[data-example]").textContent = example;
+    dialog.style.setProperty("--grade-accent", classColors[grade]);
+    dialog.showModal();
+  } else if (event.target === dialog) {
+    const r = dialog.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+  }
+});
+
 function renderHome() {
   appRoot().innerHTML = `
     <div class="page">
@@ -287,24 +316,35 @@ function renderHome() {
             <a class="btn ghost" href="#documents">Документы курса</a>
           </div>
         </div>
-        <aside class="hero-aside" aria-label="Ключевые параметры курса">
-          <div class="quick-card">
-            <span class="icon">5</span>
-            <div><strong>5 класс: 17 часов</strong><span>ИИ в повседневной жизни, данные и проверка результата</span></div>
-          </div>
-          <div class="quick-card">
-            <span class="icon">6</span>
-            <div><strong>6 класс: 17 часов</strong><span>наблюдения, источники, сравнение и самостоятельный вывод</span></div>
-          </div>
-          <div class="quick-card">
-            <span class="icon">7</span>
-            <div><strong>7 класс: 34 часа</strong><span>гипотезы, качество данных и проверка результата</span></div>
-          </div>
-          <div class="quick-card">
-            <span class="icon">8</span>
-            <div><strong>8 класс: 34 часа</strong><span>доказательства, решения и критическая оценка</span></div>
-          </div>
+        <aside class="hero-aside" aria-label="Справки о курсе по классам">
+          <button type="button" class="quick-card" data-grade-info="5" aria-haspopup="dialog" aria-controls="grade-info">
+            <span class="icon" aria-hidden="true">5</span>
+            <span><strong>5 класс: 17 часов</strong><span>ИИ в повседневной жизни, данные и проверка результата</span></span>
+          </button>
+          <button type="button" class="quick-card" data-grade-info="6" aria-haspopup="dialog" aria-controls="grade-info">
+            <span class="icon" aria-hidden="true">6</span>
+            <span><strong>6 класс: 17 часов</strong><span>наблюдения, источники, сравнение и самостоятельный вывод</span></span>
+          </button>
+          <button type="button" class="quick-card" data-grade-info="7" aria-haspopup="dialog" aria-controls="grade-info">
+            <span class="icon" aria-hidden="true">7</span>
+            <span><strong>7 класс: 34 часа</strong><span>гипотезы, качество данных и проверка результата</span></span>
+          </button>
+          <button type="button" class="quick-card" data-grade-info="8" aria-haspopup="dialog" aria-controls="grade-info">
+            <span class="icon" aria-hidden="true">8</span>
+            <span><strong>8 класс: 34 часа</strong><span>доказательства, решения и критическая оценка</span></span>
+          </button>
         </aside>
+        <dialog id="grade-info" aria-labelledby="grade-info-title">
+          <header>
+            <h2 id="grade-info-title"></h2>
+            <form method="dialog"><button autofocus aria-label="Закрыть справку" type="submit">×</button></form>
+          </header>
+          <div class="info-body">
+            <h3>Чему научатся школьники</h3>
+            <p data-skills></p>
+            <section><h3>Пример задания</h3><p data-example></p></section>
+          </div>
+        </dialog>
       </section>
 
       <section class="section class-picker" id="classes">
@@ -335,11 +375,11 @@ function renderHome() {
       </section>
 
       <section class="section" id="about-course">
-        <div class="section-head"><h2>О курсе</h2></div>
+        <div class="section-head"><h2>О федеральной программе</h2></div>
         <div class="course-overview">
           <div>
             <h3>Федеральная программа «Искусственный интеллект»</h3>
-            <p>Программа внеурочной деятельности рассчитана на пять лет. В Алтайском крае её апробацию курирует АИЦТиОКО им. О. Р. Львова.</p>
+            <p>Федеральная программа охватывает 5–9 классы. Курс «Естественные науки и ИИ» включает занятия для 5–8 классов. Апробацию федеральной программы в Алтайском крае курирует АИЦТиОКО им. О. Р. Львова.</p>
           </div>
           <ul><li><b>5–9</b> классы</li><li><b>136</b> часов</li><li><b>27</b> модулей</li></ul>
         </div>
@@ -352,7 +392,7 @@ function renderHome() {
       <section class="section" id="documents">
         <div class="section-head"><h2>Документы курса</h2></div>
         <div class="materials-grid">
-          ${materialGroup("Рабочая программа", [{name:"Искусственный интеллект",description:"Внеурочная деятельность для 5–9 классов · 2024",type:"PDF",href:"assets/course/program.pdf"}])}
+          ${materialGroup("Федеральная рабочая программа", [{name:"Искусственный интеллект",description:"Внеурочная деятельность для 5–9 классов · 2024",type:"PDF",href:"assets/course/program.pdf"}])}
           ${materialGroup("Методические рекомендации", [{name:"Основы искусственного интеллекта",description:"Для уроков информатики и внеурочных занятий · 2025",type:"PDF",href:"assets/course/method.pdf"}])}
         </div>
       </section>
