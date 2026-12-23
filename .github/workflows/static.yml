@@ -26,8 +26,8 @@ jobs:
           cat bundle.??? > "$RUNNER_TEMP/portal.zip"
           echo "d066358daccd2ac81956b3212b671dc8f5c9053d6266ceeff25aac9c743bbeb0  $RUNNER_TEMP/portal.zip" | sha256sum -c -
           unzip -q "$RUNNER_TEMP/portal.zip" -d site
-          cp frontend/index.html frontend/script.js frontend/brand.css site/
-          test "$(find site -type f | wc -l)" -eq 1189
+          cp -a frontend/. site/
+          test "$(find site -type f | wc -l)" -eq 1191
           test "$(find site -name '*.pdf' | wc -l)" -eq 310
           test -s site/assets/course/program.pdf
           test -s site/assets/course/method.pdf
@@ -36,6 +36,7 @@ jobs:
           test -s site/index.html
           test -s site/research-practice.html
           test "$(find site -name practice.json | wc -l)" -eq 102
+          node tests/verify-portal.cjs site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

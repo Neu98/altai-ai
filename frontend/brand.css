@@ -1,6 +1,6 @@
 /* Approved Trajectory 2030 identity. Shared by the portal and lesson game. */
-@font-face { font-family: Manrope; src: url('assets/brand/Manrope.ttf') format('truetype'); font-weight: 200 800; font-display: swap; }
-@font-face { font-family: Unbounded; src: url('assets/brand/Unbounded.ttf') format('truetype'); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: Manrope; src: url('assets/brand/Manrope.woff2') format('woff2'), url('assets/brand/Manrope.ttf') format('truetype'); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: Unbounded; src: url('assets/brand/Unbounded.woff2') format('woff2'), url('assets/brand/Unbounded.ttf') format('truetype'); font-weight: 200 900; font-display: swap; }
 :root {
   --ink: #0e0e12; --blue: #7048e8; --cyan: #7048e8; --pink: #f13cb6;
   --lime: #d7f044; --green: #d7f044; --amber: #ff6257; --purple: #7048e8;
@@ -322,4 +322,17 @@ html:has(#grade-info[open]) { overflow:hidden; }
 #grade-info section { margin-top:20px; padding:16px; border-radius:14px; background:#f6f3ff; }
 #grade-info section h3 { color:#5532b5; }
 
+/* Keep the approved accent colours; use dark type on coral and pink for legibility. */
+.class-choice-card[href="#class-6"],
+.class-choice-card[href="#class-7"] { color: var(--ink); }
+.lesson-card .lesson-title { font-size: 15px; line-height: 1.4; font-weight: 650; color: var(--ink); margin-bottom: 8px; overflow-wrap: anywhere; }
+.lesson-card .lesson-cover-art.has-image { background: var(--soft); }
+.hero-aside .quick-card, .material-download { touch-action: manipulation; }
+
 #grade-info .grade-link { display:flex; width:100%; margin-top:20px; justify-content:center; color:#fff; }
+
+.lesson-card:not(.cover-missing) .lesson-title {
+  position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;
+}
+.lesson-card.cover-missing .lesson-cover-art { display:none; }
+.lesson-card .lesson-cover-art.has-image { height:auto; }

@@ -468,16 +468,16 @@ function hasLessonMaterials(lesson) {
   );
 }
 
-function renderLessonCard(lesson) {
+function renderLessonCard(lesson, index) {
   const available = hasLessonMaterials(lesson);
   const numberLabel = `Занятие ${String(lesson.number).padStart(2, "0")}`;
-  const title = `${numberLabel}. ${lesson.name}`;
+  const title = lesson.name.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
   return `
     <a class="lesson-card ${available ? "is-available" : "is-development"}" href="#lesson-${lesson.grade}-${lesson.number}">
-      <img class="lesson-cover-art has-image" src="${lesson.cover}"
-           alt="${title.replaceAll('&', '&amp;').replaceAll('"', '&quot;')}" />
+      <img class="lesson-cover-art has-image" src="${lesson.cover}" width="1600" height="900" decoding="async" loading="${index < 4 ? "eager" : "lazy"}" alt="" />
       <span class="lesson-card-body">
-        <span class="lesson-num" aria-hidden="true">${numberLabel}</span>
+        <span class="lesson-num">${numberLabel}</span>
+        <strong class="lesson-title">${title}</strong>
         <p>${lesson.theme}</p>
         <span class="lesson-status ${available ? "lesson-start" : ""}">${available ? "Начать урок" : "В разработке"}</span>
       </span>
@@ -765,5 +765,10 @@ function route() {
   }
 }
 
+// Keep the title accessible, and display it if the illustrated banner fails.
+window.addEventListener("error", event => {
+  const img = event.target;
+  if (img.matches?.("img.lesson-cover-art")) img.closest(".lesson-card")?.classList.add("cover-missing");
+}, true);
 window.addEventListener("hashchange", route);
 route();
