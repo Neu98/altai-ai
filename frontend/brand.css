@@ -336,3 +336,18 @@ html:has(#grade-info[open]) { overflow:hidden; }
 }
 .lesson-card.cover-missing .lesson-cover-art { display:none; }
 .lesson-card .lesson-cover-art.has-image { height:auto; }
+
+.class-choice-card:is([href="#class-6"],[href="#class-7"]) :is(.grade,.grade span,h3) {
+  color: #fff;
+  text-shadow: 0 1px 2px #4511334d;
+}
+.class-choice-card:is([href="#class-6"],[href="#class-7"]) .grade span {font-weight:700;font-size:19px}
+.class-choice-card:is([href="#class-6"],[href="#class-7"]) h3 {font-weight:750}
+.practice-question .frame-picks {display:flex; flex-wrap:wrap; gap:8px; max-width:32rem}
+.practice-question .frame-picks label {flex:1 1 5.5rem; justify-content:center; align-items:center; margin:0; gap:6px; min-height:46px; padding:8px 4px; font-size:clamp(13px,3.8vw,16px)}
+.frame-picks input {margin:0}
+.frame-picks label:has(input:checked):not(.answer-correct,.answer-incorrect) {border-color:var(--blue); background:#f3efff}
+@media(max-width:370px) {
+  .practice-question .frame-picks {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+  .practice-question .frame-picks label {flex-direction:column;gap:4px;padding:6px 1px}
+}

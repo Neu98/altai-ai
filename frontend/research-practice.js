@@ -13,7 +13,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=practice-svg-1');
+  const response = await fetch(base + 'practice.json?v=live-text-2');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
@@ -261,6 +261,7 @@ async function start() {
             ${question.id === 'reflection' ? '' : `<legend>${escapeText(question.title)}</legend>`}
             ${question.id === 'reflection' ? `<div class="reflection-prompts">${(question.prompts || ['Теперь я могу объяснить…', 'Мне ещё нужно разобраться…']).map(text => `<p>${escapeText(text)}</p>`).join('')}</div>` : ''}
             ${question.options ? question.options.map((option, i) => `<label><input type="radio" name="${question.id}" value="${i}" required ${String(answers[question.id]) === String(i) ? 'checked' : ''}><span>${escapeText(option)}</span></label>`).join('')
+              : question.frameNumbers ? `<div class="frame-picks">${question.frameNumbers.map(num => `<label><input type="radio" name="${question.id}" value="${num}" required ${String(answers[question.id]).trim() === num ? 'checked' : ''}><span>Кадр ${num}</span></label>`).join('')}</div>`
               : question.mode === 'date' ? `<input class="short-answer" type="date" name="${question.id}" aria-label="${escapeText(question.title)}" value="${escapeText(answers[question.id] || '')}" required>`
               : question.mode === 'short' ? `<input class="short-answer" type="text" name="${question.id}" aria-label="${escapeText(question.title)}" value="${escapeText(answers[question.id] === 'Устное обсуждение' ? '' : answers[question.id] || '')}" autocomplete="off" required maxlength="100">`
               : question.mode === 'write' ? `${question.hint ? `<p class="write-hint" id="hint-${question.id}">${escapeText(question.hint)}</p>` : ''}
@@ -287,7 +288,7 @@ async function start() {
           if (isMissing(question, value)) continue;
           const correct = isCorrect(question, value, expected);
           const field = root.querySelector('[data-question="' + question.id + '"]');
-          const selected = question.mode === 'short'
+          const selected = question.mode === 'short' && !question.frameNumbers
             ? field.querySelector('.short-answer')
             : field.querySelector('input:checked')?.closest('label');
           if (!selected) continue;
@@ -298,7 +299,7 @@ async function start() {
           note.className = 'answer-error';
           note.textContent = (question.explanation || 'Этот ответ не соответствует условию задания.') +
             ' Правильный ответ: ' + correctLabel(question, expected) + '.';
-          selected.insertAdjacentElement('afterend', note);
+          (question.frameNumbers ? field.querySelector('.frame-picks') : selected).insertAdjacentElement('afterend', note);
         }
       }
       root.querySelector('#draft-conclusion')?.addEventListener('input', event => {

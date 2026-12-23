@@ -395,8 +395,8 @@ function renderHome() {
       <section class="section" id="documents">
         <div class="section-head"><h2>Документы курса</h2></div>
         <div class="materials-grid">
-          ${materialGroup("Федеральная рабочая программа", [{name:"Искусственный интеллект",description:"Внеурочная деятельность для 5–9 классов · 2024",type:"PDF",href:"assets/course/program.pdf"}])}
-          ${materialGroup("Методические рекомендации", [{name:"Основы искусственного интеллекта",description:"Для уроков информатики и внеурочных занятий · 2025",type:"PDF",href:"assets/course/method.pdf"}])}
+          ${materialGroup("Федеральная рабочая программа", [{name:"Искусственный интеллект",description:"Внеурочная деятельность для 5–9 классов",type:"PDF",href:"assets/course/program.pdf"}])}
+          ${materialGroup("Методические рекомендации", [{name:"Основы искусственного интеллекта",description:"Для уроков информатики и внеурочных занятий",type:"PDF",href:"assets/course/method.pdf"}])}
         </div>
       </section>
     </div>
