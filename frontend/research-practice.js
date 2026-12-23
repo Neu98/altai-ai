@@ -13,7 +13,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=live-text-2');
+  const response = await fetch(base + 'practice.json?v=practice-picks-1');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
@@ -76,9 +76,26 @@ async function start() {
     return course.steps.map(step => step.variants?.[route] || step);
   }
 
+  function pickLabel(q, value) {
+    const i = q?.picks?.indexOf(String(value)) ?? -1;
+    if (i < 0) return value;
+    return q.pickLabels?.[i] ?? (q.pickPrefix || '') + value + (q.pickSuffix || '');
+  }
+
+  function picksHtml(q, saved = '') {
+    const multi = Boolean(q.pickCount);
+    const values = multi ? (saved.match(/\d+/g) || []) : [saved];
+    const legacy = saved && saved !== 'Устное обсуждение' && !multi && !q.picks.includes(saved);
+    const items = legacy ? [...q.picks, saved] : q.picks;
+    return `<div class="value-picks${multi ? ' multi-picks' : ''}">
+      ${multi ? `<input type="hidden" name="${q.id}" value="${escapeText(saved)}">` : ''}
+      ${items.map(v => `<label><input ${multi ? 'type="checkbox"' : `type="radio" name="${q.id}" required`} value="${escapeText(v)}" ${values.includes(v) ? 'checked' : ''}><span>${escapeText(pickLabel(q,v))}</span></label>`).join('')}
+    </div>`;
+  }
+
   function label(id, value) {
     const question = activeSteps().flatMap(step => step.questions).find(item => item.id === id);
-    return question?.options ? question.options[Number(value)] ?? value : value;
+    return question?.options ? question.options[Number(value)] ?? value : pickLabel(question, value);
   }
 
   function recordsHtml(ids) {
@@ -97,11 +114,12 @@ async function start() {
 
   function correctLabel(question, expected) {
     if (grade === 6 && question.acceptedOptions) return question.acceptedOptions.map(i => question.options[i]).join(' или ');
-    return question.options ? question.options[Number(expected)] : expected;
+    return question.options ? question.options[Number(expected)] : pickLabel(question, expected);
   }
 
   function expectedAnswer(question) {
     const saved = recorded(question.id);
+    if (question.previouslyWritten && !question.picks.includes(saved)) return null;
     if (isMissing(question, saved)) return null;
     if (question.mode === 'short' && saved === 'Устное обсуждение') return null;
     if (question.options && saved !== '' && !/^\d+$/.test(saved)) return null;
@@ -261,9 +279,10 @@ async function start() {
             ${question.id === 'reflection' ? '' : `<legend>${escapeText(question.title)}</legend>`}
             ${question.id === 'reflection' ? `<div class="reflection-prompts">${(question.prompts || ['Теперь я могу объяснить…', 'Мне ещё нужно разобраться…']).map(text => `<p>${escapeText(text)}</p>`).join('')}</div>` : ''}
             ${question.options ? question.options.map((option, i) => `<label><input type="radio" name="${question.id}" value="${i}" required ${String(answers[question.id]) === String(i) ? 'checked' : ''}><span>${escapeText(option)}</span></label>`).join('')
+              : question.picks ? picksHtml(question, answers[question.id])
               : question.frameNumbers ? `<div class="frame-picks">${question.frameNumbers.map(num => `<label><input type="radio" name="${question.id}" value="${num}" required ${String(answers[question.id]).trim() === num ? 'checked' : ''}><span>Кадр ${num}</span></label>`).join('')}</div>`
               : question.mode === 'date' ? `<input class="short-answer" type="date" name="${question.id}" aria-label="${escapeText(question.title)}" value="${escapeText(answers[question.id] || '')}" required>`
-              : question.mode === 'short' ? `<input class="short-answer" type="text" name="${question.id}" aria-label="${escapeText(question.title)}" value="${escapeText(answers[question.id] === 'Устное обсуждение' ? '' : answers[question.id] || '')}" autocomplete="off" required maxlength="100">`
+              : question.mode === 'short' ? `<input class="short-answer" type="text" name="${question.id}" aria-label="${escapeText(question.title)}" value="${escapeText(answers[question.id] === 'Устное обсуждение' ? '' : answers[question.id] || '')}" placeholder="${escapeText(question.inputHint || (question.match === 'quantity' ? 'Введите число' : ''))}" autocomplete="off" required maxlength="100">`
               : question.mode === 'write' ? `${question.hint ? `<p class="write-hint" id="hint-${question.id}">${escapeText(question.hint)}</p>` : ''}
                 <textarea class="written-answer" name="${question.id}" aria-label="${escapeText(question.title)}" ${question.hint ? `aria-describedby="hint-${question.id}"` : ''} ${question.optional ? '' : 'required'} maxlength="1200">${escapeText(answers[question.id] || '')}</textarea>`
               : ''}
@@ -288,7 +307,8 @@ async function start() {
           if (isMissing(question, value)) continue;
           const correct = isCorrect(question, value, expected);
           const field = root.querySelector('[data-question="' + question.id + '"]');
-          const selected = question.mode === 'short' && !question.frameNumbers
+          const selected = question.pickCount ? field.querySelector('.multi-picks')
+            : question.mode === 'short' && !question.frameNumbers && !question.picks
             ? field.querySelector('.short-answer')
             : field.querySelector('input:checked')?.closest('label');
           if (!selected) continue;
@@ -298,8 +318,8 @@ async function start() {
           const note = document.createElement('p');
           note.className = 'answer-error';
           note.textContent = (question.explanation || 'Этот ответ не соответствует условию задания.') +
-            ' Правильный ответ: ' + correctLabel(question, expected) + '.';
-          (question.frameNumbers ? field.querySelector('.frame-picks') : selected).insertAdjacentElement('afterend', note);
+            (question.pickCount ? ' Один из верных вариантов — ' : ' Правильный ответ: ') + correctLabel(question, expected) + '.';
+          (question.picks ? field.querySelector('.value-picks') : question.frameNumbers ? field.querySelector('.frame-picks') : selected).insertAdjacentElement('afterend', note);
         }
       }
       root.querySelector('#draft-conclusion')?.addEventListener('input', event => {
@@ -321,7 +341,13 @@ async function start() {
         root.querySelector('#frames-resume')?.addEventListener('click', () => updateFrame(frameView.index, false, '#frame-next'));
       }
       const form = root.querySelector('#answers');
-      form.addEventListener('input', () => {
+      form.addEventListener('input', event => {
+        const group = event?.target?.closest?.('.multi-picks');
+        if (group) {
+          const checked = [...group.querySelectorAll('input:checked')];
+          group.querySelector('input[type=hidden]').value = checked.map(el => el.value).join(', ');
+          root.querySelector('#feedback').textContent = '';
+        }
         if (state.records[state.index] && !pendingInput) return;
         state.drafts[state.index] = Object.fromEntries(new FormData(form));
         persist();
@@ -331,6 +357,12 @@ async function start() {
         if (state.records[state.index] && !pendingInput) return;
         if (beforeAI) return;
         const answers = { ...(record?.answers || {}), ...Object.fromEntries(new FormData(form)) };
+        for (const q of step.questions) {
+          if (q.pickCount && form.elements && answers[q.id]?.split(', ').length !== q.pickCount) {
+            root.querySelector('#feedback').textContent = `Выбери ровно ${q.pickCount} примера.`;
+            return;
+          }
+        }
         if (step.questions.some(q => isAnsweredQuestion(q) && !q.optional && !answers[q.id]?.trim())) {
           root.querySelector('#feedback').textContent = 'Заполни ответ перед проверкой.';
           return;
@@ -400,9 +432,9 @@ async function start() {
         for (const id of step.reviewPrevious) {
           const old = state.records.find(r => id in r.answers);
           const q = steps.flatMap(s => s.questions).find(item => item.id === id);
-          if (!old || isCorrect(q, old.answers[id], q.answer)) continue;
+          if (!old || expectedAnswer(q) === null || isCorrect(q, old.answers[id], q.answer)) continue;
           const review = root.querySelector('.practice-record--review');
-          const html = q.options ? `<select name="value" required><option value="">Выбери вариант</option>${q.options.map((o,i) => `<option value="${i}">${escapeText(o)}</option>`).join('')}</select>` : '<input type="text" name="value" maxlength="100" required>';
+          const html = q.picks ? `<select name="value" required><option value="">Выбери вариант</option>${q.picks.map(v => `<option value="${escapeText(v)}">${escapeText(pickLabel(q,v))}</option>`).join('')}</select>` : q.options ? `<select name="value" required><option value="">Выбери вариант</option>${q.options.map((o,i) => `<option value="${i}">${escapeText(o)}</option>`).join('')}</select>` : '<input type="text" name="value" maxlength="100" required>';
           review.insertAdjacentHTML('beforeend', `<form class="review-fix"><label>${escapeText(q.title)} ${html}</label><button type="submit" class="secondary">Исправить</button></form>`);
           review.lastElementChild.onsubmit = event => {
             event.preventDefault();

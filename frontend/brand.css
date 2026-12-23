@@ -351,3 +351,11 @@ html:has(#grade-info[open]) { overflow:hidden; }
   .practice-question .frame-picks {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
   .practice-question .frame-picks label {flex-direction:column;gap:4px;padding:6px 1px}
 }
+
+.practice-question .value-picks {display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.practice-question .value-picks label {display:flex;align-items:center;gap:8px;margin:0;min-height:44px;min-width:0;padding:9px 14px;overflow-wrap:anywhere}
+.value-picks input {margin:0;flex:none;accent-color:var(--blue)}
+.value-picks label:has(input:checked):not(.answer-correct,.answer-incorrect) {border-color:var(--blue);background:#f3efff}
+.value-picks label:has(input:focus-visible) {outline:2px solid var(--blue);outline-offset:2px}
+.multi-picks:is(.answer-correct,.answer-incorrect) {padding:8px;border-radius:12px}
+.multi-picks:is(.answer-correct,.answer-incorrect) label:has(input:checked) {background:inherit;color:inherit;border:2px solid currentColor}
