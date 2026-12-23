@@ -686,7 +686,7 @@ function materialCard(item) {
   const icon = item.type || (disabled ? "..." : item.name[0]);
   const preview = item.href?.replace(/\.docx$/i, ".pdf");
   const name = item.name.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
-  const scenario = preview?.endsWith("/scenario.pdf");
+  const openPdf = preview?.endsWith(".pdf") && !preview.endsWith("/presentation.pdf");
   const download = item.href?.replace(/^assets\/lessons\/(\d+)\/(\d+)\//, "$1-класс-$2-");
   return `
     <div class="material-card ${disabled ? "is-disabled-card" : "material-file"}">
@@ -695,7 +695,7 @@ function materialCard(item) {
       ${disabled
         ? `<span class="btn ghost is-disabled">${item.status || "В разработке"}</span>`
         : `<div class="material-actions">
-            <a class="btn ghost material-open" href="${preview}" target="_blank" rel="noopener" ${scenario ? 'title="Открыть PDF в новой вкладке"' : 'aria-haspopup="dialog"'} aria-label="Открыть — ${name}">Открыть${scenario ? " PDF" : ""}</a>
+            <a class="btn ghost material-open" href="${preview}" target="_blank" rel="noopener" ${openPdf ? 'title="Открыть PDF в новой вкладке"' : 'aria-haspopup="dialog"'} aria-label="Открыть — ${name}">Открыть${openPdf ? " PDF" : ""}</a>
             <a class="material-download" href="${item.href}" download="${download}" title="Скачать ${icon}" aria-label="Скачать ${icon} — ${name}">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>
