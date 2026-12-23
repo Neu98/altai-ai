@@ -27,6 +27,12 @@ jobs:
           echo "d066358daccd2ac81956b3212b671dc8f5c9053d6266ceeff25aac9c743bbeb0  $RUNNER_TEMP/portal.zip" | sha256sum -c -
           unzip -q "$RUNNER_TEMP/portal.zip" -d site
           cp -a frontend/. site/
+          echo "0ba48c16349a94b9e4a78d9ef80f046eb6a97250a774a4f35dc190616c039fb6  diagrams.zip" | sha256sum -c -
+          unzip -qo diagrams.zip -d site
+          for art in site/assets/lessons/{6,7,8}/*/*.svg; do
+            if [[ "$art" != */motif.svg ]]; then rm -f "${art%.svg}.png"; fi
+          done
+          test "$(find site/assets/lessons/{6,7,8} -name '*.svg' | wc -l)" -eq 324
           test "$(find site -type f | wc -l)" -eq 1191
           test "$(find site -name '*.pdf' | wc -l)" -eq 310
           test -s site/assets/course/program.pdf

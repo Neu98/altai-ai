@@ -13,7 +13,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=approved-678-v1');
+  const response = await fetch(base + 'practice.json?v=practice-svg-1');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
