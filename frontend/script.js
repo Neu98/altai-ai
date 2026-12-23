@@ -296,7 +296,9 @@ window.addEventListener("click", event => {
     dialog.querySelector("[data-skills]").textContent = skills;
     dialog.querySelector("[data-example]").textContent = example;
     dialog.style.setProperty("--grade-accent", classColors[grade]);
+    dialog.querySelector(".grade-link").href = "#class-" + grade;
     dialog.showModal();
+    dialog.scrollTop = 0;
   } else if (event.target === dialog) {
     const r = dialog.getBoundingClientRect();
     if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close();
@@ -343,6 +345,7 @@ function renderHome() {
             <h3>Чему научатся школьники</h3>
             <p data-skills></p>
             <section><h3>Пример задания</h3><p data-example></p></section>
+            <a class="btn primary grade-link" href="#classes">Перейти к занятиям</a>
           </div>
         </dialog>
       </section>
