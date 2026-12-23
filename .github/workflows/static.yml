@@ -23,11 +23,14 @@ jobs:
       - name: Assemble site
         run: |
           mkdir site
-          for file in portal-0{1..5}.zip; do unzip -qn "$file" -d site; done
-          unzip -qo portal-viewer.zip -d site
-          cp viewer/script.js viewer/index.html viewer/materials.css viewer/materials.js site/
-          test "$(find site -type f | wc -l)" -eq 912
-          test "$(find site -name '*.pdf' | wc -l)" -eq 172
+          cat bundle.??? > "$RUNNER_TEMP/portal.zip"
+          echo "d066358daccd2ac81956b3212b671dc8f5c9053d6266ceeff25aac9c743bbeb0  $RUNNER_TEMP/portal.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/portal.zip" -d site
+          test "$(find site -type f | wc -l)" -eq 1189
+          test "$(find site -name '*.pdf' | wc -l)" -eq 310
+          test -s site/assets/course/program.pdf
+          test -s site/assets/course/method.pdf
+          test -s site/assets/lessons/5/11/handout-2.pdf
           test -s site/assets/pdfjs/pdf.worker.min.mjs
           test -s site/index.html
           test -s site/research-practice.html
