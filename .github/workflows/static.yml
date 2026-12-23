@@ -25,7 +25,7 @@ jobs:
           mkdir site
           for file in portal-0{1..5}.zip; do unzip -qn "$file" -d site; done
           unzip -qo portal-viewer.zip -d site
-          cp viewer/index.html viewer/materials.css viewer/materials.js site/
+          cp viewer/script.js viewer/index.html viewer/materials.css viewer/materials.js site/
           test "$(find site -type f | wc -l)" -eq 912
           test "$(find site -name '*.pdf' | wc -l)" -eq 172
           test -s site/assets/pdfjs/pdf.worker.min.mjs

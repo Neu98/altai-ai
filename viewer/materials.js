@@ -5,7 +5,7 @@
   const button = (key, label, path) => `<button type="button" data-action="${key}" aria-label="${label}" title="${label}">${icon(path)}</button>`;
 
   document.addEventListener("click", event => {
-    const link = event.target.closest("a.material-open");
+    const link = event.target.closest('a.material-open[aria-haspopup="dialog"]');
     if (!link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey ||
         event.altKey || event.shiftKey || !window.HTMLDialogElement || !window.ResizeObserver) return;
     event.preventDefault();
