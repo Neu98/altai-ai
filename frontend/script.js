@@ -397,7 +397,7 @@ function renderClassPage(grade) {
             ${data.topics.map((topic) => `<span>${topic}</span>`).join("")}
           </div>
         </div>
-        ${isGradeReady ? `<a class="btn primary" style="background:${classColors[grade]};border-color:${classColors[grade]}" href="#lesson-${grade}-1">Перейти к занятиям</a>` : `<span class="btn ghost is-disabled">Материалы в разработке</span>`}
+        ${isGradeReady ? `<a class="btn primary grade-action grade-action-${grade}" href="#lesson-${grade}-1">Перейти к занятиям</a>` : `<span class="btn ghost is-disabled">Материалы в разработке</span>`}
       </section>
 
       <section class="section">
@@ -610,7 +610,7 @@ function renderLessonPage(grade, number) {
 
       <section class="section pager">
         <a class="btn ghost" href="#class-${grade}">К списку занятий</a>
-        <a class="btn primary" style="background:${classColors[grade]};border-color:${classColors[grade]}" href="#lesson-${grade}-2">Следующее занятие</a>
+        <a class="btn primary grade-action grade-action-${grade}" href="#lesson-${grade}-2">Следующее занятие</a>
       </section>
 
     </div>
