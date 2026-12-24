@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Указываю предел массы посылки",
+        "Объясняю, входит ли граница в тариф",
+        "Учитываю возможное отклонение весов"
+      ]
     },
     {
       "screen": 2,
@@ -133,7 +138,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число представляет серию</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Подойдёт ли тариф для посылки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure></details>",
-      "slide": "7"
+      "slide": "7",
+      "reviewPoints": [
+        "Передаю три показания и отклонение",
+        "Уточняю смысл лимита 1 000 г",
+        "Прошу сравнить с ним весь интервал"
+      ]
     },
     {
       "screen": 7,
@@ -156,7 +166,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «Среднее — 995 г. По заданному отклонению интервал от 985 до 1 005 г. Он пересекает лимит 1 000 г, поэтому нужно более точное взвешивание».</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Три результата сравнения</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение интервала</th><th scope=\"col\">Решение</th></tr></thead><tbody><tr><td>Верхняя граница не выше лимита</td><td>Тариф подходит.</td></tr><tr><td>Нижняя граница выше лимита</td><td>Масса превышает лимит.</td></tr><tr><td>В интервале есть допустимые значения и значения выше лимита</td><td>Нужно уточнить измерение.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое число представляет серию</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Подойдёт ли тариф для посылки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Проверяю среднее трёх взвешиваний",
+        "Нахожу обе границы массы",
+        "Объясняю, гарантирован ли тариф"
+      ]
     },
     {
       "screen": 8,
@@ -245,7 +260,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Пересчитываю среднее для другой коробки",
+        "Учитываю отклонение в 5 г",
+        "Проверяю, допускается ли ровно 800 г"
+      ]
     },
     {
       "screen": 10,

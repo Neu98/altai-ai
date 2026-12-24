@@ -1,0 +1,265 @@
+{
+  "grade": 7,
+  "lesson": 27,
+  "title": "Какой быстрее справится с работой?",
+  "theme": "Работа, время и мощность",
+  "summary": "Какими должны быть условия испытания?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_27_7_klass.docx",
+    "sha256": "fedca3b4cc927a61892bf67ccc4eb2fac0a19d7a529090e068db57516e5ac895",
+    "materials": {
+      "handout-1.pdf": "e7ee5ca5ae3e0f69a42baf30b50f1a43a59d65b15869cc9855d8adf507f2cbde",
+      "scenario.pdf": "85c6be7b02c18b89fcda4a2ccc308568821c8907c343ee1e8293cb9b29935f96",
+      "presentation.pdf": "cee67291ff2c46edfd45afd539037276eae5836436019c497c16b7eb968651f5",
+      "handout-1.docx": "ae859175aaa4dc48917ff9f26dbd35eb55585a0c61ce5ac1525d1cfdbcabb463",
+      "presentation.pptx": "723e29a683a875248ff9b586a8ba0059cb3ead9ade6413a419037ceba0a4913a",
+      "scenario.docx": "fedca3b4cc927a61892bf67ccc4eb2fac0a19d7a529090e068db57516e5ac895"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Какими должны быть условия испытания?",
+      "body": "<p>В пункте выдачи выбирают подъёмник, который быстрее поднимет коробку на полку. Для сравнения А и Б установили одинаковый вес коробки и высоту полки над площадкой. Что будем измерять?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-1-1.svg\" alt=\"Схема к заданию «Какими должны быть условия испытания?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что сравнить при одинаковом весе и высоте?",
+          "explanation": "При общей задаче быстрее тот, кто потратит меньше времени.",
+          "reviewLabel": "Что сравнить при одинаковом весе и высоте?",
+          "options": [
+            "Время подъёма",
+            "Вес коробки",
+            "Высоту полки"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Какую работу выполняют подъёмники?",
+      "body": "<p>Для вычисления полезной работы при вертикальном подъёме умножьте вес груза в ньютонах на высоту подъёма в метрах. Результат запишите в джоулях.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Полезная работа при подъёме груза 200 Н на 1,5 м, Дж",
+          "explanation": "Умножь 200 Н на 1,5 м.",
+          "reviewLabel": "Полезная работа при подъёме груза 200 Н на 1,5 м, Дж",
+          "mode": "short",
+          "answer": "300",
+          "accepted": [
+            "300"
+          ],
+          "match": "quantity",
+          "unit": "Дж"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Кто раньше достиг заданной высоты?",
+      "body": "<p>Считайте с общей шкалы время, за которое каждый подъёмник поднял коробку до полки. У обоих отсчёт начинается в момент начала подъёма.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-3-2.svg\" alt=\"Схема к заданию «Кто раньше достиг заданной высоты?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "На сколько секунд различается время подъёма?",
+          "explanation": "Сравни отметки 10 и 15 с.",
+          "reviewLabel": "На сколько секунд различается время подъёма?",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как найти работу в среднем за секунду?",
+      "body": "<p>Чтобы вычислить среднюю полезную мощность, разделите полезную работу на время подъёма в секундах. Один ватт равен одному джоулю за секунду (1 Вт = 1 Дж/с).</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какова мощность подъёмника Б?",
+      "body": "<p>Вычислите для Б полезную работу и среднюю полезную мощность. Запишите рядом с каждым числом его единицу.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Вес, Н</th><th scope=\"col\">Высота, м</th><th scope=\"col\">Время, с</th></tr></thead><tbody><tr><td>А</td><td>200</td><td>1,5</td><td>10</td></tr><tr><td>Б</td><td>200</td><td>1,5</td><td>15</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Средняя полезная мощность Б, Вт",
+          "explanation": "Раздели 300 Дж на 15 с.",
+          "reviewLabel": "Средняя полезная мощность Б, Вт",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": "Вт"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Кто раньше достиг заданной высоты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-3-2.svg\" alt=\"Схема к заданию «Кто раньше достиг заданной высоты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какими должны быть условия испытания?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-1-1.svg\" alt=\"Схема к заданию «Какими должны быть условия испытания?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Какой подъёмник выбрать для этих коробок?",
+      "body": "<p>Сотрудникам важно, чтобы одна коробка быстрее достигла полки. Назовите подъёмник, который подходит для этой задачи. Обоснуйте выбор по времени и полезной мощности.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Вес, Н</th><th scope=\"col\">Высота, м</th><th scope=\"col\">Время, с</th></tr></thead><tbody><tr><td>А</td><td>200</td><td>1,5</td><td>10</td></tr><tr><td>Б</td><td>200</td><td>1,5</td><td>15</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "На сколько секунд быстрее справится А?",
+          "explanation": "За одинаковую работу Б затратил 15 секунд, а А — 10.",
+          "reviewLabel": "На сколько секунд быстрее справится А?",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Кто раньше достиг заданной высоты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-3-2.svg\" alt=\"Схема к заданию «Кто раньше достиг заданной высоты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какими должны быть условия испытания?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-1-1.svg\" alt=\"Схема к заданию «Какими должны быть условия испытания?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Что означают 30 Вт и 20 Вт?",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Работа, Дж</th><th scope=\"col\">Время, с</th><th scope=\"col\">Мощность, Вт</th></tr></thead><tbody><tr><td>А</td><td>300</td><td>10</td><td>300 ÷ 10 = 30</td></tr><tr><td>Б</td><td>300</td><td>15</td><td>300 ÷ 15 = 20</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой подъёмник за секунду в среднем делает больше полезной работы?",
+          "explanation": "Работа одинакова, но А выполняет её за меньшее время.",
+          "reviewLabel": "Какой подъёмник за секунду в среднем делает больше полезной работы?",
+          "options": [
+            "А",
+            "Поровну",
+            "Б"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «Оба выполнили по 300 Дж полезной работы. В А это заняло 10 с, в Б — 15 с. Средние полезные мощности равны 30 и 20 Вт соответственно».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какова мощность подъёмника Б?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Вес, Н</th><th scope=\"col\">Высота, м</th><th scope=\"col\">Время, с</th></tr></thead><tbody><tr><td>А</td><td>200</td><td>1,5</td><td>10</td></tr><tr><td>Б</td><td>200</td><td>1,5</td><td>15</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Кто раньше достиг заданной высоты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-3-2.svg\" alt=\"Схема к заданию «Кто раньше достиг заданной высоты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какими должны быть условия испытания?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-1-1.svg\" alt=\"Схема к заданию «Какими должны быть условия испытания?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сравниваю работу при одинаковом подъёме",
+        "Делю работу на время каждого подъёмника",
+        "Объясняю смысл разницы в 10 Вт"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Всегда ли достаточно сравнить время?",
+      "body": "<p>Поставщик прислал данные из двух роликов о моделях В и Г. Вес коробки одинаковый. Сравните время и высоту, затем проверьте мощность.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-8-3.svg\" alt=\"Схема к заданию «Всегда ли достаточно сравнить время?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Что мешает сравнивать скорость выполнения одной задачи по этим роликам?",
+          "explanation": "При разной высоте различается и полезная работа.",
+          "reviewLabel": "Что мешает сравнивать скорость выполнения одной задачи по этим роликам?",
+          "options": [
+            "Разная высота",
+            "Разные единицы времени",
+            "Разный вес"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Что означают 30 Вт и 20 Вт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Работа, Дж</th><th scope=\"col\">Время, с</th><th scope=\"col\">Мощность, Вт</th></tr></thead><tbody><tr><td>А</td><td>300</td><td>10</td><td>300 ÷ 10 = 30</td></tr><tr><td>Б</td><td>300</td><td>15</td><td>300 ÷ 15 = 20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какова мощность подъёмника Б?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Вес, Н</th><th scope=\"col\">Высота, м</th><th scope=\"col\">Время, с</th></tr></thead><tbody><tr><td>А</td><td>200</td><td>1,5</td><td>10</td></tr><tr><td>Б</td><td>200</td><td>1,5</td><td>15</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Кто раньше достиг заданной высоты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-3-2.svg\" alt=\"Схема к заданию «Кто раньше достиг заданной высоты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какими должны быть условия испытания?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-1-1.svg\" alt=\"Схема к заданию «Какими должны быть условия испытания?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Что показало испытание в одинаковых условиях?",
+      "body": "<p>В новом испытании В и Г поднимают одинаковый груз на одну высоту. Проверьте вывод ИИ по таблице.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Вес, Н</th><th scope=\"col\">Высота, м</th><th scope=\"col\">Время, с</th></tr></thead><tbody><tr><td>В</td><td>180</td><td>1</td><td>9</td></tr><tr><td>Г</td><td>180</td><td>1</td><td>12</td></tr></tbody></table></div><blockquote>Ответ ИИ. «В развил среднюю полезную мощность 20 Вт. Значит, В будет быстрее Г и при подъёме груза вдвое тяжелее».</blockquote><p>1. Какую полезную работу выполнил каждый подъёмник?</p><p>2. Какова средняя полезная мощность В и Г? Кто быстрее в этом испытании?</p><p>3. Что ещё нужно измерить для вывода о грузе вдвое тяжелее?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Средняя полезная мощность В, Вт",
+          "explanation": "Раздели 180 Дж на 9 с.",
+          "reviewLabel": "Средняя полезная мощность В, Вт",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": "Вт"
+        },
+        {
+          "id": "s9q2",
+          "title": "Средняя полезная мощность Г, Вт",
+          "explanation": "Раздели 180 Дж на 12 с.",
+          "reviewLabel": "Средняя полезная мощность Г, Вт",
+          "mode": "short",
+          "answer": "15",
+          "accepted": [
+            "15"
+          ],
+          "match": "quantity",
+          "unit": "Вт"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что нужно для проверки обещания о 360 Н?",
+          "explanation": "Для более тяжёлой коробки время подъёма пока неизвестно.",
+          "reviewLabel": "Что нужно для проверки обещания о 360 Н?",
+          "options": [
+            "Сравнение времени для 180 Н",
+            "Новое сравнение с грузом 360 Н",
+            "Удвоение прежней мощности"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12",
+      "reviewPoints": [
+        "Нахожу работу при подъёме 180 Н на метр",
+        "Сравниваю мощности В и Г",
+        "Ограничиваю вывод испытанной нагрузкой"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы сравнить время подъёма, я сначала проверю…» или «Мощность в ваттах говорит мне, сколько…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

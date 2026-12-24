@@ -40,7 +40,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Восстанавливаю порядок слова и действия Луны",
+        "Отделяю последовательность от причины",
+        "Предлагаю проверить другой сигнал"
+      ]
     },
     {
       "screen": 2,
@@ -184,7 +189,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ 1. «Со спадом «Ралу́» Луна легла трижды из четырёх, с ровной интонацией — ни разу. Разница поддерживает роль подачи. Значение слова в этой серии остаётся неизвестным.»</blockquote><blockquote>Ответ ИИ 2. «В трёх из четырёх попыток со спадом после «Ралу́» Луна легла. Реакция повторилась несколько раз. Этого результата достаточно, чтобы записать, что собака выучила значение нового слова.»</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие записи помогут проверить каждую версию?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Условие</th><th scope=\"col\">Слово или сочетание звуков</th><th scope=\"col\">Интонация</th></tr></thead><tbody><tr><td>А</td><td>«Лежать» — знакомая команда</td><td>Привычная со спадом</td></tr><tr><td>Б</td><td>«Ралу́» — новое сочетание</td><td>Привычная со спадом</td></tr><tr><td>В</td><td>«Лежать» — знакомая команда</td><td>Ровная</td></tr><tr><td>Г</td><td>«Ралу́» — новое сочетание</td><td>Ровная</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Чем отличается слово от того, как оно произнесено?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/18/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/18/fig-2-2.svg\" alt=\"Схема к заданию «Чем отличается слово от того, как оно произнесено?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что подтверждает короткая запись?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/18/fig-1-1.svg\" alt=\"Схема к заданию «Что подтверждает короткая запись?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сравниваю одно слово при разных интонациях",
+        "Учитываю обе записи Б и Г",
+        "Объясняю, зачем нужны повторы реакции"
+      ]
     },
     {
       "screen": 8,
@@ -247,7 +257,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Проверяю сходство интонации в К и Л",
+        "Считаю реакции Рэя на «Ле́мо»",
+        "Сравниваю их с реакцией на знакомую команду"
+      ]
     },
     {
       "screen": 10,

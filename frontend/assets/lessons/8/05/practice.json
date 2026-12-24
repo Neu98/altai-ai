@@ -1,0 +1,282 @@
+{
+  "grade": 8,
+  "lesson": 5,
+  "title": "Почему банка уже ледяная, а газировка внутри ещё тёплая?",
+  "theme": "Температура стенки и жидкости в центре",
+  "summary": "Что в ролике назвали холодным?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_05_8_klass.docx",
+    "sha256": "803191a68a942474f3947f7851942bc42639ceeaf22a20849d92958b75694af8",
+    "materials": {
+      "handout-1.pdf": "134bd7a38478b8dca33f5712cf985be6c67789dbd21e91b364d50d518c1f6c3b",
+      "scenario.pdf": "0a46cd894bf04e9875b99f4d8abba7bb0a74b5ce12cf949c95ee6f979cd73a37",
+      "presentation.pdf": "0a997206292763e51442c462656ebada70ef6141bcebe09cf56c1f59d6c53e09",
+      "handout-1.docx": "03d9f720189a265bdd0b6980a5d4e97ba2530b27d5182a91895ef3dfd831c4f9",
+      "presentation.pptx": "d69008059a82c160da4c66bd3507313a1ec2aafb8c5ebaa3e0c789cb0e6eadcf",
+      "scenario.docx": "803191a68a942474f3947f7851942bc42639ceeaf22a20849d92958b75694af8"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что в ролике назвали холодным?",
+      "body": "<p>В ролике банку ставят в холодную воду. Через две минуты автор достаёт её и говорит «Банка холодная. Газировка готова». Что надо измерить, чтобы проверить его слова?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-1-1.svg\" alt=\"Схема к заданию «Что в ролике назвали холодным?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Где измерять температуру для проверки слов автора?",
+          "explanation": "По ощущениям от стенки нельзя определить температуру всей жидкости.",
+          "reviewLabel": "Где измерять температуру для проверки слов автора?",
+          "options": [
+            "На поверхности стола",
+            "В воде рядом",
+            "Внутри напитка"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "В каком месте теплее в начале охлаждения?",
+      "body": "<p>Сначала стенка банки и напиток имеют температуру 22 °C. Воду для охлаждения поддерживают при 3 °C. Тепло передаётся от более тёплого к более холодному. Датчик 1 закреплён на наружной стенке. Датчик 2 находится в центре напитка.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-2-2.svg\" alt=\"Схема к заданию «В каком месте теплее в начале охлаждения?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Куда сначала направлен поток тепла через наружную поверхность банки?",
+          "explanation": "Стенка теплее воды на 19 °C.",
+          "reviewLabel": "Куда сначала направлен поток тепла через наружную поверхность банки?",
+          "options": [
+            "От стенки к воде",
+            "Тепло не передаётся",
+            "От воды к стенке"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что произошло за первые две минуты?",
+      "body": "<p>Слева график температуры стенки. Справа график температуры в центре напитка. На обоих графиках горизонтальная ось показывает время в минутах, вертикальная — температуру в градусах Цельсия. Найдите на каждом графике точки для 0 и 2 минут.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-3-3.svg\" alt=\"Схема к заданию «Что произошло за первые две минуты?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "На сколько градусов остыла стенка за две минуты?",
+          "explanation": "Из 22 °C вычти 7 °C.",
+          "reviewLabel": "На сколько градусов остыла стенка за две минуты?",
+          "mode": "short",
+          "answer": "15",
+          "accepted": [
+            "15"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s3q2",
+          "title": "На сколько градусов остыл напиток в центре за те же две минуты?",
+          "explanation": "В центре температура упала с 22 до 19 °C.",
+          "reviewLabel": "На сколько градусов остыл напиток в центре за те же две минуты?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Может ли стенка почти перестать остывать раньше напитка?",
+      "body": "<p>Через 6 минут стенка имеет температуру 4 °C, напиток — 13 °C. Через 8 минут стенка по-прежнему имеет температуру 4 °C, напиток — 11 °C.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "На какой отметке напиток можно подавать?",
+      "body": "<p>Для нашей задачи напиток считается достаточно холодным, если в центре банки 10 °C или ниже. Найдите первую строку, в которой условие выполнено.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, мин</th><th scope=\"col\">Стенка, °C</th><th scope=\"col\">Напиток в центре, °C</th></tr></thead><tbody><tr><td>0</td><td>22</td><td>22</td></tr><tr><td>2</td><td>7</td><td>19</td></tr><tr><td>4</td><td>5</td><td>16</td></tr><tr><td>6</td><td>4</td><td>13</td></tr><tr><td>8</td><td>4</td><td>11</td></tr><tr><td>10</td><td>4</td><td>9</td></tr><tr><td>12</td><td>4</td><td>8</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Время первого подходящего замера, мин",
+          "explanation": "В центре на восьмой минуте ещё 11 °C, а на десятой уже 9 °C.",
+          "reviewLabel": "Время первого подходящего замера, мин",
+          "mode": "short",
+          "answer": "10",
+          "accepted": [
+            "10"
+          ],
+          "match": "quantity",
+          "unit": "мин",
+          "picks": [
+            "0",
+            "2",
+            "4",
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "pickSuffix": " мин"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что произошло за первые две минуты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-3-3.svg\" alt=\"Схема к заданию «Что произошло за первые две минуты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. В каком месте теплее в начале охлаждения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-2-2.svg\" alt=\"Схема к заданию «В каком месте теплее в начале охлаждения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что в ролике назвали холодным?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-1-1.svg\" alt=\"Схема к заданию «Что в ролике назвали холодным?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6–7"
+    },
+    {
+      "screen": 6,
+      "title": "Почему получились два разных ответа о времени?",
+      "body": "<p>Один зритель назвал две минуты, другой — десять. Для каждого укажите, где измеряли температуру и какое число он мог взять из журнала.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, мин</th><th scope=\"col\">Стенка, °C</th><th scope=\"col\">Напиток в центре, °C</th></tr></thead><tbody><tr><td>0</td><td>22</td><td>22</td></tr><tr><td>2</td><td>7</td><td>19</td></tr><tr><td>4</td><td>5</td><td>16</td></tr><tr><td>6</td><td>4</td><td>13</td></tr><tr><td>8</td><td>4</td><td>11</td></tr><tr><td>10</td><td>4</td><td>9</td></tr><tr><td>12</td><td>4</td><td>8</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Где через две минуты датчик показал 7 °C?",
+          "explanation": "В центре в этот момент ещё 19 °C.",
+          "reviewLabel": "Где через две минуты датчик показал 7 °C?",
+          "options": [
+            "В центре",
+            "В обоих местах",
+            "На стенке"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что произошло за первые две минуты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-3-3.svg\" alt=\"Схема к заданию «Что произошло за первые две минуты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. В каком месте теплее в начале охлаждения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-2-2.svg\" alt=\"Схема к заданию «В каком месте теплее в начале охлаждения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что в ролике назвали холодным?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-1-1.svg\" alt=\"Схема к заданию «Что в ролике назвали холодным?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Какие части ответов выдерживают проверку?",
+      "body": "<p>Сначала сформулируйте свой вывод. Затем проверьте каждую фразу в двух ответах по записям. Можно объединить подтверждённые части или уточнить оба ответа.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, мин</th><th scope=\"col\">Стенка, °C</th><th scope=\"col\">Напиток в центре, °C</th></tr></thead><tbody><tr><td>0</td><td>22</td><td>22</td></tr><tr><td>2</td><td>7</td><td>19</td></tr><tr><td>4</td><td>5</td><td>16</td></tr><tr><td>6</td><td>4</td><td>13</td></tr><tr><td>8</td><td>4</td><td>11</td></tr><tr><td>10</td><td>4</td><td>9</td></tr><tr><td>12</td><td>4</td><td>8</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что требует уточнения в ответе Б?",
+          "explanation": "Первый подходящий замер не показывает точный момент пересечения порога.",
+          "reviewLabel": "Что требует уточнения в ответе Б?",
+          "options": [
+            "Точный момент достижения 10 °C",
+            "Место измерения",
+            "Показание через 10 минут"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «Через 2 минуты на стенке уже 7 °C, а в центре ещё 19 °C. По стенке порог 10 °C пройден. По этой отметке можно считать готовой всю газировку через две минуты.»</blockquote><blockquote>Ответ ИИ Б. «Через 2 минуты в центре напитка ещё 19 °C. На десятой минуте журнал показывает 9 °C. Значит, напиток впервые достиг 10 °C ровно на десятой минуте.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что произошло за первые две минуты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-3-3.svg\" alt=\"Схема к заданию «Что произошло за первые две минуты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. В каком месте теплее в начале охлаждения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-2-2.svg\" alt=\"Схема к заданию «В каком месте теплее в начале охлаждения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что в ролике назвали холодным?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-1-1.svg\" alt=\"Схема к заданию «Что в ролике назвали холодным?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10",
+      "reviewPoints": [
+        "Различаю показания стенки и центра банки",
+        "Выбираю точку проверки готовности",
+        "Сверяю температуру в ней с условием подачи"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Можно ли подтвердить готовность ровно через 9 минут?",
+      "body": "<p>Напиток нужно подать на девятой минуте. В журнале температура в центре равна 11 °C через 8 минут и 9 °C через 10 минут. Условие подачи прежнее — 10 °C или ниже. Какого показания не хватает?</p>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какой замер добавить через 9 минут?",
+          "explanation": "Между двумя точками можно получить лишь оценку температуры в центре.",
+          "reviewLabel": "Какой замер добавить через 9 минут?",
+          "options": [
+            "На внешней стенке",
+            "В воде",
+            "В центре напитка"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. На какой отметке напиток можно подавать?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, мин</th><th scope=\"col\">Стенка, °C</th><th scope=\"col\">Напиток в центре, °C</th></tr></thead><tbody><tr><td>0</td><td>22</td><td>22</td></tr><tr><td>2</td><td>7</td><td>19</td></tr><tr><td>4</td><td>5</td><td>16</td></tr><tr><td>6</td><td>4</td><td>13</td></tr><tr><td>8</td><td>4</td><td>11</td></tr><tr><td>10</td><td>4</td><td>9</td></tr><tr><td>12</td><td>4</td><td>8</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что произошло за первые две минуты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-3-3.svg\" alt=\"Схема к заданию «Что произошло за первые две минуты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. В каком месте теплее в начале охлаждения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-2-2.svg\" alt=\"Схема к заданию «В каком месте теплее в начале охлаждения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что в ролике назвали холодным?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-1-1.svg\" alt=\"Схема к заданию «Что в ролике назвали холодным?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Когда другой напиток достиг нужной температуры?",
+      "body": "<p>В новой серии напиток можно подавать, когда в центре банки 8 °C или ниже. Помощник заявил «Через 6 минут температура уже 8 °C. Напиток готов». Проверьте его по журналу.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, мин</th><th scope=\"col\">Стенка, °C</th><th scope=\"col\">Напиток в центре, °C</th></tr></thead><tbody><tr><td>0</td><td>20</td><td>20</td></tr><tr><td>3</td><td>11</td><td>15</td></tr><tr><td>6</td><td>8</td><td>12</td></tr><tr><td>9</td><td>7</td><td>9</td></tr><tr><td>12</td><td>7</td><td>8</td></tr></tbody></table></div><p>1. Где через 6 минут зафиксировали 8 °C? Какова тогда температура напитка?</p><p>2. В какой строке впервые выполнено условие для напитка? Назовите время и показание.</p><p>3. Можно ли подтвердить рекомендацию ИИ? Ответьте одним предложением по данным.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Температура в центре через 6 минут, °C",
+          "explanation": "Значение 8 °C в этой строке относится к стенке.",
+          "reviewLabel": "Температура в центре через 6 минут, °C",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s9q2",
+          "title": "Первое подтверждение готовности, мин",
+          "explanation": "При значении ровно 8 °C в центре условие выполнено.",
+          "reviewLabel": "Первое подтверждение готовности, мин",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": "мин",
+          "picks": [
+            "0",
+            "3",
+            "6",
+            "9",
+            "12"
+          ],
+          "pickSuffix": " мин"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13",
+      "reviewPoints": [
+        "Нахожу нужную строку по температуре в центре",
+        "Проверяю, к чему относится замер у стенки",
+        "Учитываю равенство порогу подачи"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если в ролике показывают число, я сначала уточню…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

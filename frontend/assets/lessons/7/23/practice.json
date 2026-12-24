@@ -40,7 +40,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Выбираю сторону от опоры",
+        "Указываю точку нажатия",
+        "Объясняю, как поднимется край декорации"
+      ]
     },
     {
       "screen": 2,
@@ -179,7 +184,12 @@
       ],
       "reviewTitle": "Сверка первой попытки",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Что меняет перенос опоры?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Нажатие, см</th><th scope=\"col\">Опора, см</th><th scope=\"col\">Груз, см</th></tr></thead><tbody><tr><td>А</td><td>20</td><td>50</td><td>80</td></tr><tr><td>Б</td><td>0</td><td>50</td><td>80</td></tr><tr><td>В</td><td>0</td><td>60</td><td>80</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. От каких отметок считать?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/23/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/23/fig-3-2.svg\" alt=\"Схема к заданию «От каких отметок считать?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как нажать вниз и поднять край?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/23/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/23/fig-1-1.svg\" alt=\"Схема к заданию «Как нажать вниз и поднять край?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Проверяю, откуда ИИ отсчитал плечи",
+        "Нахожу расстояния от опоры",
+        "Пересчитываю моменты сил"
+      ]
     },
     {
       "screen": 8,
@@ -196,7 +206,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Верно ли ИИ измерил плечо?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">От нажатия, Н·см</th><th scope=\"col\">От груза, Н·см</th></tr></thead><tbody><tr><td>А</td><td>90 × 30 = 2700</td><td>180 × 30 = 5400</td></tr><tr><td>Б</td><td>90 × 50 = 4500</td><td>180 × 30 = 5400</td></tr><tr><td>В</td><td>90 × 60 = 5400</td><td>180 × 20 = 3600</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Что меняет перенос опоры?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Нажатие, см</th><th scope=\"col\">Опора, см</th><th scope=\"col\">Груз, см</th></tr></thead><tbody><tr><td>А</td><td>20</td><td>50</td><td>80</td></tr><tr><td>Б</td><td>0</td><td>50</td><td>80</td></tr><tr><td>В</td><td>0</td><td>60</td><td>80</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. От каких отметок считать?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/23/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/23/fig-3-2.svg\" alt=\"Схема к заданию «От каких отметок считать?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как нажать вниз и поднять край?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/23/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/23/fig-1-1.svg\" alt=\"Схема к заданию «Как нажать вниз и поднять край?». Открыть крупнее\"></a></figure></details>",
-      "slide": "10"
+      "slide": "10",
+      "reviewPoints": [
+        "Указываю положения нажатия, опоры и груза",
+        "Сравниваю плечи в Б и В",
+        "Показываю, хватит ли заданной силы"
+      ]
     },
     {
       "screen": 9,
@@ -251,7 +266,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Вычисляю моменты для Г и Д",
+        "Объясняю, что даёт равенство моментов",
+        "Выбираю схему для начала подъёма"
+      ]
     },
     {
       "screen": 10,

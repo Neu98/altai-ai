@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Описываю видимое изменение пятна на кедах",
+        "Учитываю возможное изменение света",
+        "Предлагаю сравнить пятно с соседней тканью"
+      ]
     },
     {
       "screen": 2,
@@ -166,7 +171,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ 1. «Яркость пятна выросла со 104 в А до 200 в В. Рост на 96 делений можно записать как результат чистки, поэтому на итоговой фотографии пятно исчезло полностью.»</blockquote><blockquote>Ответ ИИ 2. «В А и Г чистый участок имеет яркость 176. При одинаковом свете разность между ним и пятном уменьшилась с 72 до 18. Пятно менее заметно, а разность сохранилась.»</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Как выбрать пару для проверки чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-5-3.svg\" alt=\"Схема к заданию «Как выбрать пару для проверки чистки?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как меняется снимок, если кед ещё не чистили?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-3-2.svg\" alt=\"Схема к заданию «Как меняется снимок, если кед ещё не чистили?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Яркость пятна</th><th scope=\"col\">Яркость ткани рядом</th></tr></thead><tbody><tr><td>А</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>146</td><td>218</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что можно сказать по двум кадрам?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-1-1.svg\" alt=\"Схема к заданию «Что можно сказать по двум кадрам?». Открыть крупнее\"></a></figure></details>",
-      "slide": "9–10"
+      "slide": "9–10",
+      "reviewPoints": [
+        "Выбираю снимки при одинаковом свете",
+        "Сопоставляю яркость пятна и чистой ткани",
+        "Уточняю, что можно сказать о чистке"
+      ]
     },
     {
       "screen": 8,
@@ -229,7 +239,12 @@
       ],
       "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Предложите свой контрольный участок для новой пары фотографий. Объясните, почему выбрали именно его. Опишите, что будете делать, если на нём окажется блик только в одном кадре.</p></details>",
       "independent": true,
-      "slide": "12"
+      "slide": "12",
+      "reviewPoints": [
+        "Проверяю освещение в К, Л и М",
+        "Нахожу разницу яркости ткани и пятна",
+        "Сверяю заявление об осветлении по сопоставимым кадрам"
+      ]
     },
     {
       "screen": 10,

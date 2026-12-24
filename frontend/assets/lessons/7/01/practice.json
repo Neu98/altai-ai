@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Называю линии для сравнения",
+        "Указываю часть корпуса, за которой слежу",
+        "Объясняю, как сравню отставание"
+      ]
     },
     {
       "screen": 2,
@@ -159,7 +164,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "5"
+      "slide": "5",
+      "reviewPoints": [
+        "Описываю положение обоих участников в кадре 17",
+        "Сравниваю его с кадром 18",
+        "Объясняю, виден ли порядок пересечения"
+      ]
     },
     {
       "screen": 5,
@@ -235,7 +245,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",
-      "slide": "7"
+      "slide": "7",
+      "reviewPoints": [
+        "Уточняю, где искать корпус Б у К3",
+        "Отличаю корпус от палочки",
+        "Сверяю найденный кадр с предыдущим"
+      ]
     },
     {
       "screen": 7,
@@ -359,7 +374,12 @@
         }
       ],
       "independent": true,
-      "slide": "10"
+      "slide": "10",
+      "reviewPoints": [
+        "Описываю кадры 14 и 17",
+        "Учитываю пропущенные кадры",
+        "Объясняю, можно ли установить очерёдность"
+      ]
     },
     {
       "screen": 10,

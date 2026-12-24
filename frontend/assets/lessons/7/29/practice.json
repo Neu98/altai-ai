@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Выбираю ориентир у робота",
+        "Сравниваю положение корпуса в начале и конце",
+        "Объясняю, как проверить сообщение о движении"
+      ]
     },
     {
       "screen": 2,
@@ -201,7 +206,12 @@
       ],
       "reviewTitle": "Сверка первой попытки",
       "reference": "<details class=\"case-reference\"><summary>Экран 6. Что модель ответит на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты колеса за 4 с</th></tr></thead><tbody><tr><td>05</td><td>2</td></tr><tr><td>06</td><td>0</td></tr><tr><td>07</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что видно в размеченных записях?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. По чему видно, что робот продвинулся?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-1-1.svg\" alt=\"Схема к заданию «По чему видно, что робот продвинулся?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Считаю совпадения с видео",
+        "Проверяю применение правила в записи 07",
+        "Различаю прогноз и видимое движение"
+      ]
     },
     {
       "screen": 8,
@@ -263,7 +273,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Применяю правило к записям 08–10",
+        "Считаю совпадения только при наличии видео",
+        "Указываю, что остаётся неизвестным для 10"
+      ]
     },
     {
       "screen": 10,

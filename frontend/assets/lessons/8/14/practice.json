@@ -1,0 +1,280 @@
+{
+  "grade": 8,
+  "lesson": 14,
+  "title": "Можно ли засчитать личный рекорд, если часть маршрута потерялась?",
+  "theme": "Восстановление пропущенных точек маршрута",
+  "summary": "Достаточно ли числа на экране для зачёта рекорда?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_14_8_klass.docx",
+    "sha256": "8ab0ba1c0dc03f6809ce44d846220852fb018e5fe5f6b340140a488d8ee2b55f",
+    "materials": {
+      "handout-1.pdf": "76a5ed0f7cb1201b89fe28f8f0f1a94615770592427e01a0051a6091235aa11d",
+      "scenario.pdf": "7f75e2e5af5770025e176e6a2c75adb7099bc4127104cb54e88edcaf11dd9b44",
+      "presentation.pdf": "e6529dfe1c579990dfe9d110cd2ef589d1f5b981e371c4524bd43ef563afe978",
+      "handout-1.docx": "01d541102871e43075ee95b726d3c7a8edbb71fac35f58d42586975c9ab2e2fa",
+      "presentation.pptx": "f4f9f1e64e32344c0de0a9b4a742cddf83c83595800d8f349a276823abbbf461",
+      "scenario.docx": "8ab0ba1c0dc03f6809ce44d846220852fb018e5fe5f6b340140a488d8ee2b55f"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Достаточно ли числа на экране для зачёта рекорда?",
+      "body": "<p>В школьном челлендже проверяют личный рекорд по дистанции за одну пробежку. Прежний результат — 1,00 км. Сегодня приложение показало 1,02 км и отметило, что между А и Б маршрут восстановлен. По правилам задачи новый рекорд засчитывают, если подтверждена дистанция больше 1 000 м.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли числа на экране для зачёта рекорда?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Переведи 1,02 км в метры",
+          "explanation": "В километре 1000 метров.",
+          "reviewLabel": "Переведи 1,02 км в метры",
+          "mode": "short",
+          "answer": "1020",
+          "accepted": [
+            "1020"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что приложение добавило к исходным точкам?",
+      "body": "<p>Трекер записывает оценки положения и время. При пропуске могут сохраниться точка до него и точка после. Приложение может подобрать между ними дорожку по карте. Чтобы проверить результат, нужно знать, какие участки записаны и какой участок приложение добавило.</p>",
+      "questions": [
+        {
+          "id": "note2",
+          "mode": "write",
+          "title": "Что записал трекер и что добавило приложение?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "slide": "3",
+      "reviewPoints": [
+        "Называю крайние точки и время записи",
+        "Отмечаю, где приложение достроило путь",
+        "Запрашиваю независимую отметку для выбора дорожки"
+      ]
+    },
+    {
+      "screen": 3,
+      "title": "Сколько метров подтверждают записанные участки?",
+      "body": "<p>В журнале время указано в минутах и секундах. Сложите длины двух записанных участков. Определите, сколько времени прошло между А и Б.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-3-2.svg\" alt=\"Схема к заданию «Сколько метров подтверждают записанные участки?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Время</th><th scope=\"col\">Длина по исходной записи</th></tr></thead><tbody><tr><td>Старт → А</td><td>00:00–04:00</td><td>480 м</td></tr><tr><td>А → Б</td><td>04:00–05:00</td><td>Нет записей</td></tr><tr><td>Б → финиш</td><td>05:00–08:10</td><td>380 м</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Сумма длин записанных участков, м",
+          "explanation": "Сложи 480 и 380 без пропуска.",
+          "reviewLabel": "Сумма длин записанных участков, м",
+          "mode": "short",
+          "answer": "860",
+          "accepted": [
+            "860"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s3q2",
+          "title": "Длительность пропуска, с",
+          "explanation": "Между 04:00 и 05:00 одна минута.",
+          "reviewLabel": "Длительность пропуска, с",
+          "mode": "short",
+          "answer": "60",
+          "accepted": [
+            "60"
+          ],
+          "match": "quantity",
+          "unit": "с"
+        }
+      ],
+      "slide": "4–5"
+    },
+    {
+      "screen": 4,
+      "title": "Какую длину добавило приложение?",
+      "body": "<p>Приложение показало 1 020 м. В исходной записи установлена длина 860 м на двух участках. Найдите разность.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "6"
+    },
+    {
+      "screen": 5,
+      "title": "Между А и Б можно пробежать двумя путями",
+      "body": "<p>В модели между А и Б есть только верхняя и нижняя дорожки. Бегун не возвращался и не делал петель. Приложение выбрало верхнюю дорожку. Сложите длины трёх отрезков для каждого варианта.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-5-3.svg\" alt=\"Схема к заданию «Между А и Б можно пробежать двумя путями». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Длина верхней дорожки, м",
+          "explanation": "Сложи 40, 80 и 40.",
+          "reviewLabel": "Длина верхней дорожки, м",
+          "mode": "short",
+          "answer": "160",
+          "accepted": [
+            "160"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s5q2",
+          "title": "Длина нижней дорожки, м",
+          "explanation": "Сложи 20, 80 и 20.",
+          "reviewLabel": "Длина нижней дорожки, м",
+          "mode": "short",
+          "answer": "120",
+          "accepted": [
+            "120"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько метров подтверждают записанные участки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-3-2.svg\" alt=\"Схема к заданию «Сколько метров подтверждают записанные участки?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Время</th><th scope=\"col\">Длина по исходной записи</th></tr></thead><tbody><tr><td>Старт → А</td><td>00:00–04:00</td><td>480 м</td></tr><tr><td>А → Б</td><td>04:00–05:00</td><td>Нет записей</td></tr><tr><td>Б → финиш</td><td>05:00–08:10</td><td>380 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли числа на экране для зачёта рекорда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли числа на экране для зачёта рекорда?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 6,
+      "title": "Какой вывод о рекорде дают два варианта?",
+      "body": "<p>Пропуск длился 60 с. Скорость бегуна не превышала 3 м/с. Проверьте оба варианта по времени. Затем прибавьте к каждому варианту 860 м записанных участков.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-5-3.svg\" alt=\"Схема к заданию «Между А и Б можно пробежать двумя путями». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какие дорожки укладываются в предел 180 м?",
+          "explanation": "И 120 м, и 160 м меньше предела.",
+          "reviewLabel": "Какие дорожки укладываются в предел 180 м?",
+          "options": [
+            "Обе",
+            "Только верхняя",
+            "Только нижняя"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько метров подтверждают записанные участки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-3-2.svg\" alt=\"Схема к заданию «Сколько метров подтверждают записанные участки?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Время</th><th scope=\"col\">Длина по исходной записи</th></tr></thead><tbody><tr><td>Старт → А</td><td>00:00–04:00</td><td>480 м</td></tr><tr><td>А → Б</td><td>04:00–05:00</td><td>Нет записей</td></tr><tr><td>Б → финиш</td><td>05:00–08:10</td><td>380 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли числа на экране для зачёта рекорда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли числа на экране для зачёта рекорда?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Засчитываем результат или запрашиваем подтверждение?",
+      "body": "<p>Сначала напишите своё решение для челленджа. Затем сравните два ответа ИИ. Отметьте, какой результат подтверждён исходным журналом и какие числа зависят от выбранной дорожки.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-5-3.svg\" alt=\"Схема к заданию «Между А и Б можно пробежать двумя путями». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Можно ли считать восстановленную часть измеренной?",
+          "explanation": "Приложение выбрало один из двух возможных обходов.",
+          "reviewLabel": "Можно ли считать восстановленную часть измеренной?",
+          "options": [
+            "Нет",
+            "Да"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «Измерено 860 м. С обходом возможны 980 и 1 020 м. Для рекорда нужна запись, указывающая на верхнюю дорожку. Нижний вариант порога 1 000 м не достигает.»</blockquote><blockquote>Ответ ИИ Б. «Верхний обход даёт 1 020 м, это больше порога 1 000 м. Восстановление сделано по карте, поэтому для протокола можно записать этот результат как измеренную длину всей пробежки.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько метров подтверждают записанные участки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-3-2.svg\" alt=\"Схема к заданию «Сколько метров подтверждают записанные участки?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Время</th><th scope=\"col\">Длина по исходной записи</th></tr></thead><tbody><tr><td>Старт → А</td><td>00:00–04:00</td><td>480 м</td></tr><tr><td>А → Б</td><td>04:00–05:00</td><td>Нет записей</td></tr><tr><td>Б → финиш</td><td>05:00–08:10</td><td>380 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли числа на экране для зачёта рекорда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли числа на экране для зачёта рекорда?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10",
+      "reviewPoints": [
+        "Учитываю оба обхода на месте пропуска",
+        "Сравниваю возможные длины с порогом челленджа",
+        "Отделяю восстановленный путь от подтверждённого"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Что изменится, если появится независимая запись?",
+      "body": "<p>Организатор прислал журнал контрольной точки. Того же бегуна отметили на верхней дорожке в 04:28. Проверьте, относится ли эта отметка к пропуску и как она меняет результат.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-8-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-8-4.svg\" alt=\"Схема к заданию «Что изменится, если появится независимая запись?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какую дистанцию теперь подтверждают данные, м?",
+          "explanation": "Отметка на верхней дорожке добавляет 160 м к 860 м.",
+          "reviewLabel": "Какую дистанцию теперь подтверждают данные, м?",
+          "mode": "short",
+          "answer": "1020",
+          "accepted": [
+            "1020"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Между А и Б можно пробежать двумя путями</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-5-3.svg\" alt=\"Схема к заданию «Между А и Б можно пробежать двумя путями». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Сколько метров подтверждают записанные участки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-3-2.svg\" alt=\"Схема к заданию «Сколько метров подтверждают записанные участки?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Время</th><th scope=\"col\">Длина по исходной записи</th></tr></thead><tbody><tr><td>Старт → А</td><td>00:00–04:00</td><td>480 м</td></tr><tr><td>А → Б</td><td>04:00–05:00</td><td>Нет записей</td></tr><tr><td>Б → финиш</td><td>05:00–08:10</td><td>380 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли числа на экране для зачёта рекорда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли числа на экране для зачёта рекорда?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли засчитать результат другой пробежки?",
+      "body": "<p>В другой пробежке приложение показало 1 040 м. Пропуск длился 45 с. Скорость не превышала 3 м/с. Доступны только дорожки К и Л, возвратов и петель не было. Для нового рекорда надо превысить 1 000 м.</p><p>Цель самостоятельной работы. Проверьте, можно ли засчитать рекорд, и укажите, какие исходные записи обосновывают решение.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Длина</th><th scope=\"col\">Данные</th></tr></thead><tbody><tr><td>До пропуска</td><td>510 м</td><td>Записан</td></tr><tr><td>Дорожка К</td><td>110 м</td><td>Возможный путь в пропуске</td></tr><tr><td>Дорожка Л</td><td>160 м</td><td>Выбрана приложением</td></tr><tr><td>После пропуска</td><td>370 м</td><td>Записан</td></tr></tbody></table></div><p>1. Какой наибольший путь возможен за 45 секунд при скорости до 3 м/с?</p><p>2. Какая из двух дорожек подходит по времени? Почему вторая не подходит?</p><p>3. Чему равна полная дистанция по условиям задачи? Можно ли засчитать рекорд?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Предел пути за 45 с, м",
+          "explanation": "Умножь 45 секунд на 3 м/с.",
+          "reviewLabel": "Предел пути за 45 с, м",
+          "mode": "short",
+          "answer": "135",
+          "accepted": [
+            "135"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s9q2",
+          "title": "Полная дистанция по допустимому пути, м",
+          "explanation": "Только К укладывается в предел. Сложи 510, 110 и 370.",
+          "reviewLabel": "Полная дистанция по допустимому пути, м",
+          "mode": "short",
+          "answer": "990",
+          "accepted": [
+            "990"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Для итоговых дорожек К и Л найдите наименьшее целое число секунд пропуска, при котором приложение уже не может исключить длинную дорожку. Объясните, когда решение о рекорде снова станет неопределённым.</p></details>",
+      "independent": true,
+      "slide": "12–13",
+      "reviewPoints": [
+        "Вычисляю предел пути за 45 секунд",
+        "Отбираю возможный обход",
+        "Складываю участки и сверяю с 1 040 м"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если приложение дорисовало часть маршрута, перед зачётом результата я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

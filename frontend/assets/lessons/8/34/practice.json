@@ -184,7 +184,12 @@
       ],
       "deferFeedback": true,
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
-      "slide": "6"
+      "slide": "6",
+      "reviewPoints": [
+        "Выбираю сопоставимые строки журнала",
+        "Вычитаю стартовую температуру из конечной",
+        "Формулирую первый вывод о подставке"
+      ]
     },
     {
       "screen": 6,
@@ -214,7 +219,12 @@
         "draft5"
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Что показывает ваш расчёт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Гонки</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Головоломка</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Первый вывод</td><td>Результат по каждой игре и что он говорит об обещании «в любой игре».</td></tr><tr><td>Мой способ сверки</td><td>Сверю сам, попрошу ИИ проверить расчёт или попрошу его оценить вывод.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
-      "slide": "7–8"
+      "slide": "7–8",
+      "reviewPoints": [
+        "Называю проверяемую фразу о нагреве",
+        "Указываю строки для повторного расчёта",
+        "Сообщаю, что подтвердилось или требует правки"
+      ]
     },
     {
       "screen": 7,
@@ -252,7 +262,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 6. Как проверите своё решение?</summary><details class=\"case-reference\"><summary>Сверяю самостоятельно</summary><p>Для каждой пары проверь игру, время и старт. Прибавь рассчитанный прирост к начальной температуре, чтобы получить конечную.</p></details><details class=\"case-reference\"><summary>Проверяю вычитание с ИИ</summary><p>Готовый ответ ИИ для Р1, Р2, Р4 и Р5. Приросты 17, 11, 6 и 6 °C соответственно.</p></details><details class=\"case-reference\"><summary>Прошу ИИ оценить вывод</summary><p>«В Р1 получилось 43 °C, в Р6 — 29 °C. С подставкой на 14 °C прохладнее. Значит, она помогает в любой игре».</p></details></details><details class=\"case-reference\"><summary>Экран 5. Что показывает ваш расчёт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Гонки</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Головоломка</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Первый вывод</td><td>Результат по каждой игре и что он говорит об обещании «в любой игре».</td></tr><tr><td>Мой способ сверки</td><td>Сверю сам, попрошу ИИ проверить расчёт или попрошу его оценить вывод.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
-      "slide": "10"
+      "slide": "10",
+      "reviewPoints": [
+        "Сравниваю приросты Р1 и Р2 в гонках",
+        "Отдельно проверяю Р4 и Р5 в головоломке",
+        "Уточняю, в каком режиме помогла подставка"
+      ]
     },
     {
       "screen": 9,
@@ -316,7 +331,12 @@
       ],
       "independent": true,
       "reference": "<details class=\"case-reference\"><summary>Экран 8. Как уточнить подпись под роликом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/34/fig-8-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/34/fig-8-1.svg\" alt=\"Схема к заданию «Как уточнить подпись под роликом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 6. Как проверите своё решение?</summary><details class=\"case-reference\"><summary>Сверяю самостоятельно</summary><p>Для каждой пары проверь игру, время и старт. Прибавь рассчитанный прирост к начальной температуре, чтобы получить конечную.</p></details><details class=\"case-reference\"><summary>Проверяю вычитание с ИИ</summary><p>Готовый ответ ИИ для Р1, Р2, Р4 и Р5. Приросты 17, 11, 6 и 6 °C соответственно.</p></details><details class=\"case-reference\"><summary>Прошу ИИ оценить вывод</summary><p>«В Р1 получилось 43 °C, в Р6 — 29 °C. С подставкой на 14 °C прохладнее. Значит, она помогает в любой игре».</p></details></details><details class=\"case-reference\"><summary>Экран 5. Что показывает ваш расчёт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Гонки</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Головоломка</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Первый вывод</td><td>Результат по каждой игре и что он говорит об обещании «в любой игре».</td></tr><tr><td>Мой способ сверки</td><td>Сверю сам, попрошу ИИ проверить расчёт или попрошу его оценить вывод.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
-      "slide": "11"
+      "slide": "11",
+      "reviewPoints": [
+        "Ссылаюсь на результаты двух игр за 12 минут",
+        "Объясняю границы вывода о подставке",
+        "Называю приём проверки, который заберу из курса"
+      ]
     },
     {
       "screen": 10,

@@ -1,0 +1,276 @@
+{
+  "grade": 8,
+  "lesson": 4,
+  "title": "Как снять видео без полос и сохранить чёткость движения?",
+  "theme": "Выдержка и резкость движущихся деталей",
+  "summary": "Какой кадр подойдёт для ролика?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_04_8_klass.docx",
+    "sha256": "7da506839a99c1c2e8320e6b38cca5dc8496bf8c4079033c801b4c952737b007",
+    "materials": {
+      "handout-1.pdf": "ae2863d9557ea66919976858bf98c4595e45fff679b44ba4016ad88414630811",
+      "scenario.pdf": "756b9b740dda36559ba9a28bc731b713769c6496e7c00027da08f6a7cf4bb9a0",
+      "presentation.pdf": "62d2f667ca8a58cc9ba0e732927219cdd28e833df507100a47546ec7855de5d6",
+      "handout-1.docx": "b786355932bfae2341d6df8dcfa2e7f9ebc8362e3ba96da8d126a240c7e9ba9e",
+      "presentation.pptx": "495cdc459d2a44905705e361b4dac966c6cc80894271b21a723e6bccf517deed",
+      "scenario.docx": "7da506839a99c1c2e8320e6b38cca5dc8496bf8c4079033c801b4c952737b007"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Какой кадр подойдёт для ролика?",
+      "body": "<p>Школьная команда снимает короткий ролик о турнире по настольному теннису. В кадре должны быть видны мяч в полёте и край стола. На фоне не должно быть полос. Сравните два пробных кадра.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-1-1.svg\" alt=\"Схема к заданию «Какой кадр подойдёт для ролика?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Какой кадр выполняет оба требования?",
+          "explanation": "В А есть полоса, в Б мяч смазан.",
+          "reviewLabel": "Какой кадр выполняет оба требования?",
+          "options": [
+            "А",
+            "Оба",
+            "Б",
+            "Ни один"
+          ],
+          "answer": "3"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что успевает сделать мяч за время выдержки?",
+      "body": "<p>Во время выдержки камера собирает свет. Мяч продолжает лететь. Если его положение заметно меняется, в кадре может появиться вытянутый след. При той же скорости за более короткую выдержку мяч смещается меньше.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Когда мяч успевает сместиться дальше при равной скорости?",
+          "explanation": "За большее время камера запишет больше положений мяча.",
+          "reviewLabel": "Когда мяч успевает сместиться дальше при равной скорости?",
+          "options": [
+            "Одинаково",
+            "За 1 шаг",
+            "За 4 шага"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Сколько света соберут строки кадра?",
+      "body": "<p>Лампа повторяет цикл 8, 8, 2, 2. Первая группа строк начинает выдержку на шаге 1, вторая — на шаге 2. Найдите количество света в каждой группе при выдержке 1 шаг и при выдержке 4 шага. Для четырёх шагов сложите их уровни.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-3-2.svg\" alt=\"Схема к заданию «Сколько света соберут строки кадра?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Свет для первой группы за четыре шага",
+          "explanation": "Сложи 8, 8, 2 и 2.",
+          "reviewLabel": "Свет для первой группы за четыре шага",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s3q2",
+          "title": "Свет для второй группы за четыре шага",
+          "explanation": "Начни со второго шага и сложи 8, 2, 2 и 8.",
+          "reviewLabel": "Свет для второй группы за четыре шага",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Достаточно ли проверить две группы?",
+      "body": "<p>Третья группа начинает выдержку на шаге 3. Определите, сколько света она соберёт за один шаг и за четыре шага. Сравните её результат с первой группой.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Что изменили в каждой пробе?",
+      "body": "<p>Скорость мяча, ракурс и остальные настройки камеры одинаковы. У окна в момент пробы достаточно дневного света. Сравните условия и проверьте, где выполнены оба требования.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-5-3.svg\" alt=\"Схема к заданию «Что изменили в каждой пробе?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Освещение</th><th scope=\"col\">Выдержка</th><th scope=\"col\">Фон</th><th scope=\"col\">Мяч</th></tr></thead><tbody><tr><td>А</td><td>Лампа зала</td><td>1 шаг</td><td>С полосой</td><td>Различим</td></tr><tr><td>Б</td><td>Та же лампа</td><td>4 шага</td><td>Ровный</td><td>Смазан</td></tr><tr><td>В</td><td>Дневной свет у окна</td><td>1 шаг</td><td>Ровный</td><td>Различим</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какая пара показывает влияние выдержки под одной лампой?",
+          "explanation": "В пробе В изменено освещение.",
+          "reviewLabel": "Какая пара показывает влияние выдержки под одной лампой?",
+          "options": [
+            "Б и В",
+            "А и В",
+            "А и Б"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько света соберут строки кадра?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-3-2.svg\" alt=\"Схема к заданию «Сколько света соберут строки кадра?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Какой кадр подойдёт для ролика?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-1-1.svg\" alt=\"Схема к заданию «Какой кадр подойдёт для ролика?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Какой дубль выбрать и как его проверить?",
+      "body": "<p>Назовите подходящую пробу. Укажите, что в ней получилось с фоном и мячом. Предложите, какие кадры посмотреть при контрольной записи.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-5-3.svg\" alt=\"Схема к заданию «Что изменили в каждой пробе?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Освещение</th><th scope=\"col\">Выдержка</th><th scope=\"col\">Фон</th><th scope=\"col\">Мяч</th></tr></thead><tbody><tr><td>А</td><td>Лампа зала</td><td>1 шаг</td><td>С полосой</td><td>Различим</td></tr><tr><td>Б</td><td>Та же лампа</td><td>4 шага</td><td>Ровный</td><td>Смазан</td></tr><tr><td>В</td><td>Дневной свет у окна</td><td>1 шаг</td><td>Ровный</td><td>Различим</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какую пробу взять за основу?",
+          "explanation": "В пробе В одновременно ровный фон и различимый мяч.",
+          "reviewLabel": "Какую пробу взять за основу?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько света соберут строки кадра?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-3-2.svg\" alt=\"Схема к заданию «Сколько света соберут строки кадра?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Какой кадр подойдёт для ролика?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-1-1.svg\" alt=\"Схема к заданию «Какой кадр подойдёт для ролика?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какой совет решает задачу целиком?",
+      "body": "<p>Сначала посмотрите на собственный выбор. Затем прочитайте два совета ИИ. В каждом выделите утверждение о фоне, утверждение о мяче и рекомендацию.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-5-3.svg\" alt=\"Схема к заданию «Что изменили в каждой пробе?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Освещение</th><th scope=\"col\">Выдержка</th><th scope=\"col\">Фон</th><th scope=\"col\">Мяч</th></tr></thead><tbody><tr><td>А</td><td>Лампа зала</td><td>1 шаг</td><td>С полосой</td><td>Различим</td></tr><tr><td>Б</td><td>Та же лампа</td><td>4 шага</td><td>Ровный</td><td>Смазан</td></tr><tr><td>В</td><td>Дневной свет у окна</td><td>1 шаг</td><td>Ровный</td><td>Различим</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой совет учитывает и фон, и чёткость мяча?",
+          "explanation": "В пробе Б фон ровный, но мяч смазан. Условия должны выполняться вместе.",
+          "reviewLabel": "Какой совет учитывает и фон, и чёткость мяча?",
+          "options": [
+            "Оба",
+            "А",
+            "Б"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Совет ИИ А. «В пробе В фон ровный и мяч различим. Для записи полёта выбираю В. При новом освещении проверю оба признака на короткой пробе в том же зале.»</blockquote><blockquote>Совет ИИ Б. «В пробе Б каждый участок кадра охватывает цикл лампы, и фон получается ровным. Для съёмки полёта беру Б. Положение мяча предлагаю читать по последовательности кадров с таким фоном.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько света соберут строки кадра?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-3-2.svg\" alt=\"Схема к заданию «Сколько света соберут строки кадра?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Какой кадр подойдёт для ролика?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-1-1.svg\" alt=\"Схема к заданию «Какой кадр подойдёт для ролика?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сравниваю ровность фона в пробах",
+        "Проверяю, различим ли движущийся мяч",
+        "Выбираю пробу по обоим требованиям"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Что снять, если место менять нельзя?",
+      "body": "<p>Стол у окна теперь занят. Под лампой зала повторили пробу Б с выдержкой 4 шага и добавили в кадр табличку. На кадре с неподвижной табличкой фон ровный, надпись читается. На кадре с быстрым мячом фон тоже ровный, мяч смазан. Что можно снять в этих условиях?</p><details class=\"case-reference\"><summary>Дополнительный пример · нужен интернет</summary><p><a href=\"https://commons.wikimedia.org/wiki/File:Water_frozen_in_time_3.JPG\" target=\"_blank\" rel=\"noopener\">Justin Smith. Фонтан, 1/250 с</a></p><p><a href=\"https://commons.wikimedia.org/wiki/File:Water_frozen_in_time_5.JPG\" target=\"_blank\" rel=\"noopener\">Justin Smith. Фонтан, 1/50 с</a></p><p>Где лучше видны отдельные брызги? Почему по этим фото нельзя выбрать выдержку для съёмки мяча?</p></details>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Что можно снять с заданной выдержкой?",
+          "explanation": "Быстрое движение оставляет смазанный след.",
+          "reviewLabel": "Что можно снять с заданной выдержкой?",
+          "options": [
+            "Оба сюжета",
+            "Табличку",
+            "Полёт мяча"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Что изменили в каждой пробе?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-5-3.svg\" alt=\"Схема к заданию «Что изменили в каждой пробе?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Освещение</th><th scope=\"col\">Выдержка</th><th scope=\"col\">Фон</th><th scope=\"col\">Мяч</th></tr></thead><tbody><tr><td>А</td><td>Лампа зала</td><td>1 шаг</td><td>С полосой</td><td>Различим</td></tr><tr><td>Б</td><td>Та же лампа</td><td>4 шага</td><td>Ровный</td><td>Смазан</td></tr><tr><td>В</td><td>Дневной свет у окна</td><td>1 шаг</td><td>Ровный</td><td>Различим</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Сколько света соберут строки кадра?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-3-2.svg\" alt=\"Схема к заданию «Сколько света соберут строки кадра?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Какой кадр подойдёт для ролика?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/04/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/04/fig-1-1.svg\" alt=\"Схема к заданию «Какой кадр подойдёт для ролика?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Какую выдержку проверить под новой лампой?",
+      "body": "<p>Другая лампа повторяет цикл из трёх шагов. Вариант Г — выдержка 2 шага, вариант Д — 3 шага. Яркости хватает и мяч различим в обоих вариантах. Первая группа строк начинает на шаге 1, вторая — на шаге 2.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th></tr></thead><tbody><tr><td>Уровень света</td><td>7</td><td>4</td><td>1</td><td>7</td><td>4</td><td>1</td></tr></tbody></table></div><blockquote>Совет ИИ для проверки. «Начните с варианта Д. В этой модели группы строк получают одинаковое количество света. Проверьте фон и мяч в коротком дубле».</blockquote><p>1. Сколько света получат первая и вторая группы при выдержке 2 шага?</p><p>2. Сколько получат те же группы при выдержке 3 шага?</p><p>3. Поддерживают ли числа совет ИИ? Как проверите выбор в коротком дубле?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Сумма света второй группы в Г",
+          "explanation": "Она начинает на втором шаге и получает 4 и 1.",
+          "reviewLabel": "Сумма света второй группы в Г",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q2",
+          "title": "Сумма света второй группы в Д",
+          "explanation": "За полный цикл складываются 4, 1 и 7.",
+          "reviewLabel": "Сумма света второй группы в Д",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q3",
+          "title": "Какой вариант проверить в контрольной записи?",
+          "explanation": "Три шага охватывают полный цикл, поэтому обе группы получают одинаковую сумму.",
+          "reviewLabel": "Какой вариант проверить в контрольной записи?",
+          "options": [
+            "Г",
+            "Оба дают ровный фон",
+            "Д"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11",
+      "reviewPoints": [
+        "Учитываю старт со второго шага",
+        "Суммирую уровни за время выдержки",
+        "Объясняю, что даёт полный цикл лампы"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Прежде чем принять совет ИИ о съёмке, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "12"
+    }
+  ]
+}

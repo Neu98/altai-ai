@@ -40,7 +40,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Описываю звук и движение волос",
+        "Указываю, какие ткани соприкасались",
+        "Предлагаю объяснение щелчков как гипотезу"
+      ]
     },
     {
       "screen": 2,
@@ -192,7 +197,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие строки отвечают на наши вопросы?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Образец</th><th scope=\"col\">Движений по пластине</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>А</td><td>Полиэстер</td><td>0</td><td>0, 1, 0</td></tr><tr><td>Б</td><td>Полиэстер</td><td>10</td><td>13, 12, 14</td></tr><tr><td>В</td><td>Хлопок</td><td>0</td><td>0, 0, 1</td></tr><tr><td>Г</td><td>Хлопок</td><td>10</td><td>4, 5, 4</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое число запишем в журнал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему заряженная ткань притягивает нейтральную бумагу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure></details>",
-      "slide": "10"
+      "slide": "10",
+      "reviewPoints": [
+        "Привожу диапазоны из Б и Г",
+        "Уточняю влажность и подготовку ткани",
+        "Отделяю наблюдаемый эффект от версии о разряде"
+      ]
     },
     {
       "screen": 9,
@@ -233,7 +243,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Проверяю расстояние до бумаги",
+        "Сравниваю три повтора для каждой ткани",
+        "Сопоставляю минимум шерсти и максимум нейлона"
+      ]
     },
     {
       "screen": 10,

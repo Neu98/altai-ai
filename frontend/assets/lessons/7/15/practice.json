@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Сравниваю размеры поршней домкрата",
+        "Предполагаю, где сила больше",
+        "Объясняю роль жидкости"
+      ]
     },
     {
       "screen": 2,
@@ -146,7 +151,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое давление создаёт малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-3-2.svg\" alt=\"Схема к заданию «Какое давление создаёт малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему домкрат помогает поднять автомобиль?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему домкрат помогает поднять автомобиль?». Открыть крупнее\"></a></figure></details>",
-      "slide": "7"
+      "slide": "7",
+      "reviewPoints": [
+        "Указываю силу и площадь малого поршня",
+        "Прошу найти прибавку давления",
+        "Задаю площадь для расчёта выходной силы"
+      ]
     },
     {
       "screen": 7,
@@ -173,7 +183,12 @@
       ],
       "reviewTitle": "Сверка первой попытки",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Как получить силу на большом поршне</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поршень</th><th scope=\"col\">Площадь, м²</th><th scope=\"col\">Сила, Н</th></tr></thead><tbody><tr><td>Малый</td><td>0,002</td><td>100</td></tr><tr><td>Большой</td><td>0,020</td><td>Найдите</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое давление создаёт малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-3-2.svg\" alt=\"Схема к заданию «Какое давление создаёт малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему домкрат помогает поднять автомобиль?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему домкрат помогает поднять автомобиль?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Различаю передачу давления и изменение силы",
+        "Сравниваю площади поршней",
+        "Проверяю силу на выходе в ньютонах"
+      ]
     },
     {
       "screen": 8,
@@ -251,7 +266,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Нахожу давление от силы 80 Н",
+        "Использую площадь большого поршня",
+        "Сравниваю силы по их отношению"
+      ]
     },
     {
       "screen": 10,

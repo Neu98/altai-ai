@@ -1,0 +1,372 @@
+{
+  "lesson": 16,
+  "version": "20261124-scenario-audit-v1",
+  "steps": [
+    {
+      "title": "Выбери проект для занятия",
+      "slide": 2,
+      "body": "<p>Выбери проект, вывод по которому будешь проверять. Данные для сверки есть в заданиях.</p>",
+      "questions": [
+        {
+          "id": "project-route",
+          "title": "Какой проект ты выполняешь?",
+          "options": [
+            "А · Модель опыта с бумагой",
+            "Б · Прогнозы по рисункам листьев"
+          ],
+          "answer": null,
+          "explanation": ""
+        }
+      ],
+      "projectContext": [
+        14,
+        15
+      ]
+    },
+    {
+      "questions": [],
+      "variants": {
+        "0": {
+          "title": "Проверь источник проекта А",
+          "slide": 5,
+          "body": "<figure class=\"practice-figure\"><img src=\"assets/lessons/5/15/practice-model-a.png\" alt=\"График четырёх полосок, шкала высоты от поверхности воды.\"></figure><div class=\"result-table-wrap\"><table class=\"result-table source-table\"><caption>Учебная цифровая модель</caption><thead><tr><th>Полоска</th><th>Высота через 5 мин, см</th></tr></thead><tbody><tr><td>А1</td><td>3,0</td></tr><tr><td>А2</td><td>3,5</td></tr><tr><td>Б1</td><td>5,0</td></tr><tr><td>Б2</td><td>5,5</td></tr></tbody></table></div>",
+          "questions": [
+            {
+              "id": "source",
+              "title": "Что сделать, если запись и шкала расходятся?",
+              "options": [
+                "Стереть прежнее значение без пояснения.",
+                "Сохранить исходную запись, сверить её со шкалой и записать исправление отдельно."
+              ],
+              "answer": "1",
+              "explanation": "Для проверки возвращаемся к первичному изображению и указываем основание правки."
+            }
+          ]
+        },
+        "1": {
+          "title": "Проверь источник проекта Б",
+          "slide": 7,
+          "body": "<div class=\"result-table-wrap\"><table class=\"result-table source-table\"><caption>Учебный набор</caption><thead><tr><th>Рисунок</th><th>Условный прогноз</th><th>Эталон</th></tr></thead><tbody><tr><td>1</td><td>I</td><td>I</td></tr><tr><td>2</td><td>II</td><td>II</td></tr><tr><td>3</td><td>III</td><td>III</td></tr><tr><td>4</td><td>I</td><td>I</td></tr><tr><td>5</td><td>II</td><td>I</td></tr><tr><td>6</td><td>II</td><td>II</td></tr><tr><td>7</td><td>I</td><td>III</td></tr><tr><td>8</td><td>III</td><td>I</td></tr></tbody></table></div>",
+          "questions": [
+            {
+              "id": "source",
+              "title": "Что нужно сохранить для проверки?",
+              "options": [
+                "Исходные прогнозы и отдельно проверенные подписи.",
+                "Только строки, где прогноз совпал."
+              ],
+              "answer": "0",
+              "explanation": "И совпадения, и расхождения нужны для повторной сверки."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "questions": [],
+      "variants": {
+        "0": {
+          "title": "Уточни вывод о бумаге",
+          "slide": 9,
+          "body": "<blockquote>Бумага Б всегда лучше и всегда поднимает воду выше.</blockquote><div class=\"result-table-wrap\"><table class=\"result-table source-table\"><caption>Учебная цифровая модель</caption><thead><tr><th>Полоска</th><th>Высота через 5 мин, см</th></tr></thead><tbody><tr><td>А1</td><td>3,0</td></tr><tr><td>А2</td><td>3,5</td></tr><tr><td>Б1</td><td>5,0</td></tr><tr><td>Б2</td><td>5,5</td></tr></tbody></table></div>",
+          "questions": [
+            {
+              "id": "check",
+              "title": "Что подтверждают исходные данные?",
+              "options": [
+                "При этих условиях через 5 минут оба показания Б выше обоих показаний А.",
+                "Б подходит для любого опыта.",
+                "Б впитывает воду быстрее при любом времени."
+              ],
+              "answer": "0",
+              "explanation": "Данные модели описывают две бумаги, четыре показания и один момент времени."
+            }
+          ]
+        },
+        "1": {
+          "title": "Проверь вывод о рисунках",
+          "slide": 11,
+          "body": "<blockquote>Все системы ИИ ошибаются на размытых рисунках.</blockquote><div class=\"result-table-wrap\"><table class=\"result-table source-table\"><caption>Учебный набор</caption><thead><tr><th>Рисунок</th><th>Условный прогноз</th><th>Эталон</th></tr></thead><tbody><tr><td>1</td><td>I</td><td>I</td></tr><tr><td>2</td><td>II</td><td>II</td></tr><tr><td>3</td><td>III</td><td>III</td></tr><tr><td>4</td><td>I</td><td>I</td></tr><tr><td>5</td><td>II</td><td>I</td></tr><tr><td>6</td><td>II</td><td>II</td></tr><tr><td>7</td><td>I</td><td>III</td></tr><tr><td>8</td><td>III</td><td>I</td></tr></tbody></table></div>",
+          "questions": [
+            {
+              "id": "clear-count",
+              "title": "Сколько ошибок на чётких рисунках 1–4?",
+              "mode": "short",
+              "options": null,
+              "answer": "0",
+              "accepted": [
+                "0",
+                "ноль"
+              ],
+              "explanation": "Все четыре прогноза совпали."
+            },
+            {
+              "id": "blurred-count",
+              "title": "Сколько ошибок на размытых рисунках 5–8?",
+              "mode": "short",
+              "options": null,
+              "answer": "3",
+              "accepted": [
+                "3",
+                "три"
+              ],
+              "explanation": "Расходятся строки 5, 7 и 8."
+            },
+            {
+              "id": "check",
+              "title": "Почему слово «все» здесь лишнее?",
+              "options": [
+                "Мы проверили только учебные прогнозы, и строка 6 совпала.",
+                "Надо исправить эталон в строке 6.",
+                "Четырёх размытых рисунков достаточно, чтобы проверить все системы."
+              ],
+              "answer": "0",
+              "explanation": "Этот набор не показывает качество действующих классификаторов."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "questions": [],
+      "variants": {
+        "0": {
+          "title": "Запиши независимую проверку",
+          "slide": 13,
+          "body": "<div class=\"result-table-wrap\"><table class=\"result-table source-table\"><caption>Учебная цифровая модель</caption><thead><tr><th>Полоска</th><th>Высота через 5 мин, см</th></tr></thead><tbody><tr><td>А1</td><td>3,0</td></tr><tr><td>А2</td><td>3,5</td></tr><tr><td>Б1</td><td>5,0</td></tr><tr><td>Б2</td><td>5,5</td></tr></tbody></table></div>",
+          "questions": [
+            {
+              "id": "verification",
+              "title": "Какую фразу ты проверил и по какой записи?",
+              "mode": "write",
+              "options": null,
+              "answer": null,
+              "hint": "Назови числа или покажи отметки шкалы."
+            },
+            {
+              "id": "scope",
+              "title": "На что нельзя переносить вывод?",
+              "options": [
+                "На эти четыре показания",
+                "На другие материалы и другое время без новых данных"
+              ],
+              "answer": "1",
+              "explanation": "Для другого времени или материала нужно новое наблюдение."
+            }
+          ],
+          "reviewPoints": [
+            "Привожу проверяемую фразу о бумаге",
+            "Называю строки с высотами в сантиметрах",
+            "Объясняю, согласуется ли фраза с измерениями"
+          ]
+        },
+        "1": {
+          "title": "Запиши независимую проверку",
+          "slide": 14,
+          "body": "<div class=\"result-table-wrap\"><table class=\"result-table source-table\"><caption>Учебный набор</caption><thead><tr><th>Рисунок</th><th>Условный прогноз</th><th>Эталон</th></tr></thead><tbody><tr><td>1</td><td>I</td><td>I</td></tr><tr><td>2</td><td>II</td><td>II</td></tr><tr><td>3</td><td>III</td><td>III</td></tr><tr><td>4</td><td>I</td><td>I</td></tr><tr><td>5</td><td>II</td><td>I</td></tr><tr><td>6</td><td>II</td><td>II</td></tr><tr><td>7</td><td>I</td><td>III</td></tr><tr><td>8</td><td>III</td><td>I</td></tr></tbody></table></div>",
+          "questions": [
+            {
+              "id": "verification",
+              "title": "Какую фразу ты проверил и по каким строкам?",
+              "mode": "write",
+              "options": null,
+              "answer": null,
+              "hint": "Назови несовпадения прогнозов и эталонов."
+            },
+            {
+              "id": "scope",
+              "title": "На что нельзя переносить вывод?",
+              "options": [
+                "На эти восемь условных прогнозов",
+                "На все рисунки и реальные системы ИИ"
+              ],
+              "answer": "1",
+              "explanation": "Сравнение относится к одному учебному набору."
+            }
+          ],
+          "reviewPoints": [
+            "Выделяю фразу о прогнозах для листьев",
+            "Называю номера проверенных рисунков",
+            "Сопоставляю прогнозы и эталонные метки"
+          ]
+        }
+      }
+    },
+    {
+      "title": "Составь первую версию вывода",
+      "slide": 15,
+      "body": "<p>Три части: результат → основание по строкам → граница вывода. Сохрани эту версию отдельно от итогового листа.</p>",
+      "questions": [
+        {
+          "id": "first-conclusion",
+          "title": "Твой первый вывод",
+          "options": null,
+          "mode": "write",
+          "answer": null,
+          "hint": ""
+        },
+        {
+          "id": "hypothesis-result",
+          "title": "Что показала проверка исходной гипотезы?",
+          "options": [
+            "Согласуется с данными",
+            "Не согласуется",
+            "Данных недостаточно"
+          ],
+          "answer": null,
+          "explanation": ""
+        },
+        {
+          "id": "hypothesis-evidence",
+          "title": "Какие данные подтверждают твою оценку?",
+          "options": null,
+          "answer": null,
+          "oral": true
+        }
+      ],
+      "projectContext": [
+        14,
+        15
+      ],
+      "reviewPoints": [
+        "Отвечаю на вопрос проекта",
+        "Подкрепляю вывод строками своей таблицы",
+        "Указываю, где вывод может уже не работать"
+      ]
+    },
+    {
+      "title": "Собери начало итогового листа",
+      "slide": 20,
+      "body": "<p>Начни с вопроса, плана и данных. Используй свои заметки, если они под рукой. Цифры можно взять из учебной таблицы этого практикума.</p><p>Если личной записи урока 15 нет, отметь: «Восстановлено по учебному набору на уроке 16».</p>",
+      "questions": [
+        {
+          "id": "project-start",
+          "title": "1–2. Вопрос, исходная гипотеза и условия плана",
+          "mode": "write",
+          "options": null,
+          "answer": null,
+          "hint": ""
+        },
+        {
+          "id": "own-data",
+          "title": "3. Какие данные ты сохранил?",
+          "mode": "write",
+          "options": null,
+          "answer": null,
+          "hint": ""
+        },
+        {
+          "id": "record-origin",
+          "title": "Как получена таблица, которую используешь сейчас?",
+          "options": [
+            "Моя сохранённая запись урока 15",
+            "Восстановлена по учебному набору на уроке 16"
+          ],
+          "answer": null,
+          "explanation": ""
+        }
+      ],
+      "reviewPoints": [
+        "Возвращаюсь к вопросу и первой гипотезе",
+        "Описываю условия своего сравнения",
+        "Привожу сохранённые записи проекта"
+      ]
+    },
+    {
+      "title": "Дополни итоговый лист",
+      "slide": 22,
+      "body": "<p>Отдели цифровую помощь от собственной проверки. Сравни вывод с первой гипотезой.</p>",
+      "questions": [
+        {
+          "id": "tool-use",
+          "title": "4. Как использовал цифровую модель или учебные прогнозы?",
+          "mode": "write",
+          "options": null,
+          "answer": null,
+          "hint": ""
+        },
+        {
+          "id": "independent-check",
+          "title": "5. Как проверил по первичному источнику?",
+          "options": null,
+          "mode": "write",
+          "answer": null,
+          "hint": ""
+        },
+        {
+          "id": "conclusion",
+          "title": "6. Проверенный вывод и граница",
+          "mode": "write",
+          "options": null,
+          "answer": null,
+          "hint": "Подкрепи вывод числом или строкой из учебной таблицы. Укажи, подтвердилась ли гипотеза."
+        }
+      ],
+      "showPrevious": [
+        "first-conclusion"
+      ],
+      "reviewPoints": [
+        "Указываю, чем помог цифровой инструмент",
+        "Показываю проверку по первичной записи",
+        "Сопоставляю вывод с гипотезой и уточняю его границы"
+      ]
+    },
+    {
+      "title": "Укажи источник и свой вклад",
+      "slide": 23,
+      "body": "",
+      "questions": [
+        {
+          "id": "sources-and-part",
+          "title": "7. Источник данных и мой вклад",
+          "mode": "write",
+          "options": null,
+          "answer": null,
+          "hint": "Назови действие, которое сделал лично."
+        },
+        {
+          "id": "correction16",
+          "title": "Было → стало → основание правки",
+          "options": null,
+          "mode": "write",
+          "answer": null,
+          "hint": "Если изменение не нужно, назови проведённую проверку."
+        },
+        {
+          "id": "partner",
+          "title": "Попроси партнёра указать одно место, где вывод можно точнее связать с данными.",
+          "options": null,
+          "answer": null,
+          "oral": true
+        },
+        {
+          "id": "review16",
+          "title": "Замечание партнёра или результат самопроверки",
+          "options": null,
+          "mode": "write",
+          "answer": null,
+          "hint": "Назови поле и поясни, как связать вывод с данными."
+        }
+      ],
+      "reviewPoints": [
+        "Называю источник и личный вклад",
+        "Передаю замечание после сверки",
+        "Показываю прежнюю и новую фразы с основанием правки"
+      ]
+    },
+    {
+      "title": "Давайте обсудим вместе",
+      "slide": 26,
+      "body": "",
+      "questions": [
+        {
+          "id": "reflection16",
+          "title": "Какое число или строку ты покажешь классу, чтобы обосновать вывод?",
+          "options": null,
+          "answer": null,
+          "oral": true
+        }
+      ]
+    }
+  ]
+}

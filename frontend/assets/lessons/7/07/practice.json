@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Учитываю срок прибытия к входу",
+        "Сравниваю время движения",
+        "Включаю ожидание в поездку"
+      ]
     },
     {
       "screen": 2,
@@ -173,7 +178,12 @@
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Маршрут Б</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-5-4.svg\" alt=\"Схема к заданию «Маршрут Б». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
       "revealContent": "<blockquote>Ответ ИИ для проверки. «Выбирайте Б. От 08:00 поездка А длится 18 + 16 = 34 мин и заканчивается в 08:34. Поездка Б длится 24 + 4 = 28 мин и заканчивается в 08:28».</blockquote>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Читаю остановки по графику",
+        "Сравниваю время ожидания на маршрутах",
+        "Сверяю совет с прибытием к 08:30"
+      ]
     },
     {
       "screen": 8,
@@ -249,7 +259,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Пересчитываю ожидание по обновлению",
+        "Прибавляю оставшееся время в пути",
+        "Проверяю оба прибытия по сроку команды"
+      ]
     },
     {
       "screen": 10,

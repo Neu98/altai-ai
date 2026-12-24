@@ -1,0 +1,258 @@
+{
+  "grade": 8,
+  "lesson": 28,
+  "title": "Почему на шумной улице модель путается?",
+  "theme": "Распознавание голоса на фоне шума",
+  "summary": "Почему школьная карта получила две подписи?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_28_8_klass.docx",
+    "sha256": "4c7e15b331b354553e53f722bcebea18a99257d6556e05a55bc8b5f78e53be48",
+    "materials": {
+      "handout-1.pdf": "e352260698c0c36ff281c14821c3dc63fdb8044ecda62117f364f920551f45d5",
+      "scenario.pdf": "76871cd7e7320ef5cb724b493c6beb6cb18cb8bc2bfeac1f807c1c9bb6cce108",
+      "presentation.pdf": "91032fc8040f4313e25aab62f62eca7e71acfb9195746dfbe57df4093c7f1393",
+      "handout-1.docx": "1a0ceb0e9f72e44067a79d3de86c9ea21ccaf9ea8223ad66ee4daacae6b03031",
+      "presentation.pptx": "7a229f69eda6a193cb333fec3c2a15df883f4ad98fb8305b1cc803d615b295dc",
+      "scenario.docx": "4c7e15b331b354553e53f722bcebea18a99257d6556e05a55bc8b5f78e53be48"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему школьная карта получила две подписи?",
+      "body": "<p>На занятии 27 мы сравнивали порядок и повторение звуков. Теперь редакция школьной карты взяла учебную запись большой синицы и добавила к её копии фон, похожий на уличный шум. Первой записи модель предложила метку «Большая синица», второй — «Домовый воробей».</p>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что изменили в копии?",
+          "explanation": "К исходному голосу добавили уличный шум.",
+          "reviewLabel": "Что изменили в копии?",
+          "options": [
+            "Добавили фон",
+            "Заменили голос птицы",
+            "Удалили все звуки"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Какой признак труднее увидеть на спектрограмме?",
+      "body": "<p>У обеих спектрограмм одинаковые оси и шкала. Слева виден голос, справа — тот же голос вместе с шумом. Более тёмные участки показывают более сильный сигнал на этих частотах.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/28/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/28/fig-2-1.svg\" alt=\"Схема к заданию «Какой признак труднее увидеть на спектрограмме?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какие следы труднее различить?",
+          "explanation": "Шум скрывает нижнюю часть пары.",
+          "reviewLabel": "Какие следы труднее различить?",
+          "options": [
+            "Нижние, около 3 кГц",
+            "Верхние, около 4 кГц",
+            "Оба исчезли полностью"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какие ошибки модель делает на новых записях?",
+      "body": "<p>Версия А обучалась главным образом на тихих записях. Для первой проверки ей дали шесть новых фрагментов. В колонке «Метка» указан результат проверки человеком, в колонке «Версия А» — ответ модели.</p><p>Обозначения. С — большая синица, В — домовый воробей. Тире в колонке меток означает, что в записи нет ни голоса синицы, ни голоса воробья. Тире в ответе модели означает, что модель оставила фрагмент без названия вида.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th></tr></thead><tbody><tr><td>Р1</td><td>Тихо</td><td>С</td><td>С</td></tr><tr><td>Р2</td><td>Тихо</td><td>В</td><td>В</td></tr><tr><td>Р3</td><td>Транспорт</td><td>С</td><td>В</td></tr><tr><td>Р4</td><td>Ветер</td><td>В</td><td>—</td></tr><tr><td>Р5</td><td>Транспорт</td><td>—</td><td>В</td></tr><tr><td>Р6</td><td>Ветер</td><td>—</td><td>—</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Сколько совпадений с метками в Р1–Р6?",
+          "explanation": "Совпали Р1, Р2 и Р6, включая верное отсутствие подписи.",
+          "reviewLabel": "Сколько совпадений с метками в Р1–Р6?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4–5"
+    },
+    {
+      "screen": 4,
+      "title": "Чем различаются три ошибки?",
+      "body": "<p>Когда модель путает виды, пропускает голос или принимает шум за птицу?</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "6"
+    },
+    {
+      "screen": 5,
+      "title": "Какие записи добавить для обучения?",
+      "body": "<p>Нужно уменьшить пропуски и ложные метки рядом с дорогой. Из четырёх наборов выберите два для обучения. Записи для итоговой проверки уже отложены.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Набор</th><th scope=\"col\">Какие записи в нём</th></tr></thead><tbody><tr><td>Н1</td><td>Новые проверенные записи синицы и воробья. У каждого вида есть фрагменты с транспортом и с ветром.</td></tr><tr><td>Н2</td><td>Новые фрагменты транспорта и ветра. Голосов синицы и воробья в них нет.</td></tr><tr><td>Н3</td><td>Копии фрагментов из исходных записей, уже отложенных для итоговой проверки.</td></tr><tr><td>Н4</td><td>Новые тихие записи синицы и воробья с проверенными метками.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какие наборы помогут учиться на шуме без использования проверочных записей?",
+          "explanation": "Нужны голоса на шумном фоне и примеры одного шума. Н3 отложен для проверки.",
+          "reviewLabel": "Какие наборы помогут учиться на шуме без использования проверочных записей?",
+          "options": [
+            "Н2 и Н3",
+            "Н3 и Н4",
+            "Н1 и Н2"
+          ],
+          "answer": "2"
+        }
+      ],
+      "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Составьте план независимой проверки на 12 записях. Укажите, сколько фрагментов возьмёте с голосом и без него, какие два вида и фоны включите, как сохраните разные исходные записи для обучения и теста.</p></details>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие ошибки модель делает на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th></tr></thead><tbody><tr><td>Р1</td><td>Тихо</td><td>С</td><td>С</td></tr><tr><td>Р2</td><td>Тихо</td><td>В</td><td>В</td></tr><tr><td>Р3</td><td>Транспорт</td><td>С</td><td>В</td></tr><tr><td>Р4</td><td>Ветер</td><td>В</td><td>—</td></tr><tr><td>Р5</td><td>Транспорт</td><td>—</td><td>В</td></tr><tr><td>Р6</td><td>Ветер</td><td>—</td><td>—</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Какой признак труднее увидеть на спектрограмме?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/28/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/28/fig-2-1.svg\" alt=\"Схема к заданию «Какой признак труднее увидеть на спектрограмме?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7–8"
+    },
+    {
+      "screen": 6,
+      "title": "Зачем проверять на незнакомых записях?",
+      "body": "<blockquote>Предложение ИИ. «Проверьте новую версию на Н1 и Н2. Если она верно распознаёт эти записи после обучения, можно сообщить, что на шумной улице она стала точнее».</blockquote><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Набор</th><th scope=\"col\">Какие записи в нём</th></tr></thead><tbody><tr><td>Н1</td><td>Новые проверенные записи синицы и воробья. У каждого вида есть фрагменты с транспортом и с ветром.</td></tr><tr><td>Н2</td><td>Новые фрагменты транспорта и ветра. Голосов синицы и воробья в них нет.</td></tr><tr><td>Н3</td><td>Копии фрагментов из исходных записей, уже отложенных для итоговой проверки.</td></tr><tr><td>Н4</td><td>Новые тихие записи синицы и воробья с проверенными метками.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "На чём проверять результат после обучения?",
+          "explanation": "Повтор знакомых фрагментов не проверяет работу на новых.",
+          "reviewLabel": "На чём проверять результат после обучения?",
+          "options": [
+            "На новых исходных записях",
+            "На тех же примерах",
+            "На копиях учебных записей"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие ошибки модель делает на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th></tr></thead><tbody><tr><td>Р1</td><td>Тихо</td><td>С</td><td>С</td></tr><tr><td>Р2</td><td>Тихо</td><td>В</td><td>В</td></tr><tr><td>Р3</td><td>Транспорт</td><td>С</td><td>В</td></tr><tr><td>Р4</td><td>Ветер</td><td>В</td><td>—</td></tr><tr><td>Р5</td><td>Транспорт</td><td>—</td><td>В</td></tr><tr><td>Р6</td><td>Ветер</td><td>—</td><td>—</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Какой признак труднее увидеть на спектрограмме?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/28/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/28/fig-2-1.svg\" alt=\"Схема к заданию «Какой признак труднее увидеть на спектрограмме?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9"
+    },
+    {
+      "screen": 7,
+      "title": "Что сравнить, чтобы проверить улучшение?",
+      "body": "<p>Составьте проверку для двух версий. Укажите, какие записи дадите каждой, по каким данным проверите подписи и какие ошибки посчитаете.</p><details class=\"case-reference\"><summary>Сравнить после своего ответа</summary><p>Запрос для учебного ИИ к экрану 8. «Возьми только Т1–Т8. Сгруппируй по фону. Для каждой версии посчитай совпадения с меткой по группам, а для пропусков и ложных меток перечисли коды. Строки Р и К оставь вне подсчёта».</p></details><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Набор</th><th scope=\"col\">Какие записи в нём</th></tr></thead><tbody><tr><td>Н1</td><td>Новые проверенные записи синицы и воробья. У каждого вида есть фрагменты с транспортом и с ветром.</td></tr><tr><td>Н2</td><td>Новые фрагменты транспорта и ветра. Голосов синицы и воробья в них нет.</td></tr><tr><td>Н3</td><td>Копии фрагментов из исходных записей, уже отложенных для итоговой проверки.</td></tr><tr><td>Н4</td><td>Новые тихие записи синицы и воробья с проверенными метками.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "note7",
+          "mode": "write",
+          "title": "Как проверить обе версии на одних и тех же записях?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие ошибки модель делает на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th></tr></thead><tbody><tr><td>Р1</td><td>Тихо</td><td>С</td><td>С</td></tr><tr><td>Р2</td><td>Тихо</td><td>В</td><td>В</td></tr><tr><td>Р3</td><td>Транспорт</td><td>С</td><td>В</td></tr><tr><td>Р4</td><td>Ветер</td><td>В</td><td>—</td></tr><tr><td>Р5</td><td>Транспорт</td><td>—</td><td>В</td></tr><tr><td>Р6</td><td>Ветер</td><td>—</td><td>—</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Какой признак труднее увидеть на спектрограмме?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/28/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/28/fig-2-1.svg\" alt=\"Схема к заданию «Какой признак труднее увидеть на спектрограмме?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10–11",
+      "reviewPoints": [
+        "Даю обеим версиям одинаковые новые записи",
+        "Проверяю подписи по независимым меткам",
+        "Сравниваю ошибки в разных условиях записи"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "В какой ситуации стало лучше?",
+      "body": "<p>Версию Б в учебном примере обучали с добавлением Н1 и Н2. Исходные записи Т1–Т8 отложили до обучения обеих версий. Для проверки им дали один и тот же набор. С и В обозначают виды, тире — отсутствие целевого голоса в метке или отсутствие подписи в ответе.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th><th scope=\"col\">Версия Б</th></tr></thead><tbody><tr><td>Т1</td><td>Тихо</td><td>С</td><td>С</td><td>С</td></tr><tr><td>Т2</td><td>Тихо</td><td>В</td><td>В</td><td>В</td></tr><tr><td>Т3</td><td>Транспорт</td><td>С</td><td>В</td><td>С</td></tr><tr><td>Т4</td><td>Ветер</td><td>С</td><td>—</td><td>С</td></tr><tr><td>Т5</td><td>Транспорт</td><td>В</td><td>—</td><td>В</td></tr><tr><td>Т6</td><td>Ветер</td><td>В</td><td>В</td><td>—</td></tr><tr><td>Т7</td><td>Транспорт</td><td>—</td><td>В</td><td>—</td></tr><tr><td>Т8</td><td>Ветер</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Число совпадений А в Т1–Т8",
+          "explanation": "Верны Т1, Т2, Т6 и Т8.",
+          "reviewLabel": "Число совпадений А в Т1–Т8",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s8q2",
+          "title": "Число совпадений Б в Т1–Т8",
+          "explanation": "Единственная ошибка Б в Т6.",
+          "reviewLabel": "Число совпадений Б в Т1–Т8",
+          "mode": "short",
+          "answer": "7",
+          "accepted": [
+            "7"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие записи добавить для обучения?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Набор</th><th scope=\"col\">Какие записи в нём</th></tr></thead><tbody><tr><td>Н1</td><td>Новые проверенные записи синицы и воробья. У каждого вида есть фрагменты с транспортом и с ветром.</td></tr><tr><td>Н2</td><td>Новые фрагменты транспорта и ветра. Голосов синицы и воробья в них нет.</td></tr><tr><td>Н3</td><td>Копии фрагментов из исходных записей, уже отложенных для итоговой проверки.</td></tr><tr><td>Н4</td><td>Новые тихие записи синицы и воробья с проверенными метками.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие ошибки модель делает на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th></tr></thead><tbody><tr><td>Р1</td><td>Тихо</td><td>С</td><td>С</td></tr><tr><td>Р2</td><td>Тихо</td><td>В</td><td>В</td></tr><tr><td>Р3</td><td>Транспорт</td><td>С</td><td>В</td></tr><tr><td>Р4</td><td>Ветер</td><td>В</td><td>—</td></tr><tr><td>Р5</td><td>Транспорт</td><td>—</td><td>В</td></tr><tr><td>Р6</td><td>Ветер</td><td>—</td><td>—</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Какой признак труднее увидеть на спектрограмме?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/28/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/28/fig-2-1.svg\" alt=\"Схема к заданию «Какой признак труднее увидеть на спектрограмме?». Открыть крупнее\"></a></figure></details>",
+      "slide": "12–13"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли заменить версию на школьной карте?",
+      "body": "<p>После сравнения редакция получила ещё четыре проверенные записи. Помощник ИИ предлагает объявить версию Б лучшей для любых условий. Проверьте этот вывод.</p><p>Цель самостоятельной работы. Проверьте заявление о качестве версии Б, используя метки и результаты у разных фонов. Предложите следующий проверочный набор.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th><th scope=\"col\">Версия Б</th></tr></thead><tbody><tr><td>К1</td><td>Ветер</td><td>С</td><td>С</td><td>С</td></tr><tr><td>К2</td><td>Ветер</td><td>В</td><td>—</td><td>В</td></tr><tr><td>К3</td><td>Ветер</td><td>—</td><td>В</td><td>С</td></tr><tr><td>К4</td><td>Тихо</td><td>В</td><td>В</td><td>—</td></tr></tbody></table></div><p>1. Сколько ответов верно у каждой версии в этих четырёх строках? В каком условии число совпадений выросло, а в каком снизилось?</p><p>2. Почему ответ Б в К3 остаётся ошибкой?</p><p>3. Какие новые записи дадите обеим версиям перед выбором? Что на них будете сравнивать?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Кто чаще совпал с меткой по всем четырём записям?",
+          "explanation": "А верна в К1 и К4, Б в К1 и К2.",
+          "reviewLabel": "Кто чаще совпал с меткой по всем четырём записям?",
+          "options": [
+            "Б",
+            "Поровну",
+            "А"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q2",
+          "title": "Что произошло в К3?",
+          "explanation": "В эталоне нет целевых голосов, обе версии назвали птицу.",
+          "reviewLabel": "Что произошло в К3?",
+          "options": [
+            "Обе версии поставили ложную метку",
+            "Б исправила ошибку",
+            "Обе версии пропустили голос"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "14–15",
+      "reviewPoints": [
+        "Считаю совпадения А и Б на К1–К4",
+        "Проверяю запись без целевых голосов",
+        "Объясняю, достаточно ли оснований выбрать версию Б"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Чтобы проверить, что версия стала лучше, я…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "16"
+    }
+  ]
+}

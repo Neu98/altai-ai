@@ -163,7 +163,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «На вставке Б при 20 см шарик трижды достиг флажка».</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие новые высоты проверили?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>16</td><td>64</td><td>67</td><td>69</td></tr><tr><td>18</td><td>68</td><td>70</td><td>72</td></tr><tr><td>20</td><td>70</td><td>73</td><td>74</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Где останавливался шарик?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Сработает ли прежняя настройка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Проверяю три запуска на вставке Б",
+        "Смотрю результаты более низких стартов",
+        "Уточняю смысл слова «минимальная»"
+      ]
     },
     {
       "screen": 8,
@@ -180,7 +185,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Можно ли перенести результат на вставку Б?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вставка и старт, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th><th scope=\"col\">Успешные пробы</th></tr></thead><tbody><tr><td>А · 16</td><td>82</td><td>84</td><td>86</td><td>3 из 3</td></tr><tr><td>Б · 16</td><td>64</td><td>67</td><td>69</td><td>0 из 3</td></tr><tr><td>Б · 18</td><td>68</td><td>70</td><td>72</td><td>2 из 3</td></tr><tr><td>Б · 20</td><td>70</td><td>73</td><td>74</td><td>3 из 3</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие новые высоты проверили?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>16</td><td>64</td><td>67</td><td>69</td></tr><tr><td>18</td><td>68</td><td>70</td><td>72</td></tr><tr><td>20</td><td>70</td><td>73</td><td>74</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Где останавливался шарик?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Сработает ли прежняя настройка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure></details>",
-      "slide": "10"
+      "slide": "10",
+      "reviewPoints": [
+        "Различаю поиск меньшей высоты и повторную проверку",
+        "Называю высоту старта на вставке Б",
+        "Задаю критерий для всей серии"
+      ]
     },
     {
       "screen": 9,
@@ -223,7 +233,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Считаю достижения отметки 70 см",
+        "Проверяю высоту старта по пределу выставки",
+        "Объясняю, готова ли вставка В"
+      ]
     },
     {
       "screen": 10,

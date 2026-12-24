@@ -1,0 +1,261 @@
+{
+  "grade": 7,
+  "lesson": 25,
+  "title": "Почему диагональ делает раму жёстче?",
+  "theme": "Жёсткость рамы и форма треугольника",
+  "summary": "Что изменилось у выставочного стенда?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_25_7_klass.docx",
+    "sha256": "2eebd650ac7677f5455ec6163927f41c9949cdd5919ce48ba697088626a32020",
+    "materials": {
+      "handout-1.pdf": "e6c22035b8aaff732e9cd9c2c68ac68f1149cab50c56e5289ca0df25deacff9a",
+      "scenario.pdf": "d5209382aed173a09f24e258b250e8112b317c85fc0c251704198eb2a725a5bf",
+      "presentation.pdf": "4f4bdcfb171d2ed1768cebc97fda6b707139bb8757c8707337e29b1ebe4c9da7",
+      "handout-1.docx": "54af53b439a55cd35544274eeb672e339909e60f0f11deacf96a0fcba3b98482",
+      "presentation.pptx": "720931b397e87f6f1bf47f277bcc541a997e52567641293ea381fe4e460d30b9",
+      "scenario.docx": "2eebd650ac7677f5455ec6163927f41c9949cdd5919ce48ba697088626a32020"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что изменилось у выставочного стенда?",
+      "body": "<p>Перед выставкой проверили макет рамы для плаката. Нижняя перекладина осталась на месте, а верхняя сместилась вправо. Сравните два положения. Что изменилось у рамы?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось у выставочного стенда?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Как при сдвиге расположились боковые планки?",
+          "explanation": "Верх сместился вправо при неподвижном основании.",
+          "reviewLabel": "Как при сдвиге расположились боковые планки?",
+          "options": [
+            "Наклонно",
+            "Вертикально",
+            "Горизонтально"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Почему рама меняет форму?",
+      "body": "<p>Углы рамы соединены подвижными шарнирами. Каждая планка сохраняет длину. В шарнире соседние планки поворачиваются, поэтому угол между ними может измениться.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что может меняться в шарнире?",
+          "explanation": "Шарнир позволяет планкам поворачиваться.",
+          "reviewLabel": "Что может меняться в шарнире?",
+          "options": [
+            "Угол между планками",
+            "Число планок",
+            "Длина планки"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Как меняется диагональ?",
+      "body": "<p>Сравните замеры рамы без распорки. Точки N и L — противоположные углы. Отрезок NL в таблице показывает расстояние между этими углами. Измерения сняты с виртуального макета.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение</th><th scope=\"col\">Перекладина, см</th><th scope=\"col\">Боковая планка, см</th><th scope=\"col\">Угол при N</th><th scope=\"col\">NL, см</th></tr></thead><tbody><tr><td>До сдвига</td><td>80</td><td>60</td><td>90°</td><td>100</td></tr><tr><td>После сдвига</td><td>80</td><td>60</td><td>≈ 53°</td><td>125,5</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "На сколько сантиметров выросла NL?",
+          "explanation": "Из 125,5 см вычти первоначальные 100 см.",
+          "reviewLabel": "На сколько сантиметров выросла NL?",
+          "mode": "short",
+          "answer": "25,5",
+          "accepted": [
+            "25,5"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s3q2",
+          "title": "Соединит ли планка 100 см точки N и L после сдвига?",
+          "explanation": "Расстояние стало больше длины планки.",
+          "reviewLabel": "Соединит ли планка 100 см точки N и L после сдвига?",
+          "options": [
+            "Нет",
+            "Да"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Почему треугольник сохраняет форму?",
+      "body": "<p>Три жёсткие планки, соединённые концами, образуют треугольник. Три длины определяют его форму. Чтобы изменить один из углов треугольника, пришлось бы изменить длину хотя бы одной его стороны.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какая планка образует треугольники?",
+      "body": "<p>В варианте Б стойка ST соединяет середины перекладин. В варианте В распорка NL соединяет противоположные углы. Обе планки закреплены на шарнирах. Найдите два треугольника в варианте В.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-5-2.svg\" alt=\"Схема к заданию «Какая планка образует треугольники?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Общая сторона двух треугольников",
+          "explanation": "Диагональ NL входит и в KLN, и в LMN.",
+          "reviewLabel": "Общая сторона двух треугольников",
+          "options": [
+            "NL",
+            "KL",
+            "ST"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как меняется диагональ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение</th><th scope=\"col\">Перекладина, см</th><th scope=\"col\">Боковая планка, см</th><th scope=\"col\">Угол при N</th><th scope=\"col\">NL, см</th></tr></thead><tbody><tr><td>До сдвига</td><td>80</td><td>60</td><td>90°</td><td>100</td></tr><tr><td>После сдвига</td><td>80</td><td>60</td><td>≈ 53°</td><td>125,5</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось у выставочного стенда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось у выставочного стенда?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Какой вариант пройдёт проверку?",
+      "body": "<p>В макете пробуют сдвинуть верхнюю перекладину вправо. Предскажите, в каком варианте форма рамы сохранится. Обоснуйте ответ до просмотра результатов.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Что есть у рамы</th></tr></thead><tbody><tr><td>А</td><td>Только четыре стороны</td></tr><tr><td>Б</td><td>Средняя стойка ST, 60 см</td></tr><tr><td>В</td><td>Распорка NL, 100 см</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Где длины сторон обоих треугольников зафиксированы?",
+          "explanation": "Жёсткая диагональ образует общую сторону двух треугольников.",
+          "reviewLabel": "Где длины сторон обоих треугольников зафиксированы?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "2"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какая планка образует треугольники?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-5-2.svg\" alt=\"Схема к заданию «Какая планка образует треугольники?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как меняется диагональ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение</th><th scope=\"col\">Перекладина, см</th><th scope=\"col\">Боковая планка, см</th><th scope=\"col\">Угол при N</th><th scope=\"col\">NL, см</th></tr></thead><tbody><tr><td>До сдвига</td><td>80</td><td>60</td><td>90°</td><td>100</td></tr><tr><td>После сдвига</td><td>80</td><td>60</td><td>≈ 53°</td><td>125,5</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось у выставочного стенда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось у выставочного стенда?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Достаточно ли средней стойки?",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Сдвиг</th><th scope=\"col\">Наблюдение</th></tr></thead><tbody><tr><td>А</td><td>Возможен</td><td>Углы изменились.</td></tr><tr><td>Б</td><td>Возможен</td><td>Стойка наклонилась, её длина сохранилась.</td></tr><tr><td>В</td><td>Заблокирован</td><td>Углы сохранились.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что происходит с прямыми углами в Б при перекосе?",
+          "explanation": "Стойка оставляет два четырёхугольника с подвижными углами.",
+          "reviewLabel": "Что происходит с прямыми углами в Б при перекосе?",
+          "options": [
+            "Меняются",
+            "Сохраняются"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «Выберите Б. Длина средней стойки равна длине боковых планок. Значит, стойка удержит прямые углы и рама не перекосится».</blockquote>",
+      "reviewPrevious": [
+        "s6q1"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Какой вариант пройдёт проверку?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Что есть у рамы</th></tr></thead><tbody><tr><td>А</td><td>Только четыре стороны</td></tr><tr><td>Б</td><td>Средняя стойка ST, 60 см</td></tr><tr><td>В</td><td>Распорка NL, 100 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какая планка образует треугольники?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-5-2.svg\" alt=\"Схема к заданию «Какая планка образует треугольники?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как меняется диагональ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение</th><th scope=\"col\">Перекладина, см</th><th scope=\"col\">Боковая планка, см</th><th scope=\"col\">Угол при N</th><th scope=\"col\">NL, см</th></tr></thead><tbody><tr><td>До сдвига</td><td>80</td><td>60</td><td>90°</td><td>100</td></tr><tr><td>После сдвига</td><td>80</td><td>60</td><td>≈ 53°</td><td>125,5</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось у выставочного стенда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось у выставочного стенда?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9",
+      "reviewPoints": [
+        "Объясняю поворот планок на шарнирах",
+        "Сравниваю длину NL до и после сдвига",
+        "Указываю, что меняет жёсткая распорка"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Что будет при сдвиге влево?",
+      "body": "<p>Вы сами выбираете направление контрольного сдвига. Объясните, что будете наблюдать на схеме В и какое изменение подтвердит или опровергнет сохранение формы.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Сдвиг</th><th scope=\"col\">Наблюдение</th></tr></thead><tbody><tr><td>А</td><td>Возможен</td><td>Углы изменились.</td></tr><tr><td>Б</td><td>Возможен</td><td>Стойка наклонилась, её длина сохранилась.</td></tr><tr><td>В</td><td>Заблокирован</td><td>Углы сохранились.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Сохранится ли форма В при попытке сдвига влево в модели?",
+          "explanation": "Жёсткая диагональ сохраняет длину и при сжатии.",
+          "reviewLabel": "Сохранится ли форма В при попытке сдвига влево в модели?",
+          "options": [
+            "Нет",
+            "Да"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Какой вариант пройдёт проверку?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Что есть у рамы</th></tr></thead><tbody><tr><td>А</td><td>Только четыре стороны</td></tr><tr><td>Б</td><td>Средняя стойка ST, 60 см</td></tr><tr><td>В</td><td>Распорка NL, 100 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какая планка образует треугольники?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-5-2.svg\" alt=\"Схема к заданию «Какая планка образует треугольники?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как меняется диагональ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение</th><th scope=\"col\">Перекладина, см</th><th scope=\"col\">Боковая планка, см</th><th scope=\"col\">Угол при N</th><th scope=\"col\">NL, см</th></tr></thead><tbody><tr><td>До сдвига</td><td>80</td><td>60</td><td>90°</td><td>100</td></tr><tr><td>После сдвига</td><td>80</td><td>60</td><td>≈ 53°</td><td>125,5</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось у выставочного стенда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось у выставочного стенда?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Куда поставить планку на новой раме?",
+      "body": "<p>У новой рамы углы P, Q, R, S. Нижняя перекладина закреплена. При попытке сдвига верхней перекладины влево нужно сохранить форму. Можно добавить одну планку, вдоль PQ или по PR.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-9-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-9-3.svg\" alt=\"Схема к заданию «Куда поставить планку на новой раме?». Открыть крупнее\"></a></figure><blockquote>Ответ ИИ. «Закрепите планку вдоль PQ. Длина верхней стороны будет постоянной, поэтому углы сохранятся».</blockquote><p>1. Какую планку выберете и какие углы она соединяет?</p><p>2. Назовите два треугольника, которые образует выбранная планка.</p><p>3. Почему планка вдоль PQ не устранит перекос?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Между какими точками поставить распорку?",
+          "explanation": "PR связывает противоположные углы и образует два треугольника.",
+          "reviewLabel": "Между какими точками поставить распорку?",
+          "options": [
+            "P и R",
+            "P и Q"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q2",
+          "title": "Почему вторая планка вдоль PQ не поможет?",
+          "explanation": "Длина PQ и так постоянна, шарниры по-прежнему допускают поворот.",
+          "reviewLabel": "Почему вторая планка вдоль PQ не поможет?",
+          "options": [
+            "Укоротит диагональ",
+            "Повторит уже жёсткую сторону",
+            "Зафиксирует все углы"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12",
+      "reviewPoints": [
+        "Называю углы для крепления распорки",
+        "Указываю два получившихся треугольника",
+        "Объясняю, что мешает сдвигу рамы"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Диагональ удерживает форму рамы, потому что…» или «Чтобы проверить совет ИИ об усилении рамы, я посмотрю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

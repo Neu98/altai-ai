@@ -1,0 +1,275 @@
+{
+  "grade": 8,
+  "lesson": 6,
+  "title": "Правда ли, что лёд с солью охлаждает газировку за минуту?",
+  "theme": "Сравнение способов охлаждения",
+  "summary": "Что должно произойти за одну минуту?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_06_8_klass.docx",
+    "sha256": "3c33284f580d3051b3a4f596f5d40ac1d1f93eb7bfcfc5d571ad97809b623011",
+    "materials": {
+      "handout-1.pdf": "4a1a15eaf5b218827a45d3021535f719963bef3cb6bbaedb654e3005ccb57b86",
+      "scenario.pdf": "f867d28464002e4a292b9e82da59118dc6a13d2c7be3638f7758226f1effff64",
+      "presentation.pdf": "2aad5c4fb34472f3dabbf639d9320f1192b73c784b13b16ca502c813a2641cd2",
+      "handout-1.docx": "4b34af120f7ed93dab0e1c8b8ae516a010fa39b9eec507a65171c0c16784260e",
+      "presentation.pptx": "18865ca5513e888a377f6dd5ddffdd60503be58613da622774e207deefd816c5",
+      "scenario.docx": "3c33284f580d3051b3a4f596f5d40ac1d1f93eb7bfcfc5d571ad97809b623011"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что должно произойти за одну минуту?",
+      "body": "<p>До подачи напитков осталась минута. В ролике обещают, что лёд с солью успеет охладить обычную банку газировки. В нашей задаче в центре напитка должно быть 10 °C или ниже. Что надо проверить?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-1-1.svg\" alt=\"Схема к заданию «Что должно произойти за одну минуту?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Через сколько секунд нужно проверить температуру в центре?",
+          "explanation": "Обещание относится к одной минуте.",
+          "reviewLabel": "Через сколько секунд нужно проверить температуру в центре?",
+          "mode": "short",
+          "answer": "60",
+          "accepted": [
+            "60"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Почему солёная смесь может быть холоднее?",
+      "body": "<p>Температура смеси воды и тающего льда без соли обычно близка к 0 °C. Растворённая соль понижает температуру замерзания воды. Часть льда тает. На это расходуется энергия смеси. В этой модели смесь с солью охладилась до −8 °C к началу пробы.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-2-2.svg\" alt=\"Схема к заданию «Почему солёная смесь может быть холоднее?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что происходит с температурой замерзания воды при растворении соли?",
+          "explanation": "Солёная смесь может оставаться жидкой при температуре ниже нуля.",
+          "reviewLabel": "Что происходит с температурой замерзания воды при растворении соли?",
+          "options": [
+            "Не меняется",
+            "Снижается",
+            "Растёт"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какие две пробы покажут эффект добавления соли?",
+      "body": "<p>Во всех пробах один и тот же напиток, одинаковые банки и ёмкости. Количество льда и воды до добавления соли одинаково. Банки погружают на одинаковую глубину на 60 секунд. Соль добавляют в смесь вокруг банки. Выберите две записи для проверки её эффекта.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Какую пару сравнить для проверки эффекта соли?",
+          "explanation": "В А и Г одинаковы объём и температура в начале.",
+          "reviewLabel": "Какую пару сравнить для проверки эффекта соли?",
+          "options": [
+            "А и Б",
+            "А и Г",
+            "А и В"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Что меняется в других парах?",
+      "body": "<p>Проба А — 330 мл при 22 °C без соли. Проба Б — 330 мл при 12 °C с солью. Проба В — 200 мл при 22 °C с солью.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "На сколько градусов остыл напиток?",
+      "body": "<p>Откройте результаты. Для каждой пробы выбранной пары вычтите из начальной температуры показание через 60 секунд. Сравните снижение за одинаковое время.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">Через 60 с, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td><td>20</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td><td>9</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td><td>17</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td><td>18</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Снижение температуры в А, °C",
+          "explanation": "За минуту температура изменилась с 22 до 20 °C.",
+          "reviewLabel": "Снижение температуры в А, °C",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s5q2",
+          "title": "Снижение температуры в Г, °C",
+          "explanation": "От начальных 22 °C отними 18 °C.",
+          "reviewLabel": "Снижение температуры в Г, °C",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие две пробы покажут эффект добавления соли?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Почему солёная смесь может быть холоднее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-2-2.svg\" alt=\"Схема к заданию «Почему солёная смесь может быть холоднее?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что должно произойти за одну минуту?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-1-1.svg\" alt=\"Схема к заданию «Что должно произойти за одну минуту?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Успел ли напиток стать достаточно холодным?",
+      "body": "<p>Условие подачи — 10 °C или ниже в центре напитка. Проверьте его для пробы Г. Сформулируйте два вывода о том, насколько охладился напиток и достиг ли нужной температуры.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-6-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-6-3.svg\" alt=\"Схема к заданию «Успел ли напиток стать достаточно холодным?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Температура в центре пробы Г через минуту, °C",
+          "explanation": "Найди пробу Г и проверь показание в центре именно через 60 секунд.",
+          "reviewLabel": "Температура в центре пробы Г через минуту, °C",
+          "mode": "short",
+          "answer": "18",
+          "accepted": [
+            "18"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. На сколько градусов остыл напиток?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">Через 60 с, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td><td>20</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td><td>9</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td><td>17</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td><td>18</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие две пробы покажут эффект добавления соли?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Почему солёная смесь может быть холоднее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-2-2.svg\" alt=\"Схема к заданию «Почему солёная смесь может быть холоднее?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что должно произойти за одну минуту?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-1-1.svg\" alt=\"Схема к заданию «Что должно произойти за одну минуту?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какие строки подтверждают вывод?",
+      "body": "<p>Сначала запишите свой вывод. Затем сравните два ответа помощника. Для каждого проверьте пару проб, начальные условия и температуру через минуту.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-6-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-6-3.svg\" alt=\"Схема к заданию «Успел ли напиток стать достаточно холодным?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что мешает приписать всю разницу в А и Б соли?",
+          "explanation": "В А начали с 22 °C, а в Б с 12 °C.",
+          "reviewLabel": "Что мешает приписать всю разницу в А и Б соли?",
+          "options": [
+            "Разная длительность",
+            "Разный объём",
+            "Разная температура в начале"
+          ],
+          "answer": "2"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «В А и Б по 330 мл. Через минуту в А 20 °C, а в Б 9 °C. В этих пробах первая порога не достигла, вторая достигла. Разницу конечных температур можно отнести к соли.»</blockquote><blockquote>Ответ ИИ Б. «Сравню А и Г: по 330 мл и начальные 22 °C. За минуту снижение составило 2 и 4 °C. В Г с солью охлаждение сильнее, а конечные 18 °C выше заданных 10 °C.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. На сколько градусов остыл напиток?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">Через 60 с, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td><td>20</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td><td>9</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td><td>17</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td><td>18</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие две пробы покажут эффект добавления соли?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Почему солёная смесь может быть холоднее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-2-2.svg\" alt=\"Схема к заданию «Почему солёная смесь может быть холоднее?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что должно произойти за одну минуту?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-1-1.svg\" alt=\"Схема к заданию «Что должно произойти за одну минуту?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сверяю начальные температуры напитков",
+        "Выбираю пробы с одинаковым стартом",
+        "Сравниваю охлаждение за один промежуток"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Чего не хватает для вывода о напитке из холодильника?",
+      "body": "<p>В пробе Б охлаждали 330 мл напитка, который начинал при 12 °C. Со льдом, водой и солью через минуту получили 9 °C. Какую пробу добавить, чтобы узнать, дала ли соль преимущество при таком старте?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-6-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-6-3.svg\" alt=\"Схема к заданию «Успел ли напиток стать достаточно холодным?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какое условие изменить для контрольной пробы?",
+          "explanation": "Сохрани 330 мл, начальные 12 °C и 60 секунд, чтобы проверить одно изменение.",
+          "reviewLabel": "Какое условие изменить для контрольной пробы?",
+          "options": [
+            "Увеличить объём",
+            "Убрать соль",
+            "Изменить время"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. На сколько градусов остыл напиток?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">Через 60 с, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td><td>20</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td><td>9</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td><td>17</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td><td>18</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие две пробы покажут эффект добавления соли?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Почему солёная смесь может быть холоднее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-2-2.svg\" alt=\"Схема к заданию «Почему солёная смесь может быть холоднее?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что должно произойти за одну минуту?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-1-1.svg\" alt=\"Схема к заданию «Что должно произойти за одну минуту?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли подтвердить обещание для 250 мл?",
+      "body": "<p>В новой серии нужно охладить 250 мл напитка с 14 °C до 10 °C или ниже. Все показания относятся к центру напитка. Помимо указанных в журнале различий, условия одинаковы.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">Через 60 с, °C</th></tr></thead><tbody><tr><td>Д</td><td>Без соли</td><td>250</td><td>14</td><td>12</td></tr><tr><td>Е</td><td>С солью</td><td>200</td><td>14</td><td>9</td></tr><tr><td>Ж</td><td>С солью</td><td>250</td><td>14</td><td>10</td></tr></tbody></table></div><blockquote>Вывод ИИ для проверки. «Сравните Д и Е. В Е через минуту 9 °C, значит обещание для 250 мл подтверждено».</blockquote><p>1. Какие пробы позволяют проверить эффект соли для 250 мл? Почему проба Е не подходит для этого сравнения?</p><p>2. На сколько градусов снизилась температура в каждой пробе выбранной пары?</p><p>3. Подтвердилось ли обещание для 250 мл при старте с 14 °C? Приведите подходящую строку.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какая пара подходит для проверки эффекта соли при 250 мл?",
+          "explanation": "В Е только 200 мл.",
+          "reviewLabel": "Какая пара подходит для проверки эффекта соли при 250 мл?",
+          "options": [
+            "Е и Ж",
+            "Д и Е",
+            "Д и Ж"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "Снижение температуры в Ж, °C",
+          "explanation": "За минуту температура изменилась с 14 до 10 °C.",
+          "reviewLabel": "Снижение температуры в Ж, °C",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s9q3",
+          "title": "Выполнено ли обещание в Ж?",
+          "explanation": "Ровно 10 °C тоже соответствует условию.",
+          "reviewLabel": "Выполнено ли обещание в Ж?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12",
+      "reviewPoints": [
+        "Проверяю объём напитка в пробах",
+        "Сравниваю начало и конец минуты",
+        "Учитываю, подходит ли ровно 10 °C"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Для честного сравнения я проверю…» или «Чтобы сказать „готово за минуту“, мне нужно…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

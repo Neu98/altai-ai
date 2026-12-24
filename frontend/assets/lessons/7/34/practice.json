@@ -157,7 +157,12 @@
       ],
       "revealContent": "<blockquote>Текст для запроса 2. «При 1,0 м/с на линолеуме М прошла 32 см, Н — 44 см. На резиновом покрытии М прошла 38 см, Н — 30 см».</blockquote><blockquote>Ответ ИИ 1. «Сравнивать М и Н можно на линолеуме и на резиновом покрытии при 1,0 м/с. Пути М и Н — 32 и 44 см на линолеуме, 38 и 30 см на резине. На плитке нужен замер Н при 1,0 м/с».</blockquote><blockquote>Ответ ИИ 2. «М лучше тормозит на гладком полу, Н — на мягком».</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие записи годятся для вывода?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Покрытие</th><th scope=\"col\">М · скорость, м/с</th><th scope=\"col\">М · путь, см</th><th scope=\"col\">Н · скорость, м/с</th><th scope=\"col\">Н · путь, см</th></tr></thead><tbody><tr><td>Линолеум</td><td>1,0</td><td>32</td><td>1,0</td><td>44</td></tr><tr><td>Резиновое покрытие</td><td>1,0</td><td>38</td><td>1,0</td><td>30</td></tr><tr><td>Плитка</td><td>1,0</td><td>40</td><td>0,8</td><td>34</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. От какой отметки отсчитывают путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какое обещание проверяет редакция?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сверяю скорости и пути с журналом",
+        "Называю испытанные покрытия",
+        "Отмечаю, где ответ выходит за пределы опыта"
+      ]
     },
     {
       "screen": 8,
@@ -174,7 +179,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Какую часть работы поручить ИИ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Выбор</th><th scope=\"col\">Запрос или действие</th></tr></thead><tbody><tr><td>1. Попросить сверить данные</td><td>«По журналу назови сопоставимые покрытия, скорости и пути. Какой замер нужен на плитке?»</td></tr><tr><td>2. Попросить отредактировать</td><td>«Сократи фразу. Сохрани покрытия, скорость 1,0 м/с и все четыре длины пути».</td></tr><tr><td>3. Сверить самостоятельно</td><td>Проверить скорости и пути по журналу. Записать фразу для читателя.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие записи годятся для вывода?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Покрытие</th><th scope=\"col\">М · скорость, м/с</th><th scope=\"col\">М · путь, см</th><th scope=\"col\">Н · скорость, м/с</th><th scope=\"col\">Н · путь, см</th></tr></thead><tbody><tr><td>Линолеум</td><td>1,0</td><td>32</td><td>1,0</td><td>44</td></tr><tr><td>Резиновое покрытие</td><td>1,0</td><td>38</td><td>1,0</td><td>30</td></tr><tr><td>Плитка</td><td>1,0</td><td>40</td><td>0,8</td><td>34</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. От какой отметки отсчитывают путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какое обещание проверяет редакция?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure></details>",
-      "slide": "10"
+      "slide": "10",
+      "reviewPoints": [
+        "Называю задачу из курса физики",
+        "Показываю, какие данные определили решение",
+        "Описываю собственную проверку выбранного результата"
+      ]
     },
     {
       "screen": 9,
@@ -235,7 +245,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Сравниваю насосы при равных объёмах воды",
+        "Привожу расход энергии на двух высотах",
+        "Проверяю обещание экономии при любой высоте"
+      ]
     },
     {
       "screen": 10,

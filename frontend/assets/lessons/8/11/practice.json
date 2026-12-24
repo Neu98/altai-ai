@@ -1,0 +1,244 @@
+{
+  "grade": 8,
+  "lesson": 11,
+  "title": "Капли скатываются с ткани. Значит, кроссовки не промокнут?",
+  "theme": "Водоотталкивающая ткань и защита обуви",
+  "summary": "Что автор показал и что пообещал?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_11_8_klass.docx",
+    "sha256": "2796fd3c275e1681b5131ce6ee1ebd8919c8d366907a89e5023d2d54b270f3ac",
+    "materials": {
+      "handout-1.pdf": "72eb95d320c4c8c205c16b704d8daf87ca2241b60fac877fed923fc2c258e803",
+      "scenario.pdf": "8d1e8492df7f4c1a2e00d800cf1893bb278e3d774db82cb0a17cd853235bd527",
+      "presentation.pdf": "53767b7b8a105fba8af2dc397a07913612034373fccf171314d0fe71ca0fe5f1",
+      "handout-1.docx": "0155b0f89e4a5f35d4c735a5dfb2fac3f2003dfb283892b0c9405834b3665518",
+      "presentation.pptx": "dfaa21a6532a96af3d524c18050fcd8d190d42522767a765c9ae3d948d77892c",
+      "scenario.docx": "2796fd3c275e1681b5131ce6ee1ebd8919c8d366907a89e5023d2d54b270f3ac"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что автор показал и что пообещал?",
+      "body": "<p>По дороге домой после дождя приходится пройти через лужу. В обзоре обуви автор показывает, что капли скатываются с ткани, и обещает «Даже в луже внутри сухо!» Проверьте, о чём говорит показанный кадр.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-1-1.svg\" alt=\"Схема к заданию «Что автор показал и что пообещал?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что видно непосредственно на кадре?",
+          "explanation": "Кадр показывает только наружную поверхность.",
+          "reviewLabel": "Что видно непосредственно на кадре?",
+          "options": [
+            "Швы не пропускают воду",
+            "Внутри обуви сухо",
+            "Капли скатываются с ткани"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Почему капли выглядят по-разному?",
+      "body": "<p>Молекулы воды притягиваются друг к другу. Благодаря поверхностному натяжению капля стремится сохранить округлую форму. На хорошо смачиваемой поверхности капля сильнее растекается. На слабо смачиваемой поверхности область контакта меньше.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-2-2.svg\" alt=\"Схема к заданию «Почему капли выглядят по-разному?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Где смачивание сильнее?",
+          "explanation": "При сильном смачивании увеличивается область контакта с поверхностью.",
+          "reviewLabel": "Где смачивание сильнее?",
+          "options": [
+            "Капля почти круглая",
+            "Капля расплылась"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что показывает запись А?",
+      "body": "<p>Три капли нанесли на наклонный образец наружной ткани. Через 30 секунд они оказались в поддоне. Обратную сторону образца в ролике не осматривали.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-3-3.svg\" alt=\"Схема к заданию «Что показывает запись А?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Что проверили в А?",
+          "explanation": "Следили за тремя каплями на лицевой стороне ткани. Состояние изнанки не измеряли.",
+          "reviewLabel": "Что проверили в А?",
+          "options": [
+            "Пропускают ли воду швы",
+            "Скатились ли капли",
+            "Осталась ли сухой изнанка"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какой кадр добавить к записи А?",
+      "body": "<p>Выберите, что попросить для проверки прохождения воды через образец. Первый вариант — крупный план верхней стороны. Второй — состояние сухой впитывающей полоски под образцом до и после пробы.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Было ли сухо внутри после пробы Б?",
+      "body": "<p>В носок целой кроссовки положили сухую салфетку. Обувь стояла две минуты в воде глубиной 2 см. Вода была ниже верхнего края, брызг не было. Снаружи обувь вытерли, затем вынули салфетку сухими руками.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-5-4.svg\" alt=\"Схема к заданию «Было ли сухо внутри после пробы Б?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Зачем вытерли обувь снаружи?",
+          "explanation": "Капля снаружи могла исказить результат проверки.",
+          "reviewLabel": "Зачем вытерли обувь снаружи?",
+          "options": [
+            "Не занести влагу на салфетку при извлечении",
+            "Высушить салфетку внутри",
+            "Проверить глубину воды"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что показывает запись А?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-3-3.svg\" alt=\"Схема к заданию «Что показывает запись А?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему капли выглядят по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-2-2.svg\" alt=\"Схема к заданию «Почему капли выглядят по-разному?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что автор показал и что пообещал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-1-1.svg\" alt=\"Схема к заданию «Что автор показал и что пообещал?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Почему результаты А и Б совместимы?",
+      "body": "<p>Сравните записи А и Б. Назовите объект, условия и результат каждой пробы. Проверьте, какая запись отвечает на обещание о луже.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Что испытывали</th><th scope=\"col\">Условия</th><th scope=\"col\">Что зафиксировали</th></tr></thead><tbody><tr><td>А</td><td>Образец наружной ткани</td><td>Три капли, наклон, 30 с</td><td>Капли скатились. Изнанку не проверяли.</td></tr><tr><td>Б</td><td>Целая кроссовка</td><td>Вода глубиной 2 см, 2 мин</td><td>Салфетка внутри стала влажной.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какая запись проверяет обещание о луже?",
+          "explanation": "Только в Б испытали целую обувь в воде и проверили её изнутри.",
+          "reviewLabel": "Какая запись проверяет обещание о луже?",
+          "options": [
+            "Б",
+            "А",
+            "Обе одинаково"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Было ли сухо внутри после пробы Б?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-5-4.svg\" alt=\"Схема к заданию «Было ли сухо внутри после пробы Б?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что показывает запись А?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-3-3.svg\" alt=\"Схема к заданию «Что показывает запись А?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему капли выглядят по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-2-2.svg\" alt=\"Схема к заданию «Почему капли выглядят по-разному?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что автор показал и что пообещал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-1-1.svg\" alt=\"Схема к заданию «Что автор показал и что пообещал?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какой ответ ИИ учитывает оба испытания?",
+      "body": "<p>Сначала напишите свой вывод об обещании из обзора. Затем сравните два ответа ИИ. Отметьте, где ответ совпадает с наблюдением, а где выходит за пределы данных.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Что испытывали</th><th scope=\"col\">Условия</th><th scope=\"col\">Что зафиксировали</th></tr></thead><tbody><tr><td>А</td><td>Образец наружной ткани</td><td>Три капли, наклон, 30 с</td><td>Капли скатились. Изнанку не проверяли.</td></tr><tr><td>Б</td><td>Целая кроссовка</td><td>Вода глубиной 2 см, 2 мин</td><td>Салфетка внутри стала влажной.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Чего нельзя установить по пятну на салфетке?",
+          "explanation": "Вода могла проникнуть через ткань или соединение деталей.",
+          "reviewLabel": "Чего нельзя установить по пятну на салфетке?",
+          "options": [
+            "Точный путь воды",
+            "Наличие влаги в носке"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «В А три капли скатились с лицевой стороны образца. Такой результат соответствует отталкиванию капель на ткани. Его можно распространить на кроссовку из этой ткани при неглубоком погружении.»</blockquote><blockquote>Ответ ИИ Б. «В А наблюдали только скатывание капель. В Б проверили целую кроссовку: при глубине 2 см за две минуты салфетка внутри стала влажной. Для этой пробы сухость обуви не подтвердилась.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Было ли сухо внутри после пробы Б?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-5-4.svg\" alt=\"Схема к заданию «Было ли сухо внутри после пробы Б?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что показывает запись А?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-3-3.svg\" alt=\"Схема к заданию «Что показывает запись А?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему капли выглядят по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-2-2.svg\" alt=\"Схема к заданию «Почему капли выглядят по-разному?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что автор показал и что пообещал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-1-1.svg\" alt=\"Схема к заданию «Что автор показал и что пообещал?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9",
+      "reviewPoints": [
+        "Описываю капли на образце материала",
+        "Учитываю состояние обуви внутри после погружения",
+        "Проверяю, можно ли перенести вывод на всю обувь"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Что запросить для прогноза о прогулке под дождём?",
+      "body": "<p>Друг спрашивает, останется ли обувь сухой внутри после пяти минут под брызгами сверху. Доступны две записи. Первая — крупный план капель на ткани. Вторая — пять минут брызг на целую кроссовку с осмотром салфетки внутри до и после.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Что испытывали</th><th scope=\"col\">Условия</th><th scope=\"col\">Что зафиксировали</th></tr></thead><tbody><tr><td>А</td><td>Образец наружной ткани</td><td>Три капли, наклон, 30 с</td><td>Капли скатились. Изнанку не проверяли.</td></tr><tr><td>Б</td><td>Целая кроссовка</td><td>Вода глубиной 2 см, 2 мин</td><td>Салфетка внутри стала влажной.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какую запись запросить?",
+          "explanation": "Вторая воспроизводит пять минут брызг и проверяет влагу внутри.",
+          "reviewLabel": "Какую запись запросить?",
+          "options": [
+            "Вторую",
+            "Первую"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Было ли сухо внутри после пробы Б?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-5-4.svg\" alt=\"Схема к заданию «Было ли сухо внутри после пробы Б?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что показывает запись А?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-3-3.svg\" alt=\"Схема к заданию «Что показывает запись А?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему капли выглядят по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-2-2.svg\" alt=\"Схема к заданию «Почему капли выглядят по-разному?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что автор показал и что пообещал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-1-1.svg\" alt=\"Схема к заданию «Что автор показал и что пообещал?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Как написать точный отзыв о другой кроссовке?",
+      "body": "<p>В новом обзоре испытали другую модель обуви и образец её наружной ткани. ИИ написал «Запись Г показала, что в глубоких лужах внутри будет сухо». Проверьте этот вывод.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Что испытывали</th><th scope=\"col\">Условия</th><th scope=\"col\">Что зафиксировали</th></tr></thead><tbody><tr><td>В</td><td>Образец ткани</td><td>Три капли, наклон, 30 с</td><td>Капли скатились. Изнанку не проверяли.</td></tr><tr><td>Г</td><td>Целая кроссовка</td><td>Брызги сверху, 5 мин</td><td>Салфетка внутри осталась сухой.</td></tr></tbody></table></div><p>1. Что проверили в записях В и Г? Назовите объекты и результаты.</p><p>2. Что можно сказать о целой кроссовке по Г? Назовите длительность, воздействие и результат.</p><p>3. Достаточно ли Г для вывода о глубокой луже? Какие условия и какое наблюдение нужны в дополнительной записи?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Что подтверждено в Г?",
+          "explanation": "В Г обувь обрызгивали сверху, погружения не было.",
+          "reviewLabel": "Что подтверждено в Г?",
+          "options": [
+            "Сухость в глубокой луже",
+            "Полная защита при любом дожде",
+            "Салфетка сухая после пяти минут брызг"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "Чем проверить обещание про лужи?",
+          "explanation": "Проверка должна воспроизводить ходьбу по воде и показывать состояние внутри.",
+          "reviewLabel": "Чем проверить обещание про лужи?",
+          "options": [
+            "Испытанием целой обуви в движении при заданной глубине и времени с проверкой внутри",
+            "Повтором брызг сверху",
+            "Съёмкой капель на ткани крупнее"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11",
+      "reviewPoints": [
+        "Различаю брызги сверху и погружение",
+        "Называю условия ходьбы по воде",
+        "Предлагаю способ проверить влагу внутри обуви"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если в обзоре капли скатываются с ткани, я ещё проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "12"
+    }
+  ]
+}

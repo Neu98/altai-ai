@@ -40,7 +40,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Описываю линию трека у дома",
+        "Сопоставляю её с проходами на местности",
+        "Называю точки маршрута для проверки"
+      ]
     },
     {
       "screen": 2,
@@ -205,7 +210,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «За 10 секунд смещение по y от соседней отметки до точки 3 составило 40 м при пределе пути 30 м. Точку 3 исключаю, а линия между соседними точками теперь точно показывает маршрут.»</blockquote><blockquote>Ответ ИИ Б. «Точка 3 попала внутрь контура дома, хотя маршрут описан как уличный. Отметку стоит проверить. По её положению можно установить, что причиной ошибки был сигнал, отражённый от стены.»</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какая запись оказалась внутри дома?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>10</td><td>20</td></tr><tr><td>2</td><td>10</td><td>30</td><td>20</td></tr><tr><td>3</td><td>20</td><td>60</td><td>60</td></tr><tr><td>4</td><td>30</td><td>50</td><td>20</td></tr><tr><td>5</td><td>40</td><td>70</td><td>20</td></tr><tr><td>6</td><td>50</td><td>90</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Откуда на карте берутся точки и линия?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что удивило бегуна на карте?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Оцениваю возможное расстояние за время пробежки",
+        "Учитываю положение спорной точки на карте",
+        "Объясняю, что останется неизвестным после её удаления"
+      ]
     },
     {
       "screen": 8,
@@ -269,7 +279,12 @@
       ],
       "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Для участка 2–4 закройте точку 3. Предложите два разных маршрута на схеме за эти 20 секунд, укажите ограничение длины и назовите наблюдение, которое различит ваши версии.</p></details>",
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Нахожу предел пути за пять секунд",
+        "Проверяю оба перехода у Л по смещению вдоль оси",
+        "Обосновываю сомнение в отметке трекера"
+      ]
     },
     {
       "screen": 10,

@@ -183,7 +183,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ. «100 см — это 1000 мм. У детали А длина 1000 мм, поэтому её отверстия совпадут с креплениями».</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Как найти расстояние между отверстиями?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Длина, мм</th><th scope=\"col\">Левый отступ, мм</th><th scope=\"col\">Правый отступ, мм</th></tr></thead><tbody><tr><td>А</td><td>1000</td><td>20</td><td>30</td></tr><tr><td>Б</td><td>1050</td><td>20</td><td>30</td></tr><tr><td>В</td><td>1050</td><td>20</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Между какими точками отложены размеры?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-3-2.svg\" alt=\"Схема к заданию «Между какими точками отложены размеры?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какие точки должна соединить распорка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-1-1.svg\" alt=\"Схема к заданию «Какие точки должна соединить распорка?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Перевожу длину в миллиметры",
+        "Различаю длину детали и расстояние между креплениями",
+        "Учитываю оба отступа для Б"
+      ]
     },
     {
       "screen": 8,
@@ -200,7 +205,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Какие размеры сравнил ИИ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Между центрами, мм</th><th scope=\"col\">Совмещение с креплениями</th></tr></thead><tbody><tr><td>А</td><td>1000 − 20 − 30 = 950</td><td>Не совпадает</td></tr><tr><td>Б</td><td>1050 − 20 − 30 = 1000</td><td>Совпадает</td></tr><tr><td>В</td><td>1050 − 20 − 20 = 1010</td><td>Не совпадает</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Как найти расстояние между отверстиями?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Длина, мм</th><th scope=\"col\">Левый отступ, мм</th><th scope=\"col\">Правый отступ, мм</th></tr></thead><tbody><tr><td>А</td><td>1000</td><td>20</td><td>30</td></tr><tr><td>Б</td><td>1050</td><td>20</td><td>30</td></tr><tr><td>В</td><td>1050</td><td>20</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Между какими точками отложены размеры?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-3-2.svg\" alt=\"Схема к заданию «Между какими точками отложены размеры?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какие точки должна соединить распорка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-1-1.svg\" alt=\"Схема к заданию «Какие точки должна соединить распорка?». Открыть крупнее\"></a></figure></details>",
-      "slide": "10–11"
+      "slide": "10–11",
+      "reviewPoints": [
+        "Сверяю правый центр Б с отметкой L",
+        "Указываю сторону и величину смещения у В",
+        "Объясняю различие правыми отступами"
+      ]
     },
     {
       "screen": 9,
@@ -256,7 +266,12 @@
         }
       ],
       "independent": true,
-      "slide": "12–13"
+      "slide": "12–13",
+      "reviewPoints": [
+        "Привожу 90 см и размеры деталей к одной единице",
+        "Вычитаю оба отступа у Г и Д",
+        "Обосновываю выбор по расстоянию между центрами"
+      ]
     },
     {
       "screen": 10,

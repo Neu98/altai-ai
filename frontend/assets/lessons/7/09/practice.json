@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Нахожу кадр нажатия на тормоз",
+        "Слежу за положением самоката после нажатия",
+        "Объясняю, как заметить момент остановки"
+      ]
     },
     {
       "screen": 2,
@@ -109,7 +114,12 @@
         }
       ],
       "pause": true,
-      "slide": "5"
+      "slide": "5",
+      "reviewPoints": [
+        "Объясняю, что самокат уже двигался",
+        "Описываю постепенное снижение скорости",
+        "Связываю время торможения с пройденным путём"
+      ]
     },
     {
       "screen": 5,
@@ -174,7 +184,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «Торможение началось у отметки 3 м в 1 с. Остановка — у 7,5 м в 4 с. Тормозной путь равен 7,5 − 3 = 4,5 м».</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие две отметки нужны</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th><th scope=\"col\">Событие</th></tr></thead><tbody><tr><td>0 с</td><td>0 м</td><td>Начало записи</td></tr><tr><td>1 с</td><td>3 м</td><td>Начало торможения</td></tr><tr><td>2 с</td><td>5,5 м</td><td>Торможение</td></tr><tr><td>3 с</td><td>7 м</td><td>Торможение</td></tr><tr><td>4 с</td><td>7,5 м</td><td>Остановка</td></tr><tr><td>5 с</td><td>7,5 м</td><td>Самокат стоит</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Пути за равные промежутки</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что видно на трёх кадрах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Выбираю две отметки журнала",
+        "Вычитаю путь до начала торможения",
+        "Сверяю результат с объяснением ИИ"
+      ]
     },
     {
       "screen": 8,
@@ -251,7 +266,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Нахожу путь за каждую секунду",
+        "Сравниваю скорости в конце записи",
+        "Указываю, какой части торможения не видно"
+      ]
     },
     {
       "screen": 10,

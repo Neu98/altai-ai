@@ -1,0 +1,278 @@
+{
+  "grade": 8,
+  "lesson": 12,
+  "title": "Откуда в кроссовке вода после лужи?",
+  "theme": "Проверка швов и материала верха",
+  "summary": "Показывает ли мокрое пятно, откуда пришла вода?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_12_8_klass.docx",
+    "sha256": "7ab388e5f950e2ed29b5e19d3bb484f8dcd1069954e090f6900e28fd0e51335d",
+    "materials": {
+      "handout-1.pdf": "f8e4a8e80c5a460060bcec55a6adbf337ed4cd86f0271ec1af6ab5bdebc101b4",
+      "scenario.pdf": "da6512ab6951c5467dca97ef8a76b6c85cf0922dffec473163cf6f474d846d38",
+      "presentation.pdf": "c4400acc96cb92967c2099585d74656dfa5ad6477b01958b1122c2f904917443",
+      "handout-1.docx": "a693e028f37c5e3bc87d7f9ba308bc5a7c1c6824129e8bdf8587b6ca63725245",
+      "presentation.pptx": "a83aa2063e74a7656d81e82c24fe8620dd1cd0e0577a2cde0156a6cdf88cd5d0",
+      "scenario.docx": "7ab388e5f950e2ed29b5e19d3bb484f8dcd1069954e090f6900e28fd0e51335d"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Показывает ли мокрое пятно, откуда пришла вода?",
+      "body": "<p>Ребята пробежали через лужу по дороге домой. На одну кроссовку попали брызги. Изнутри мокро у пальцев. Один ученик считает, что протёк шов, другой подозревает, что вода попала сверху.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли мокрое пятно, откуда пришла вода?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что установлено по мокрому пятну?",
+          "explanation": "Вода могла стечь к носку из другого места.",
+          "reviewLabel": "Что установлено по мокрому пятну?",
+          "options": [
+            "Вода попала сверху",
+            "Влага есть у пальцев",
+            "Протекает шов"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что нужно изменить, чтобы проверить один путь?",
+      "body": "<p>Вода может пройти через материал, через шов между деталями или затечь сверху. Чтобы проверить один путь, в модели закрывают только выбранный участок. Уровень воды и время сохраняют. Чем глубже погружён участок, тем больше давление воды на него.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-2-2.svg\" alt=\"Схема к заданию «Что нужно изменить, чтобы проверить один путь?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что происходит с давлением воды на шов при большей глубине?",
+          "explanation": "Чем выше слой воды над участком, тем больше давление.",
+          "reviewLabel": "Что происходит с давлением воды на шов при большей глубине?",
+          "options": [
+            "Растёт",
+            "Не меняется",
+            "Уменьшается"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какая пара подходит для проверки шва?",
+      "body": "<p>В А, Б и В одна кроссовка стоит в слое воды глубиной 2 см две минуты. Вода ниже верхнего отверстия, брызг сверху нет. В таблице указано, какие участки закрыли непроницаемой накладкой. Выберите пару для проверки шва и пару для проверки участка ткани.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td></tr><tr><td>Б</td><td>Закрыт только шов</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-3-3.svg\" alt=\"Схема к заданию «Какая пара подходит для проверки шва?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Пара для проверки шва",
+          "explanation": "В А и Б меняется только защита шва.",
+          "reviewLabel": "Пара для проверки шва",
+          "options": [
+            "Б и В",
+            "А и В",
+            "А и Б"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s3q2",
+          "title": "Пара для проверки ткани",
+          "explanation": "Контрольную пробу А сравнивают с накладкой только на ткани.",
+          "reviewLabel": "Пара для проверки ткани",
+          "options": [
+            "Б и В",
+            "А и В",
+            "А и Б"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "4–5"
+    },
+    {
+      "screen": 4,
+      "title": "Почему Б и В не заменят контрольную пробу А?",
+      "body": "<p>В пробе Б закрыли только шов. В пробе В закрыли только участок ткани. Можно ли по этой паре отдельно проверить шов?</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "6"
+    },
+    {
+      "screen": 5,
+      "title": "Какая накладка изменила результат в нижней пробе?",
+      "body": "<p>Откройте результаты. Сопоставьте А с Б и А с В. Проверьте, в какой паре изменилось состояние салфетки.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th><th scope=\"col\">Салфетка после</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td><td>Влажная</td></tr><tr><td>Б</td><td>Закрыт только шов</td><td>Сухая</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td><td>Влажная</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какая защита изменила результат?",
+          "explanation": "Только в Б салфетка осталась сухой.",
+          "reviewLabel": "Какая защита изменила результат?",
+          "options": [
+            "Участка ткани",
+            "Обе",
+            "Шва"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какая пара подходит для проверки шва?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td></tr><tr><td>Б</td><td>Закрыт только шов</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-3-3.svg\" alt=\"Схема к заданию «Какая пара подходит для проверки шва?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что нужно изменить, чтобы проверить один путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-2-2.svg\" alt=\"Схема к заданию «Что нужно изменить, чтобы проверить один путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли мокрое пятно, откуда пришла вода?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли мокрое пятно, откуда пришла вода?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 6,
+      "title": "Может ли вода попасть внутрь сверху?",
+      "body": "<p>В Г и Д брызги направляли сверху по 30 секунд. Ткань и швы в обеих пробах защищены одинаково. В Г отверстие оставили открытым, в Д закрыли.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-6-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-6-4.svg\" alt=\"Схема к заданию «Может ли вода попасть внутрь сверху?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой путь проверяют Г и Д?",
+          "explanation": "Ткань и швы защищены одинаково, меняется только защита отверстия.",
+          "reviewLabel": "Какой путь проверяют Г и Д?",
+          "options": [
+            "Через шов",
+            "Через ткань",
+            "Сверху через отверстие"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какая накладка изменила результат в нижней пробе?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th><th scope=\"col\">Салфетка после</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td><td>Влажная</td></tr><tr><td>Б</td><td>Закрыт только шов</td><td>Сухая</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td><td>Влажная</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какая пара подходит для проверки шва?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td></tr><tr><td>Б</td><td>Закрыт только шов</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-3-3.svg\" alt=\"Схема к заданию «Какая пара подходит для проверки шва?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что нужно изменить, чтобы проверить один путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-2-2.svg\" alt=\"Схема к заданию «Что нужно изменить, чтобы проверить один путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли мокрое пятно, откуда пришла вода?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли мокрое пятно, откуда пришла вода?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Какой вывод относится к нужной пробе?",
+      "body": "<p>Сначала запишите вывод о нижней пробе и о брызгах сверху. Затем сравните два ответа ИИ. Отметьте, какой результат помощник использовал и распространяется ли он на первый случай из истории.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-6-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-6-4.svg\" alt=\"Схема к заданию «Может ли вода попасть внутрь сверху?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой ответ учитывает обе пары без переноса вывода на исходную историю?",
+          "explanation": "В исходной истории были и лужа, и брызги. Б опирается на одно воздействие.",
+          "reviewLabel": "Какой ответ учитывает обе пары без переноса вывода на исходную историю?",
+          "options": [
+            "Оба",
+            "Б",
+            "А"
+          ],
+          "answer": "2"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «Сравнение А и Б поддерживает версию о шве при погружении на 2 см. Г и Д показывают возможность попадания воды сверху при брызгах. В исходной ситуации действовали оба условия.»</blockquote><blockquote>Ответ ИИ Б. «В Б после защиты шва салфетка осталась сухой. Это указывает на роль шва в пробе погружения. Сухая салфетка даёт основание считать шов главным путём и в исходной ситуации с брызгами.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какая накладка изменила результат в нижней пробе?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th><th scope=\"col\">Салфетка после</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td><td>Влажная</td></tr><tr><td>Б</td><td>Закрыт только шов</td><td>Сухая</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td><td>Влажная</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какая пара подходит для проверки шва?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td></tr><tr><td>Б</td><td>Закрыт только шов</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-3-3.svg\" alt=\"Схема к заданию «Какая пара подходит для проверки шва?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что нужно изменить, чтобы проверить один путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-2-2.svg\" alt=\"Схема к заданию «Что нужно изменить, чтобы проверить один путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли мокрое пятно, откуда пришла вода?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли мокрое пятно, откуда пришла вода?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10",
+      "reviewPoints": [
+        "Сопоставляю пары проб при одинаковой глубине",
+        "Отделяю попадание воды снизу от брызг",
+        "Уточняю, какой путь воды ещё не установлен"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Как проверить один путь при имитации шага?",
+      "body": "<p>Для новой серии воображаемых испытаний обувь сгибается, как при шаге. Выберите один путь — через шов или через соседний участок ткани. Предложите две пробы. Назовите одно изменение, общие условия и результат, который поддержит вашу версию.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-6-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-6-4.svg\" alt=\"Схема к заданию «Может ли вода попасть внутрь сверху?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8",
+          "mode": "write",
+          "title": "Что изменится в двух пробах и что останется одинаковым?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какая накладка изменила результат в нижней пробе?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th><th scope=\"col\">Салфетка после</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td><td>Влажная</td></tr><tr><td>Б</td><td>Закрыт только шов</td><td>Сухая</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td><td>Влажная</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какая пара подходит для проверки шва?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td></tr><tr><td>Б</td><td>Закрыт только шов</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-3-3.svg\" alt=\"Схема к заданию «Какая пара подходит для проверки шва?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что нужно изменить, чтобы проверить один путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-2-2.svg\" alt=\"Схема к заданию «Что нужно изменить, чтобы проверить один путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли мокрое пятно, откуда пришла вода?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли мокрое пятно, откуда пришла вода?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11",
+      "reviewPoints": [
+        "Называю единственное различие защиты в двух пробах",
+        "Сохраняю глубину, время и число сгибаний",
+        "Сравниваю салфетки в одном и том же месте"
+      ]
+    },
+    {
+      "screen": 9,
+      "title": "Как проверить вывод о другой кроссовке?",
+      "body": "<p>В новой серии обувь стояла в воде по две минуты. Брызг сверху не было. Условия совпадают, за исключением различий в таблице. ИИ написал «В К закрыли шов, и салфетка сухая. Значит, вода попадала через шов». Проверьте вывод по трём записям.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено</th><th scope=\"col\">Глубина</th><th scope=\"col\">Салфетка после</th></tr></thead><tbody><tr><td>Е</td><td>Шов и ткань открыты</td><td>2 см</td><td>Влажная</td></tr><tr><td>Ж</td><td>Закрыт только участок ткани</td><td>2 см</td><td>Сухая</td></tr><tr><td>К</td><td>Закрыт только шов</td><td>1 см</td><td>Сухая</td></tr></tbody></table></div><p>1. Какие две пробы подходят для проверки участка ткани? Что они показали?</p><p>2. Что изменилось вместе с защитой шва в К? Почему это мешает выводу ИИ?</p><p>3. Как изменить пробу К, чтобы сравнить её с Е и отдельно проверить шов?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какая пара проверяет ткань при одной глубине?",
+          "explanation": "При равной глубине в Ж с защитой ткани салфетка осталась сухой, а в Е намокла.",
+          "reviewLabel": "Какая пара проверяет ткань при одной глубине?",
+          "options": [
+            "Е и К",
+            "Е и Ж",
+            "Ж и К"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q2",
+          "title": "Что ещё изменили в К по сравнению с Е помимо накладки?",
+          "explanation": "Глубина уменьшилась с 2 до 1 см, поэтому роль шва нельзя выделить.",
+          "reviewLabel": "Что ещё изменили в К по сравнению с Е помимо накладки?",
+          "options": [
+            "Направление брызг",
+            "Глубину",
+            "Время"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q3",
+          "title": "При какой глубине повторить К для сравнения с Е, см?",
+          "explanation": "Оставь прежнюю глубину Е и закрой только шов.",
+          "reviewLabel": "При какой глубине повторить К для сравнения с Е, см?",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": "см",
+          "picks": [
+            "1",
+            "2"
+          ],
+          "pickSuffix": " см"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13",
+      "reviewPoints": [
+        "Сравниваю пробы Е и Ж при одной глубине",
+        "Связываю защиту ткани с состоянием салфетки",
+        "Указываю, где глубина изменилась вместе с защитой"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Чтобы проверить, откуда пришла вода, я изменю только…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

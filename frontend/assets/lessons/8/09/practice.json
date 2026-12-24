@@ -1,0 +1,282 @@
+{
+  "grade": 8,
+  "lesson": 9,
+  "title": "Почему игра начинает лагать через 15 минут?",
+  "theme": "Частота кадров и нагрев устройства",
+  "summary": "Что игрок назвал лагом?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_09_8_klass.docx",
+    "sha256": "f4dba1c1f40e830e36632fdf37c60437a7414e5db9e8c4f9029cdb63ffbfcfd4",
+    "materials": {
+      "handout-1.pdf": "44a96acdbc75a144f1b006b7d3b7e7bed5a42a7c130f98998500338895d27df9",
+      "scenario.pdf": "325b75a2d38e79e6797a8ba24d30bcce91e1b98e6e25a7cca22c70ca55dc85c3",
+      "presentation.pdf": "48f67ab7ad15f4cb11cc5721203012fafae77582f0e464bcbfda7d8120cc4a90",
+      "handout-1.docx": "a7eca7cf809e298741b84d7e8c25afaadb864e931b9369ef7e14551920c4f092",
+      "presentation.pptx": "410de3315f770dd82f36b5ba6f05ede68f8562bea3c1423eb67bc844b8fe4acb",
+      "scenario.docx": "f4dba1c1f40e830e36632fdf37c60437a7414e5db9e8c4f9029cdb63ffbfcfd4"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что игрок назвал лагом?",
+      "body": "<p>Во время тренировочного заезда машина и дорога стали перемещаться рывками. Игрок написал «На 15-й минуте начались лаги. Наверное, виноват интернет». Назовите наблюдение и предполагаемую причину.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-1-1.svg\" alt=\"Схема к заданию «Что игрок назвал лагом?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что является наблюдением игрока?",
+          "explanation": "Причину рывков ещё предстоит проверить.",
+          "reviewLabel": "Что является наблюдением игрока?",
+          "options": [
+            "Изображение движется рывками",
+            "Виноват интернет"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Чем FPS отличается от пинга?",
+      "body": "<p>Картинка игры состоит из сменяющихся кадров. FPS показывает, сколько кадров формируется за секунду. Пинг показывает, сколько миллисекунд занимает проход запроса до сервера и обратно. Одна секунда равна 1000 миллисекундам.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-2-2.svg\" alt=\"Схема к заданию «Чем FPS отличается от пинга?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какой показатель измеряют в миллисекундах?",
+          "explanation": "В миллисекундах измеряют время отклика, а FPS показывает число кадров за секунду.",
+          "reviewLabel": "Какой показатель измеряют в миллисекундах?",
+          "options": [
+            "Пинг",
+            "FPS"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какую запись открыть первой?",
+      "body": "<p>На выбор три графика за один заезд. А — FPS, Б — пинг, В — температура графического процессора. Выберите один и запишите, какое изменение будете искать к 15-й минуте.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-3-3.svg\" alt=\"Схема к заданию «Какую запись открыть первой?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "choice3",
+          "title": "С какого графика начнёте?",
+          "options": [
+            "А. FPS",
+            "Б. Пинг",
+            "В. Температура"
+          ],
+          "answer": null
+        },
+        {
+          "id": "draft3",
+          "mode": "write",
+          "title": "Что хочу проверить",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "slide": "4",
+      "reviewPoints": [
+        "Называю выбранный график заезда",
+        "Указываю момент появления рывков",
+        "Объясняю, какое изменение ищу на графике"
+      ]
+    },
+    {
+      "screen": 4,
+      "title": "Почему сравниваем соседние отметки времени?",
+      "body": "<p>Температура продолжала расти и после появления рывков. Выберите отметки, которые лучше покажут, что изменилось около начала сбоя.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Что изменилось одновременно с рывками?",
+      "body": "<p>В таблице те же данные. Показания взяты на одном участке трассы при одинаковых настройках. Сравните три показателя на 12-й и 15-й минутах.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минута</th><th scope=\"col\">FPS, кадров/с</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">Температура GPU, °C</th></tr></thead><tbody><tr><td>0</td><td>60</td><td>31</td><td>54</td></tr><tr><td>3</td><td>60</td><td>32</td><td>62</td></tr><tr><td>6</td><td>59</td><td>31</td><td>69</td></tr><tr><td>9</td><td>60</td><td>33</td><td>74</td></tr><tr><td>12</td><td>59</td><td>32</td><td>79</td></tr><tr><td>15</td><td>30</td><td>31</td><td>86</td></tr><tr><td>18</td><td>28</td><td>33</td><td>88</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "На сколько кадров в секунду упал FPS?",
+          "explanation": "Вычти 30 из 59.",
+          "reviewLabel": "На сколько кадров в секунду упал FPS?",
+          "mode": "short",
+          "answer": "29",
+          "accepted": [
+            "29"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s5q2",
+          "title": "Как изменился пинг?",
+          "explanation": "Сравни 32 мс до рывков и 31 мс при их появлении.",
+          "reviewLabel": "Как изменился пинг?",
+          "options": [
+            "Вырос на 1 мс",
+            "Вырос на 29 мс",
+            "Уменьшился на 1 мс"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какую запись открыть первой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-3-3.svg\" alt=\"Схема к заданию «Какую запись открыть первой?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Чем FPS отличается от пинга?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-2-2.svg\" alt=\"Схема к заданию «Чем FPS отличается от пинга?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что игрок назвал лагом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-1-1.svg\" alt=\"Схема к заданию «Что игрок назвал лагом?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6–7"
+    },
+    {
+      "screen": 6,
+      "title": "Почему нагрев — версия, которую стоит проверить?",
+      "body": "<p>Во время работы графический процессор нагревается. Система охлаждения отводит тепло в воздух. Если тепло отводится медленнее, чем выделяется, температура растёт. При достижении температурного предела устройство может снизить частоту работы GPU. Тогда обработка одного кадра может занять больше времени.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минута</th><th scope=\"col\">FPS, кадров/с</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">Температура GPU, °C</th></tr></thead><tbody><tr><td>0</td><td>60</td><td>31</td><td>54</td></tr><tr><td>3</td><td>60</td><td>32</td><td>62</td></tr><tr><td>6</td><td>59</td><td>31</td><td>69</td></tr><tr><td>9</td><td>60</td><td>33</td><td>74</td></tr><tr><td>12</td><td>59</td><td>32</td><td>79</td></tr><tr><td>15</td><td>30</td><td>31</td><td>86</td></tr><tr><td>18</td><td>28</td><td>33</td><td>88</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "О чём говорит один лишь рост температуры?",
+          "explanation": "Чтобы связать нагрев с рывками, нужны сведения об ограничении частоты.",
+          "reviewLabel": "О чём говорит один лишь рост температуры?",
+          "options": [
+            "Частота точно снизилась",
+            "Сеть точно исправна",
+            "Нагрев стоит проверить"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какую запись открыть первой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-3-3.svg\" alt=\"Схема к заданию «Какую запись открыть первой?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Чем FPS отличается от пинга?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-2-2.svg\" alt=\"Схема к заданию «Чем FPS отличается от пинга?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что игрок назвал лагом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-1-1.svg\" alt=\"Схема к заданию «Что игрок назвал лагом?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Какой вывод согласуется с журналом?",
+      "body": "<p>Запишите свою версию. Затем сравните два ответа помощника. Для каждого проверьте, как менялись показатели и достаточно ли их для вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минута</th><th scope=\"col\">FPS, кадров/с</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">Температура GPU, °C</th></tr></thead><tbody><tr><td>0</td><td>60</td><td>31</td><td>54</td></tr><tr><td>3</td><td>60</td><td>32</td><td>62</td></tr><tr><td>6</td><td>59</td><td>31</td><td>69</td></tr><tr><td>9</td><td>60</td><td>33</td><td>74</td></tr><tr><td>12</td><td>59</td><td>32</td><td>79</td></tr><tr><td>15</td><td>30</td><td>31</td><td>86</td></tr><tr><td>18</td><td>28</td><td>33</td><td>88</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой ответ сопоставляет все три показателя во времени?",
+          "explanation": "Б приводит пинг лишь на момент жалобы, без сравнения с прежним.",
+          "reviewLabel": "Какой ответ сопоставляет все три показателя во времени?",
+          "options": [
+            "Б",
+            "А",
+            "Оба"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «Между 12-й и 15-й минутами FPS упал с 59 до 30, температура выросла с 79 до 86 °C. Пинг почти прежний. Проверю тепловую гипотезу по журналу ограничений GPU.»</blockquote><blockquote>Ответ ИИ Б. «На 15-й минуте пинг был 31 мс, а FPS упал до 30. Оба показателя относятся к моменту рывков. В первую очередь стоит искать сетевую причину и повторить запись с другим подключением.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какую запись открыть первой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-3-3.svg\" alt=\"Схема к заданию «Какую запись открыть первой?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Чем FPS отличается от пинга?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-2-2.svg\" alt=\"Схема к заданию «Чем FPS отличается от пинга?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что игрок назвал лагом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-1-1.svg\" alt=\"Схема к заданию «Что игрок назвал лагом?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10",
+      "reviewPoints": [
+        "Сопоставляю FPS и пинг во времени",
+        "Учитываю температуру в момент рывков",
+        "Формулирую проверяемую версию сбоя"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Какую запись запросить дополнительно?",
+      "body": "<p>Можно запросить одну запись. А — максимальная температура GPU за заезд. Б — средний пинг за заезд. В — частота работы GPU и отметка о температурном ограничении на 12-й и 15-й минутах. Выберите запись для проверки версии о нагреве.</p>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Запись для проверки тепловой гипотезы",
+          "explanation": "Важно совместить отметку ограничения частоты с началом сбоя.",
+          "reviewLabel": "Запись для проверки тепловой гипотезы",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Что изменилось одновременно с рывками?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минута</th><th scope=\"col\">FPS, кадров/с</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">Температура GPU, °C</th></tr></thead><tbody><tr><td>0</td><td>60</td><td>31</td><td>54</td></tr><tr><td>3</td><td>60</td><td>32</td><td>62</td></tr><tr><td>6</td><td>59</td><td>31</td><td>69</td></tr><tr><td>9</td><td>60</td><td>33</td><td>74</td></tr><tr><td>12</td><td>59</td><td>32</td><td>79</td></tr><tr><td>15</td><td>30</td><td>31</td><td>86</td></tr><tr><td>18</td><td>28</td><td>33</td><td>88</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какую запись открыть первой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-3-3.svg\" alt=\"Схема к заданию «Какую запись открыть первой?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Чем FPS отличается от пинга?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-2-2.svg\" alt=\"Схема к заданию «Чем FPS отличается от пинга?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что игрок назвал лагом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-1-1.svg\" alt=\"Схема к заданию «Что игрок назвал лагом?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Почему изображение дёргается в облаке пыли?",
+      "body": "<p>В другом заезде картинка пошла рывками, когда машина въехала в облако пыли. После выезда движение снова стало плавным. ИИ ответил «Падение FPS вызвано нагревом, потому что датчик показал 72 °C». Проверьте ответ по журналу.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Момент заезда</th><th scope=\"col\">FPS, кадров/с</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">Температура GPU, °C</th></tr></thead><tbody><tr><td>До облака пыли</td><td>60</td><td>30</td><td>71</td></tr><tr><td>В облаке пыли</td><td>34</td><td>31</td><td>72</td></tr><tr><td>После облака пыли</td><td>60</td><td>30</td><td>72</td></tr></tbody></table></div><p>1. Как изменился FPS до облака, в облаке и после него?</p><p>2. Что показывает температура в облаке и после него? Достаточно ли этого для вывода ИИ?</p><p>3. Как проверить версию, что на FPS повлиял эффект пыли? Назовите, что изменить, что сохранить и что сравнить.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Число кадров за секунду в облаке пыли",
+          "explanation": "60 кадров в секунду наблюдали до облака и после него.",
+          "reviewLabel": "Число кадров за секунду в облаке пыли",
+          "mode": "short",
+          "answer": "34",
+          "accepted": [
+            "34"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q2",
+          "title": "Что ослабляет версию о нагреве?",
+          "explanation": "После выезда температура та же, а частота кадров вернулась к 60.",
+          "reviewLabel": "Что ослабляет версию о нагреве?",
+          "options": [
+            "После облака FPS остался низким",
+            "При тех же 72 °C FPS восстановился",
+            "Температура после облака сразу упала"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что менять при повторе эпизода для проверки влияния пыли?",
+          "explanation": "Одна перемена в том же месте позволит сравнить FPS.",
+          "reviewLabel": "Что менять при повторе эпизода для проверки влияния пыли?",
+          "options": [
+            "Только детализацию пыли",
+            "Сразу все настройки графики",
+            "Участок трассы и погоду"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13",
+      "reviewPoints": [
+        "Сравниваю FPS до облака, в нём и после",
+        "Отмечаю температуру после выезда",
+        "Проверяю версию о нагреве по восстановлению картинки"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если вся картинка в игре пошла рывками, я сначала сравню…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

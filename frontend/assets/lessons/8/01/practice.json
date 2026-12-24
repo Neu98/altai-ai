@@ -58,7 +58,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Называю обещанный источник энергии",
+        "Уточняю, что должно произойти с телефоном",
+        "Отделяю обещание автора от показаний на кадрах"
+      ]
     },
     {
       "screen": 2,
@@ -140,7 +145,12 @@
       ],
       "afterAttempt": "<p>Для сравнения без нагрузки на приборе у лимонного источника 0,92 В, у контрольного 5,00 В. Полный журнал откроется на следующем этапе.</p>",
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что изменилось во втором измерении?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/01/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/01/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось во втором измерении?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что показали в ролике?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/01/fig-1-1.svg\" alt=\"Схема к заданию «Что показали в ролике?». Открыть крупнее\"></a></figure></details>",
-      "slide": "6"
+      "slide": "6",
+      "reviewPoints": [
+        "Выделяю часть обещания о зарядке",
+        "Запрашиваю одну конкретную запись",
+        "Объясняю, что она покажет о работе источника"
+      ]
     },
     {
       "screen": 6,
@@ -201,7 +211,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «На контрольном модуле было 0,10 В и 1,0 мА. Это подтверждает ток через модуль. По журналу факт зарядки телефона установить нельзя».</blockquote><blockquote>Ответ ИИ Б. «На контрольном модуле было 0,10 В и 1,0 мА. Раз ток появился, тот же источник сможет зарядить телефон. Достаточно проверить время зарядки».</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какую запись запросить?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Карточка архива</th><th scope=\"col\">Что в записи</th></tr></thead><tbody><tr><td>Кадры ролика</td><td>Два кадра с прибором и телефоном.</td></tr><tr><td>Замер без нагрузки</td><td>Показание напряжения каждого источника.</td></tr><tr><td>Журнал испытаний</td><td>Напряжение и ток на одном контрольном модуле.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось во втором измерении?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/01/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/01/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось во втором измерении?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что показали в ролике?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/01/fig-1-1.svg\" alt=\"Схема к заданию «Что показали в ролике?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сверяю напряжение с журналом",
+        "Уточняю, что было подключено при измерении",
+        "Объясняю, доказана ли зарядка телефона"
+      ]
     },
     {
       "screen": 8,
@@ -218,7 +233,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 6. Что показал один и тот же модуль?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Источник</th><th scope=\"col\">Без нагрузки, В</th><th scope=\"col\">С модулем, В</th><th scope=\"col\">Ток через модуль, мА</th></tr></thead><tbody><tr><td>Лимонный</td><td>0,92</td><td>0,10</td><td>1,0</td></tr><tr><td>Контрольный</td><td>5,00</td><td>4,90</td><td>49,0</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какую запись запросить?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Карточка архива</th><th scope=\"col\">Что в записи</th></tr></thead><tbody><tr><td>Кадры ролика</td><td>Два кадра с прибором и телефоном.</td></tr><tr><td>Замер без нагрузки</td><td>Показание напряжения каждого источника.</td></tr><tr><td>Журнал испытаний</td><td>Напряжение и ток на одном контрольном модуле.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось во втором измерении?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/01/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/01/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось во втором измерении?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что показали в ролике?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/01/fig-1-1.svg\" alt=\"Схема к заданию «Что показали в ролике?». Открыть крупнее\"></a></figure></details>",
-      "slide": "10"
+      "slide": "10",
+      "reviewPoints": [
+        "Сообщаю показание прибора в вольтах",
+        "Называю условие замера у лимона",
+        "Предлагаю запись, связывающую источник с изменением заряда"
+      ]
     },
     {
       "screen": 9,
@@ -272,7 +292,12 @@
         }
       ],
       "independent": true,
-      "slide": "11"
+      "slide": "11",
+      "reviewPoints": [
+        "Различаю замеры до и после подключения модуля",
+        "Сравниваю напряжение под нагрузкой с порогом",
+        "Называю проверку заряда самого телефона"
+      ]
     },
     {
       "screen": 10,

@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Указываю расхождение двух показаний",
+        "Предлагаю проверить ноль весов",
+        "Выбираю груз с известной массой"
+      ]
     },
     {
       "screen": 2,
@@ -157,7 +162,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «После установки нуля оба прибора без груза показывают 0 г».</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Что изменилось у каждого прибора</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Образец 500 г на двух весах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-3-2.svg\" alt=\"Схема к заданию «Образец 500 г на двух весах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Чему верить перед отправкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-1-1.svg\" alt=\"Схема к заданию «Чему верить перед отправкой?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Называю подтверждённое показание",
+        "Сверяю весы по двум образцам",
+        "Объясняю выбор весов для посылки"
+      ]
     },
     {
       "screen": 8,
@@ -174,7 +184,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Достаточно ли помощнику проверки нуля</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Что изменилось у каждого прибора</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Образец 500 г на двух весах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-3-2.svg\" alt=\"Схема к заданию «Образец 500 г на двух весах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Чему верить перед отправкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-1-1.svg\" alt=\"Схема к заданию «Чему верить перед отправкой?». Открыть крупнее\"></a></figure></details>",
-      "slide": "10"
+      "slide": "10",
+      "reviewPoints": [
+        "Проверяю ноль без посылки",
+        "Ставлю коробку в центр и жду",
+        "Записываю устойчивое показание в граммах"
+      ]
     },
     {
       "screen": 9,
@@ -228,7 +243,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Сверяю ноль и образец 400 г",
+        "Проверяю строку для 800 г",
+        "Связываю выбор весов с массой коробки"
+      ]
     },
     {
       "screen": 10,

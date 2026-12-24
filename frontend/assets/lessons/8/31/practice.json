@@ -1,0 +1,244 @@
+{
+  "grade": 8,
+  "lesson": 31,
+  "title": "Приложение обещает превратить камеру в тепловизор. Что оно измеряет?",
+  "theme": "Тепловое излучение и цветовой фильтр",
+  "summary": "Показывает ли красный цвет, где горячее?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_31_8_klass.docx",
+    "sha256": "34abf739a682d024d6080bba2b30af2707713f6a19b9127efa231692e88e3267",
+    "materials": {
+      "handout-1.pdf": "40416fe259f4fab2388d0b19df46076ba84bfc626c27dc0559750982d51189d3",
+      "scenario.pdf": "1266b720d08b6cc153eb57198bfa8a75bfd392fe83662bbca2455d5f0071c243",
+      "presentation.pdf": "e088b5d14068bfe7ec8e5b17bcbfe089a07f5754018b22ddad9b7fb76b9e30ab",
+      "handout-1.docx": "d456f5385776f8a03f4af1e70ba1da8429138b7995058e6246cba7494cc73b6f",
+      "presentation.pptx": "449fc2a88fabe82db7e296606207001be00d3e199f0fc65f1668f2a9e18908cb",
+      "scenario.docx": "34abf739a682d024d6080bba2b30af2707713f6a19b9127efa231692e88e3267"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Показывает ли красный цвет, где горячее?",
+      "body": "<p>Редакция школьного канала увидела рекламу приложения для обычной камеры. В кадре две одинаковые кружки. Приложение окрасило кружку А в красный цвет, кружку Б — в синий. Реклама обещает показать, где температура выше.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли красный цвет, где горячее?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Чего не хватает для проверки рекламы?",
+          "explanation": "Без проверки нельзя связать цвет с температурой.",
+          "reviewLabel": "Чего не хватает для проверки рекламы?",
+          "options": [
+            "Независимых показаний температуры",
+            "Ещё одного цветного фильтра",
+            "Названия цвета А"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Откуда у кадра берутся данные?",
+      "body": "<p>Обычная камера в этом примере улавливает видимый свет, в том числе отражённый от кружек. Яркость зависит от освещения и поверхности. Тепловизор улавливает тепловое инфракрасное излучение, невидимое для глаза. По этому сигналу прибор оценивает температуру поверхности.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что регистрирует тепловизор?",
+          "explanation": "Для оценки температуры прибор получает отдельный тепловой сигнал.",
+          "reviewLabel": "Что регистрирует тепловизор?",
+          "options": [
+            "Инфракрасное излучение",
+            "Цвет фильтра",
+            "Только видимый свет"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "На каких кадрах цвета спорят друг с другом?",
+      "body": "<p>Перед вами три изображения тех же кружек. Сначала доступны сами кадры. Карточки об их происхождении откроются после ваших вопросов.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-3-2.svg\" alt=\"Схема к заданию «На каких кадрах цвета спорят друг с другом?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Какая кружка выделена красным в третьем кадре?",
+          "explanation": "Во втором кадре красная А, в третьем цвет изменился.",
+          "reviewLabel": "Какая кружка выделена красным в третьем кадре?",
+          "options": [
+            "Обе",
+            "А",
+            "Б"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как проверить происхождение цветного кадра?",
+      "body": "<p>Что спросить у автора про прибор, цвет и проверку температуры?</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "В каком кадре появились градусы?",
+      "body": "<p>Как получены кадры. Кадр 1 снят обычной камерой. Кадр 2 — кадр 1 после фильтра, который назначил цвета по яркости. Кадр 3 получен тепловизором с настройками для матовой поверхности. На шкале его кадра — градусы Цельсия.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-5-3.svg\" alt=\"Схема к заданию «В каком кадре появились градусы?». Открыть крупнее\"></a></figure><p>Контрольное измерение. Поверхность проверили контактным термометром в тех же отмеченных точках сразу после съёмки. В журнал внесли округлённые показания.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кружка</th><th scope=\"col\">Тепловизор, °C</th><th scope=\"col\">Контактный термометр, °C</th></tr></thead><tbody><tr><td>А</td><td>24</td><td>23</td></tr><tr><td>Б</td><td>39</td><td>38</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "На сколько градусов расходятся приборы для Б?",
+          "explanation": "Тепловизор дал 39 °C, термометр 38 °C.",
+          "reviewLabel": "На сколько градусов расходятся приборы для Б?",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. На каких кадрах цвета спорят друг с другом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-3-2.svg\" alt=\"Схема к заданию «На каких кадрах цвета спорят друг с другом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли красный цвет, где горячее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли красный цвет, где горячее?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6–7"
+    },
+    {
+      "screen": 6,
+      "title": "Есть ли у помощника основание назвать число в градусах?",
+      "body": "<blockquote>Ответ ИИ по кадру 2. «Красная область у кружки А показывает нагрев примерно до 39 °C. Кружка А теплее».</blockquote><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-5-3.svg\" alt=\"Схема к заданию «В каком кадре появились градусы?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кружка</th><th scope=\"col\">Тепловизор, °C</th><th scope=\"col\">Контактный термометр, °C</th></tr></thead><tbody><tr><td>А</td><td>24</td><td>23</td></tr><tr><td>Б</td><td>39</td><td>38</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "К чему относится измерение 39 °C?",
+          "explanation": "Цвет фильтра отражает яркость, а число указано у Б в столбце тепловизора.",
+          "reviewLabel": "К чему относится измерение 39 °C?",
+          "options": [
+            "Кружка Б, тепловизор",
+            "Кружка Б, контактный термометр",
+            "Кружка А, фильтр"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. На каких кадрах цвета спорят друг с другом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-3-2.svg\" alt=\"Схема к заданию «На каких кадрах цвета спорят друг с другом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли красный цвет, где горячее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли красный цвет, где горячее?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Что произойдёт, если изменить только освещение?",
+      "body": "<p>В учебном примере изменили направление света. Теперь ярче освещена кружка Б. Контрольные показания в отмеченных точках сохранились.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проверка</th><th scope=\"col\">До изменения света</th><th scope=\"col\">После изменения света</th></tr></thead><tbody><tr><td>Цвет фильтра</td><td>А красная, Б синяя</td><td>А синяя, Б красная</td></tr><tr><td>Контрольная температура</td><td>А 23 °C, Б 38 °C</td><td>А 23 °C, Б 38 °C</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что изменилось после смены света?",
+          "explanation": "Показания остались 23 °C и 38 °C.",
+          "reviewLabel": "Что изменилось после смены света?",
+          "options": [
+            "И цвета, и температуры",
+            "Контрольные температуры",
+            "Цвета фильтра"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. В каком кадре появились градусы?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-5-3.svg\" alt=\"Схема к заданию «В каком кадре появились градусы?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кружка</th><th scope=\"col\">Тепловизор, °C</th><th scope=\"col\">Контактный термометр, °C</th></tr></thead><tbody><tr><td>А</td><td>24</td><td>23</td></tr><tr><td>Б</td><td>39</td><td>38</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. На каких кадрах цвета спорят друг с другом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-3-2.svg\" alt=\"Схема к заданию «На каких кадрах цвета спорят друг с другом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли красный цвет, где горячее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли красный цвет, где горячее?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Как объяснить результат однокласснику?",
+      "body": "<p>Запишите два предложения для школьного канала. В первом укажите, как получен цвет в кадре 2. Во втором назовите, какая точка теплее и какие показания это подтверждают.</p><details class=\"case-reference\"><summary>Дополнительный пример · нужен интернет</summary><p><a href=\"https://support.flir.com/DSDownload/Assets/T810442-en-US_A4.pdf#page=16\" target=\"_blank\" rel=\"noopener\">FLIR. Две термограммы труб, рисунок 3.7</a></p><p>На термограммах труб с расстояний 1 и 3 м что нужно проверить перед сравнением температур в точках?</p></details><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проверка</th><th scope=\"col\">До изменения света</th><th scope=\"col\">После изменения света</th></tr></thead><tbody><tr><td>Цвет фильтра</td><td>А красная, Б синяя</td><td>А синяя, Б красная</td></tr><tr><td>Контрольная температура</td><td>А 23 °C, Б 38 °C</td><td>А 23 °C, Б 38 °C</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "note8",
+          "mode": "write",
+          "title": "Как получен цвет и какая точка теплее?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. В каком кадре появились градусы?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-5-3.svg\" alt=\"Схема к заданию «В каком кадре появились градусы?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кружка</th><th scope=\"col\">Тепловизор, °C</th><th scope=\"col\">Контактный термометр, °C</th></tr></thead><tbody><tr><td>А</td><td>24</td><td>23</td></tr><tr><td>Б</td><td>39</td><td>38</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. На каких кадрах цвета спорят друг с другом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-3-2.svg\" alt=\"Схема к заданию «На каких кадрах цвета спорят друг с другом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли красный цвет, где горячее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/31/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли красный цвет, где горячее?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11–12",
+      "reviewPoints": [
+        "Объясняю, как фильтр назначил цвет",
+        "Сверяю температуры в А и Б с контрольным прибором",
+        "Различаю смену палитры и изменение температуры"
+      ]
+    },
+    {
+      "screen": 9,
+      "title": "Как проверить подпись к кадру с ноутбуками?",
+      "body": "<p>Сравнивают отмеченные точки на корпусах двух ноутбуков после игры. Фильтр обычной камеры окрасил Л1 в красный, Л2 — в синий. ИИ заявляет, что Л1 сейчас теплее и сильнее нагрелся. В журнале есть показания в тех же точках.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Отметка</th><th scope=\"col\">Тепловизор, °C</th><th scope=\"col\">Контактный термометр, °C</th></tr></thead><tbody><tr><td>Л1</td><td>29</td><td>30</td></tr><tr><td>Л2</td><td>37</td><td>36</td></tr></tbody></table></div><p>1. Какие данные подходят для проверки температуры? Объясните, откуда берётся цвет фильтра.</p><p>2. В какой точке сейчас теплее и на сколько градусов по тепловизору? Как это подтверждает контроль?</p><p>3. Какие данные нужно запросить, чтобы сравнить, на сколько нагрелись корпуса за игру?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Насколько Л2 теплее Л1 по тепловизору, °C?",
+          "explanation": "Вычти 29 из 37.",
+          "reviewLabel": "Насколько Л2 теплее Л1 по тепловизору, °C?",
+          "mode": "short",
+          "answer": "8",
+          "accepted": [
+            "8"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s9q2",
+          "title": "Что нужно для сравнения нагрева за одинаковое время?",
+          "explanation": "Чтобы найти изменение, нужно знать температуру до и после.",
+          "reviewLabel": "Что нужно для сравнения нагрева за одинаковое время?",
+          "options": [
+            "Размеры экрана",
+            "Только конечные цвета",
+            "Начальные температуры в тех же точках и длительность игры"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "13",
+      "reviewPoints": [
+        "Сравниваю температуры отмеченных точек ноутбуков",
+        "Нахожу разность в градусах",
+        "Уточняю, чего не хватает для сравнения нагрева"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Прежде чем поверить градусам на цветном кадре, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

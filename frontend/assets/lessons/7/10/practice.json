@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Называю различие покрытий",
+        "Проверяю начальные скорости",
+        "Уточняю режим торможения в заездах"
+      ]
     },
     {
       "screen": 2,
@@ -163,7 +168,12 @@
       ],
       "reviewTitle": "Сверка первой попытки",
       "reference": "<details class=\"case-reference\"><summary>Экран 6. Запросите запись из архива</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th><th scope=\"col\">Начало торможения</th><th scope=\"col\">Остановка</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>7,5 м</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td><td>3 м</td><td>13,7 м</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>9 м</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td><td>3 м</td><td>11 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие строки можно сравнить</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось в двух заездах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось в двух заездах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему за линией?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему за линией?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сверяю вычитания по заездам А и Б",
+        "Замечаю различие скоростей",
+        "Выбираю пару для проверки роли покрытия"
+      ]
     },
     {
       "screen": 8,
@@ -239,7 +249,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Сопоставляю скорость и режим заездов",
+        "Вычисляю оба тормозных пути",
+        "Ограничиваю вывод условиями этой дорожки"
+      ]
     },
     {
       "screen": 10,

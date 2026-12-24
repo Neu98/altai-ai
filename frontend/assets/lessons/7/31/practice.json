@@ -1,0 +1,278 @@
+{
+  "grade": 7,
+  "lesson": 31,
+  "title": "С какой высоты запустить шарик?",
+  "theme": "Серия испытаний и критерий успеха",
+  "summary": "Как настроить экспонат для выставки?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_31_7_klass.docx",
+    "sha256": "78b9460abaadd1cd3e5ec50816b03e8e0570c25c0962cd59446114a94b06f832",
+    "materials": {
+      "handout-1.pdf": "905d04b5814e6f0d60fcdacbf2cda8fd35fd7a98b15960030f69a51167b095c8",
+      "scenario.pdf": "9f6a311908b4c435ab0447c8715d3997e46202f798e4d7352cd4fcc3cff9b5bb",
+      "presentation.pdf": "17bb07642a3300d13ea29a3a4771f33723d8c924371eb9964ab87810e5cd1e88",
+      "handout-1.docx": "7e6ad478a72ba3592862240f640b04cf8c93cbbf415cce94b765f56766ab8204",
+      "presentation.pptx": "28f5590cd0772fa382fe41709f368bd2d7d26eb9ded7c2f4673db27b215a9dde",
+      "scenario.docx": "78b9460abaadd1cd3e5ec50816b03e8e0570c25c0962cd59446114a94b06f832"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Как настроить экспонат для выставки?",
+      "body": "<p>Шарик скатывается с наклонной части и включает звонок, когда касается флажка на отметке 70 см. Нужно выбрать самую низкую из испытанных отметок старта, с которой шарик дойдёт до флажка во всех трёх пробах.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-1-1.svg\" alt=\"Схема к заданию «Как настроить экспонат для выставки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Сколько касаний нужно за серию?",
+          "explanation": "Звонок должен сработать в каждой пробе.",
+          "reviewLabel": "Сколько касаний нужно за серию?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что оставим одинаковым?",
+      "body": "<p>Для каждой отметки старта проводят три пробы. Берут тот же шарик, отпускают без толчка и используют одну дорожку с неизменным покрытием. Флажок стоит на прежнем месте.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какой параметр меняем между сериями?",
+          "explanation": "Так можно проверить влияние высоты.",
+          "reviewLabel": "Какой параметр меняем между сериями?",
+          "options": [
+            "Покрытие",
+            "Высоту старта",
+            "Положение флажка"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что меняет высота старта?",
+      "body": "<p>Чем выше находится тот же шарик, тем больше его потенциальная энергия относительно нижнего уровня. На спуске часть этой энергии переходит в кинетическую энергию движения. На горизонтальном участке шарик постепенно замедляется из-за сопротивления качению.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-3-2.svg\" alt=\"Схема к заданию «Что меняет высота старта?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Какая энергия больше у того же шарика перед стартом с большей высоты?",
+          "explanation": "До отпускания шарик неподвижен, запас энергии зависит от высоты.",
+          "reviewLabel": "Какая энергия больше у того же шарика перед стартом с большей высоты?",
+          "options": [
+            "Потенциальная",
+            "Кинетическая"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как узнать, дошёл ли шарик?",
+      "body": "<p>Флажок стоит на отметке 70 см. Проба успешна, если шарик остановился на отметке 70 см или дальше. При движении вперёд он успевает коснуться флажка.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Сколько раз сработал звонок?",
+      "body": "<p>В журнале указано, где остановился шарик. Для каждой высоты сравните все три показания с отметкой 70 см. Запишите число успешных проб.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота старта, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>8</td><td>48</td><td>52</td><td>50</td></tr><tr><td>12</td><td>68</td><td>70</td><td>72</td></tr><tr><td>16</td><td>82</td><td>84</td><td>86</td></tr><tr><td>20</td><td>90</td><td>94</td><td>92</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Число успехов при 8 см",
+          "explanation": "Все три остановки раньше флажка.",
+          "reviewLabel": "Число успехов при 8 см",
+          "mode": "short",
+          "answer": "0",
+          "accepted": [
+            "0"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s5q2",
+          "title": "Число успехов при 12 см",
+          "explanation": "70 и 72 см засчитываются, 68 см недостаточно.",
+          "reviewLabel": "Число успехов при 12 см",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что меняет высота старта?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-3-2.svg\" alt=\"Схема к заданию «Что меняет высота старта?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как настроить экспонат для выставки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-1-1.svg\" alt=\"Схема к заданию «Как настроить экспонат для выставки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Какую высоту выбрать?",
+      "body": "<p>Сначала оставьте высоты, где успешны все три пробы. Затем выберите наименьшую из этих высот. Выберите высоту и объясните свой выбор устно.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота старта, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>8</td><td>48</td><td>52</td><td>50</td></tr><tr><td>12</td><td>68</td><td>70</td><td>72</td></tr><tr><td>16</td><td>82</td><td>84</td><td>86</td></tr><tr><td>20</td><td>90</td><td>94</td><td>92</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Самая низкая подходящая отметка старта, см",
+          "explanation": "Все три пробы успешны на высотах 16 и 20 см.",
+          "reviewLabel": "Самая низкая подходящая отметка старта, см",
+          "mode": "short",
+          "answer": "16",
+          "accepted": [
+            "16"
+          ],
+          "match": "quantity",
+          "unit": "см",
+          "picks": [
+            "8",
+            "12",
+            "16",
+            "20"
+          ],
+          "pickSuffix": " см"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что меняет высота старта?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-3-2.svg\" alt=\"Схема к заданию «Что меняет высота старта?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как настроить экспонат для выставки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-1-1.svg\" alt=\"Схема к заданию «Как настроить экспонат для выставки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Гарантирует ли среднее три успешные пробы?",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота старта, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th><th scope=\"col\">Успешные пробы</th></tr></thead><tbody><tr><td>8</td><td>48</td><td>52</td><td>50</td><td>0 из 3</td></tr><tr><td>12</td><td>68</td><td>70</td><td>72</td><td>2 из 3</td></tr><tr><td>16</td><td>82</td><td>84</td><td>86</td><td>3 из 3</td></tr><tr><td>20</td><td>90</td><td>94</td><td>92</td><td>3 из 3</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что опровергает совет ИИ?",
+          "explanation": "Среднее скрывает одну пробу без касания.",
+          "reviewLabel": "Что опровергает совет ИИ?",
+          "options": [
+            "Остановка на 68 см",
+            "Остановка на 70 см",
+            "Остановка на 72 см"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «При старте 12 см среднее равно (68 + 70 + 72) ÷ 3 = 70 см. Поэтому 12 см хватает для всех трёх проб».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Сколько раз сработал звонок?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота старта, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>8</td><td>48</td><td>52</td><td>50</td></tr><tr><td>12</td><td>68</td><td>70</td><td>72</td></tr><tr><td>16</td><td>82</td><td>84</td><td>86</td></tr><tr><td>20</td><td>90</td><td>94</td><td>92</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что меняет высота старта?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-3-2.svg\" alt=\"Схема к заданию «Что меняет высота старта?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как настроить экспонат для выставки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-1-1.svg\" alt=\"Схема к заданию «Как настроить экспонат для выставки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сверяю среднее с отдельными запусками",
+        "Проверяю самую короткую пробу по флажку",
+        "Объясняю, что меняет перенос флажка"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Как проверить высоту 14 см?",
+      "body": "<p>Выберите следующую серию: проверить высоту 14 см или повторить 16 см. Укажите, на какой вопрос ответит ваш опыт, и запишите критерий успеха.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-8-3.svg\" alt=\"Схема к заданию «Как проверить высоту 14 см?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8",
+          "mode": "write",
+          "title": "Что проверит опыт и как определить успех?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Гарантирует ли среднее три успешные пробы?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота старта, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th><th scope=\"col\">Успешные пробы</th></tr></thead><tbody><tr><td>8</td><td>48</td><td>52</td><td>50</td><td>0 из 3</td></tr><tr><td>12</td><td>68</td><td>70</td><td>72</td><td>2 из 3</td></tr><tr><td>16</td><td>82</td><td>84</td><td>86</td><td>3 из 3</td></tr><tr><td>20</td><td>90</td><td>94</td><td>92</td><td>3 из 3</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Сколько раз сработал звонок?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота старта, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>8</td><td>48</td><td>52</td><td>50</td></tr><tr><td>12</td><td>68</td><td>70</td><td>72</td></tr><tr><td>16</td><td>82</td><td>84</td><td>86</td></tr><tr><td>20</td><td>90</td><td>94</td><td>92</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что меняет высота старта?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-3-2.svg\" alt=\"Схема к заданию «Что меняет высота старта?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как настроить экспонат для выставки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/31/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/31/fig-1-1.svg\" alt=\"Схема к заданию «Как настроить экспонат для выставки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10",
+      "reviewPoints": [
+        "Называю цель выбора 14 или 16 см",
+        "Сохраняю шарик и способ запуска",
+        "Задаю условие успеха трёх проб"
+      ]
+    },
+    {
+      "screen": 9,
+      "title": "Какой старт подойдёт на другом макете?",
+      "body": "<p>На новом макете флажок стоит на отметке 75 см. Нужна наименьшая из испытанных высот с тремя удачными пробами.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота старта, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>10</td><td>72</td><td>75</td><td>78</td></tr><tr><td>14</td><td>75</td><td>76</td><td>77</td></tr><tr><td>18</td><td>85</td><td>86</td><td>84</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Выбирайте 18 см. При 14 см в первой пробе шарик остановился ровно на 75 см, а флажок нужно проехать».</blockquote><p>1. Сколько успешных проб получилось при каждой высоте?</p><p>2. Какую высоту выберете? Укажите три результата для неё.</p><p>3. Почему результат 75 см нужно засчитать?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Сколько успехов при старте с 14 см?",
+          "explanation": "Касание на 75 см тоже считается.",
+          "reviewLabel": "Сколько успехов при старте с 14 см?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q2",
+          "title": "Какую высоту выбрать, см?",
+          "explanation": "При 10 см успехов только два, а 18 см выше необходимого.",
+          "reviewLabel": "Какую высоту выбрать, см?",
+          "mode": "short",
+          "answer": "14",
+          "accepted": [
+            "14"
+          ],
+          "match": "quantity",
+          "unit": "см",
+          "picks": [
+            "10",
+            "14",
+            "18"
+          ],
+          "pickSuffix": " см"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12",
+      "reviewPoints": [
+        "Считаю успешные пробы на каждой высоте",
+        "Выбираю минимальную из подходящих высот",
+        "Подтверждаю выбор тремя отметками остановки"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Прежде чем выбрать старт по журналу, я проверю…» или «Если высоту ещё не испытывали, я…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

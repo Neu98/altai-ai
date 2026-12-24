@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Даю отдельный прогноз для гула",
+        "Предсказываю, как будет слышен голос",
+        "Предлагаю проверить разборчивость слов"
+      ]
     },
     {
       "screen": 2,
@@ -170,7 +175,12 @@
       ],
       "revealContent": "<blockquote>Ответ ИИ 1. «Гул ослаб на 18 дБ, речь — на 6 дБ. Отдельные слова слышны. Для библиотеки нужно отдельно проверить режим, когда оба звука идут одновременно.»</blockquote><blockquote>Ответ ИИ 2. «В записи режим ослабил гул на 18 дБ. Если сработало подавление шума, этот результат можно применить и к голосу. Библиотечный разговор за пределами наушников слушатель уже не различит.»</blockquote>",
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что нужно сохранить одинаковым?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Первая запись</th><th scope=\"col\">Вторая запись</th></tr></thead><tbody><tr><td>1</td><td>Гул. Те же наушники, режим выключен</td><td>Тот же гул. Те же наушники, режим включён</td></tr><tr><td>2</td><td>Гул. Наушники сняты</td><td>Тот же гул. Наушники надеты, режим включён</td></tr><tr><td>3</td><td>Гул. Режим выключен</td><td>Фраза. Режим включён</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Как добавленный звук может ослабить гул?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-2-2.svg\" alt=\"Схема к заданию «Как добавленный звук может ослабить гул?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Станет ли тихо, если включить шумоподавление?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-1-1.svg\" alt=\"Схема к заданию «Станет ли тихо, если включить шумоподавление?». Открыть крупнее\"></a></figure></details>",
-      "slide": "8–9"
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сверяю измерения гула в двух режимах",
+        "Сравниваю речь по заметкам слушателя",
+        "Даю совет для викторины с учётом обоих звуков"
+      ]
     },
     {
       "screen": 8,
@@ -234,7 +244,12 @@
         }
       ],
       "independent": true,
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Считаю ослабление гула вентилятора",
+        "Отдельно нахожу изменение уровня голоса",
+        "Проверяю, одинаково ли режим влияет на оба звука"
+      ]
     },
     {
       "screen": 10,

@@ -1,0 +1,274 @@
+{
+  "grade": 8,
+  "lesson": 10,
+  "title": "Изображение плавное, а действия запаздывают. Что проверять теперь?",
+  "theme": "Задержка связи и плавность изображения",
+  "summary": "Почему ворота открылись с задержкой?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_10_8_klass.docx",
+    "sha256": "3430ae9367793af6abbc93c8bd209b51d3c21985afa6e6f808358fdfd73caebb",
+    "materials": {
+      "handout-1.pdf": "3fcc6bddadc206bf5e94e236d32e207f2561bf3754272570528420edea0f2564",
+      "scenario.pdf": "a8bf3d0b891545f222979749dc1df88caa1486fa7bb5f7955a6c340d8e436a91",
+      "presentation.pdf": "3b647e9fd53c2f5c57803a5db303da93ea7714f83c4420047eea7b43b59b5949",
+      "handout-1.docx": "8db55f210096f0ae120e12637b82f546185b98a6eb5925e7cd4719a2d0d960f4",
+      "presentation.pptx": "43aeb1d9e6b723b2f9410c6af07cd420225216e594f7c74f58b18cf399f206dd",
+      "scenario.docx": "3430ae9367793af6abbc93c8bd209b51d3c21985afa6e6f808358fdfd73caebb"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему ворота открылись с задержкой?",
+      "body": "<p>В сетевом матче камера поворачивается плавно. Игрок нажимает кнопку «Открыть». Ворота остаются закрытыми до подтверждения сервера. Журнал показывает, что ответ пришёл через 269 мс.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему ворота открылись с задержкой?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что задержалось?",
+          "explanation": "Камера двигалась плавно, пока игрок ждал ответа.",
+          "reviewLabel": "Что задержалось?",
+          "options": [
+            "Подтверждение открытия ворот",
+            "Поворот камеры",
+            "Начало матча"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Из каких этапов складывается ожидание?",
+      "body": "<p>Ноутбук обрабатывает нажатие и отправляет команду. Сервер получает её, обрабатывает и отправляет ответ. Пока команда проходит эти этапы, игра продолжает формировать кадры.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-2-2.svg\" alt=\"Схема к заданию «Из каких этапов складывается ожидание?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Могут ли кадры обновляться во время ожидания?",
+          "explanation": "Формирование кадров продолжается, пока команда идёт к серверу и обратно.",
+          "reviewLabel": "Могут ли кадры обновляться во время ожидания?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что изменилось, когда игрок заметил задержку?",
+      "body": "<p>Игрок заметил задержку на 15-й секунде фрагмента. Найдите на обоих графиках 10-ю и 15-ю секунды. Запишите значения до жалобы и в её момент.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-3-3.svg\" alt=\"Схема к заданию «Что изменилось, когда игрок заметил задержку?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Пинг на 15-й секунде, мс",
+          "explanation": "На графике пинга выбери отметку жалобы, а не предыдущую.",
+          "reviewLabel": "Пинг на 15-й секунде, мс",
+          "mode": "short",
+          "answer": "208",
+          "accepted": [
+            "208"
+          ],
+          "match": "quantity",
+          "unit": "мс"
+        },
+        {
+          "id": "s3q2",
+          "title": "FPS на 15-й секунде",
+          "explanation": "К моменту жалобы частота кадров выросла на единицу с 59.",
+          "reviewLabel": "FPS на 15-й секунде",
+          "mode": "short",
+          "answer": "60",
+          "accepted": [
+            "60"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Чем этот случай отличается от рывков всей картинки?",
+      "body": "<p>В предыдущем заезде FPS упал с 59 до 30, а пинг почти сохранился. В новом матче FPS остаётся около 60, пинг вырос с 34 до 208 мс.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Подходит ли прежняя версия о нагреве?",
+      "body": "<p>В таблице — показания во время проверок одной команды на открытие ворот. Сравните температуру GPU и время до подтверждения в три момента — 10, 15 и 25 секунд.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, с</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">GPU, °C</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>10</td><td>59</td><td>34</td><td>71</td><td>54</td></tr><tr><td>15</td><td>60</td><td>208</td><td>71</td><td>269</td></tr><tr><td>20</td><td>60</td><td>194</td><td>71</td><td>250</td></tr><tr><td>25</td><td>59</td><td>36</td><td>71</td><td>56</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Менялась ли температура GPU в трёх замерах?",
+          "explanation": "В каждой строке 71 °C, хотя время ожидания разное.",
+          "reviewLabel": "Менялась ли температура GPU в трёх замерах?",
+          "options": [
+            "Нет",
+            "Да"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что изменилось, когда игрок заметил задержку?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-3-3.svg\" alt=\"Схема к заданию «Что изменилось, когда игрок заметил задержку?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Из каких этапов складывается ожидание?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-2-2.svg\" alt=\"Схема к заданию «Из каких этапов складывается ожидание?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему ворота открылись с задержкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему ворота открылись с задержкой?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что изменилось при другом подключении?",
+      "body": "<p>В первой пробе использовали показания на 15-й секунде матча. Во второй повторили команду с другим подключением. Ноутбук, сервер, место и настройки те же. Сравните две пробы.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подключение</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>1. Исходное</td><td>60</td><td>208</td><td>269</td></tr><tr><td>2. Другое</td><td>60</td><td>38</td><td>61</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "На сколько миллисекунд сократилось ожидание подтверждения?",
+          "explanation": "Из 269 мс вычти 61 мс. Это время всей команды.",
+          "reviewLabel": "На сколько миллисекунд сократилось ожидание подтверждения?",
+          "mode": "short",
+          "answer": "208",
+          "accepted": [
+            "208"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Подходит ли прежняя версия о нагреве?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, с</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">GPU, °C</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>10</td><td>59</td><td>34</td><td>71</td><td>54</td></tr><tr><td>15</td><td>60</td><td>208</td><td>71</td><td>269</td></tr><tr><td>20</td><td>60</td><td>194</td><td>71</td><td>250</td></tr><tr><td>25</td><td>59</td><td>36</td><td>71</td><td>56</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось, когда игрок заметил задержку?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-3-3.svg\" alt=\"Схема к заданию «Что изменилось, когда игрок заметил задержку?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Из каких этапов складывается ожидание?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-2-2.svg\" alt=\"Схема к заданию «Из каких этапов складывается ожидание?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему ворота открылись с задержкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему ворота открылись с задержкой?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какие части ответов выдерживают проверку?",
+      "body": "<p>Сначала сформулируйте свой вывод. Затем проверьте каждую фразу в двух ответах по записям. Можно объединить подтверждённые части или уточнить оба ответа.</p><details class=\"case-reference\"><summary>Сравнить после своего ответа</summary><p>Запрос для учебного ИИ. «Раздели 12 строк на пинг выше 100 мс и остальное. Назови время в секундах, число строк и максимальное время подтверждения в каждой группе. Используй только приведённые числа».</p></details><details class=\"case-reference\"><summary>Сравнить после своего ответа</summary><p>Готовая сводка для сверки. Выше 100 мс: 15, 16, 18, 20 с; 4 строки, максимум подтверждения 269 мс. Остальные: 8 строк, максимум 139 мс. Проверить строки 20 и 22 и один максимум. Совпадение показателей по времени оставляет гипотезу, которую проверяют контрольной пробой.</p></details><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подключение</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>1. Исходное</td><td>60</td><td>208</td><td>269</td></tr><tr><td>2. Другое</td><td>60</td><td>38</td><td>61</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой ответ опирается на смену подключения?",
+          "explanation": "В ответе А проверили температуру и FPS. Сравнение соединений есть в Б.",
+          "reviewLabel": "Какой ответ опирается на смену подключения?",
+          "options": [
+            "Б",
+            "А",
+            "Оба"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «Температура GPU до жалобы и при ней держится около 71 °C, FPS почти прежний. По этим двум столбцам сбой отрисовки не подтверждается. Для проверки задержки команды нужно открыть сетевой журнал.»</blockquote><blockquote>Ответ ИИ Б. «При жалобе пинг вырос с 34 до 208 мс. При смене подключения уменьшилось время подтверждения. Эти наблюдения поддерживают версию о сетевом обмене в этом матче.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Подходит ли прежняя версия о нагреве?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, с</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">GPU, °C</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>10</td><td>59</td><td>34</td><td>71</td><td>54</td></tr><tr><td>15</td><td>60</td><td>208</td><td>71</td><td>269</td></tr><tr><td>20</td><td>60</td><td>194</td><td>71</td><td>250</td></tr><tr><td>25</td><td>59</td><td>36</td><td>71</td><td>56</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось, когда игрок заметил задержку?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-3-3.svg\" alt=\"Схема к заданию «Что изменилось, когда игрок заметил задержку?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Из каких этапов складывается ожидание?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-2-2.svg\" alt=\"Схема к заданию «Из каких этапов складывается ожидание?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему ворота открылись с задержкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему ворота открылись с задержкой?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–13",
+      "reviewPoints": [
+        "Проверяю версию о нагреве и отрисовке",
+        "Сравниваю сеть в матче и контрольной пробе",
+        "Обосновываю наиболее вероятный источник задержки"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Как проверить версию о домашнем участке сети?",
+      "body": "<p>Игрок считает, что проблема в домашнем маршрутизаторе. Это устройство связывает ноутбук с внешней сетью. Можно запросить одну запись. А — средний пинг за матч. Б — пинг до маршрутизатора и до игрового сервера в моменты до задержки и во время неё. В — максимальная температура GPU.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подключение</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>1. Исходное</td><td>60</td><td>208</td><td>269</td></tr><tr><td>2. Другое</td><td>60</td><td>38</td><td>61</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Что запросить для проверки домашнего участка?",
+          "explanation": "Сравни задержку до маршрутизатора и до сервера в одни и те же моменты.",
+          "reviewLabel": "Что запросить для проверки домашнего участка?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Подходит ли прежняя версия о нагреве?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, с</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">GPU, °C</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>10</td><td>59</td><td>34</td><td>71</td><td>54</td></tr><tr><td>15</td><td>60</td><td>208</td><td>71</td><td>269</td></tr><tr><td>20</td><td>60</td><td>194</td><td>71</td><td>250</td></tr><tr><td>25</td><td>59</td><td>36</td><td>71</td><td>56</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось, когда игрок заметил задержку?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-3-3.svg\" alt=\"Схема к заданию «Что изменилось, когда игрок заметил задержку?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Из каких этапов складывается ожидание?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-2-2.svg\" alt=\"Схема к заданию «Из каких этапов складывается ожидание?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему ворота открылись с задержкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему ворота открылись с задержкой?». Открыть крупнее\"></a></figure></details>",
+      "slide": "14"
+    },
+    {
+      "screen": 9,
+      "title": "Задержка до отправки или после неё?",
+      "body": "<p>В новой записи указаны два этапа команды — от нажатия до отправки и от отправки до получения ответа. ИИ решил, что задержка вызвана сетью. Сравните обычную проверку и проверку с задержкой.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проверка</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">До отправки, мс</th><th scope=\"col\">После отправки, мс</th></tr></thead><tbody><tr><td>Обычно</td><td>60</td><td>36</td><td>12</td><td>52</td></tr><tr><td>Задержка</td><td>60</td><td>38</td><td>170</td><td>54</td></tr></tbody></table></div><p>1. Найдите общее ожидание в каждой проверке. Сложите времена двух этапов.</p><p>2. На каком этапе время выросло сильнее? Приведите два значения.</p><p>3. Подтверждают ли числа сетевую версию ИИ? Какой этап нужно проверить первым?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Полное время обычной команды, мс",
+          "explanation": "Сложи 12 мс до отправки и 52 мс после.",
+          "reviewLabel": "Полное время обычной команды, мс",
+          "mode": "short",
+          "answer": "64",
+          "accepted": [
+            "64"
+          ],
+          "match": "quantity",
+          "unit": "мс"
+        },
+        {
+          "id": "s9q2",
+          "title": "Полное время команды с задержкой, мс",
+          "explanation": "Оба этапа занимают 170 и 54 мс.",
+          "reviewLabel": "Полное время команды с задержкой, мс",
+          "mode": "short",
+          "answer": "224",
+          "accepted": [
+            "224"
+          ],
+          "match": "quantity",
+          "unit": "мс"
+        },
+        {
+          "id": "s9q3",
+          "title": "Где возникла основная прибавка?",
+          "explanation": "До отправки добавилось 158 мс, после — только 2 мс.",
+          "reviewLabel": "Где возникла основная прибавка?",
+          "options": [
+            "Одинаково на обоих этапах",
+            "После отправки",
+            "До отправки"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "15",
+      "reviewPoints": [
+        "Суммирую два этапа команды",
+        "Сравниваю прибавку до и после отправки",
+        "Указываю, где возникла основная задержка"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если действие запаздывает, прежде чем винить сеть, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "16"
+    }
+  ]
+}

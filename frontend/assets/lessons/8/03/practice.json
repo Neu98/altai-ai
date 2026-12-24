@@ -1,0 +1,257 @@
+{
+  "grade": 8,
+  "lesson": 3,
+  "title": "Почему на видео бегут полосы, которых глазами не видно?",
+  "theme": "Частота изменения света и запись кадра",
+  "summary": "Почему полосы попали в кадр?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_03_8_klass.docx",
+    "sha256": "28de7d7223a2b088fc26309aa089f8bbe30a23343cbbbf781ac1a5a2d50a1655",
+    "materials": {
+      "handout-1.pdf": "dd481749eb645e5502108c69cfefe02788823601ecbb32246ecafc6ef0ea50ba",
+      "scenario.pdf": "ff9f7840c99aa2063287a1b3df27af2b31777ff2c612702207d7f3577256e97a",
+      "presentation.pdf": "2b1ec51778747590a47f6ebdc67deb59d17ef59873723345aa113727655e472a",
+      "handout-1.docx": "389558c6b9c75ea09d451c5346ee6ff7c77b387936b607c19c405a990febd631",
+      "presentation.pptx": "fd9a6e915c4e77584d422387e4dfb689818a1ec741e62702b97a660f6abe7713",
+      "scenario.docx": "28de7d7223a2b088fc26309aa089f8bbe30a23343cbbbf781ac1a5a2d50a1655"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему полосы попали в кадр?",
+      "body": "<p>Ребята снимают ролик о турнире. На плакате в зале они полос не заметили. Два получившихся кадра выглядят по-разному. Назовите одно сходство и одно различие.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-1-1.svg\" alt=\"Схема к заданию «Почему полосы попали в кадр?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "В каком кадре полоса пересекает плакат и стену?",
+          "explanation": "Проследи тёмный участок от плаката к стене.",
+          "reviewLabel": "В каком кадре полоса пересекает плакат и стену?",
+          "options": [
+            "А",
+            "Б",
+            "В обоих"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что собирает камера во время выдержки?",
+      "body": "<p>Некоторые лампы при работе быстро меняют уровень света. Такое изменение зритель может не заметить. Сенсор камеры собирает свет во время выдержки. При равной короткой выдержке участок получает больше света в яркий промежуток и меньше света в слабый.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "При каком уровне света участок получится светлее за ту же выдержку?",
+          "explanation": "За одинаковое время участок получает больше света при уровне 8.",
+          "reviewLabel": "При каком уровне света участок получится светлее за ту же выдержку?",
+          "options": [
+            "8",
+            "Будет одинаковым",
+            "2"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "В каком порядке камера собирает кадр?",
+      "body": "<p>На схеме сверху вниз шесть групп строк. В цветной ячейке группа собирает свет. Первую группу снимают на шаге 1, вторую — на шаге 2, далее по одному шагу на группу. Запишите уровни света для групп 1–6.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-3-2.svg\" alt=\"Схема к заданию «В каком порядке камера собирает кадр?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th><th scope=\"col\">7</th><th scope=\"col\">8</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Какие группы темнее остальных?",
+          "explanation": "У третьей и четвёртой групп уровень света 2.",
+          "reviewLabel": "Какие группы темнее остальных?",
+          "options": [
+            "1 и 2",
+            "5 и 6",
+            "3 и 4"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Где на кадре будет тёмная полоса?",
+      "body": "<p>Две соседние группы, получившие одинаково мало света, образуют сплошную тёмную полосу. Представьте, как она расположится относительно остальных групп.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какие две записи помогут проверить причину?",
+      "body": "<p>Во всех трёх записях одинаковы плакат, положение камеры и длительность выдержки. Выберите один вопрос. Как влияет свет? Как влияет порядок выдержки групп строк? Найдите пару записей для своего вопроса.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Свет</th><th scope=\"col\">Начало выдержки</th><th scope=\"col\">Вид кадра</th></tr></thead><tbody><tr><td>А</td><td>Дневной, постоянный</td><td>По очереди</td><td>Ровный</td></tr><tr><td>Б</td><td>Лампа, уровень меняется</td><td>По очереди</td><td>С полосой</td></tr><tr><td>В</td><td>Та же лампа, свет меняется</td><td>Одновременно</td><td>Ровный в каждом кадре</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какая пара проверяет влияние порядка выдержки при одной лампе?",
+          "explanation": "Б и В сняты под одной пульсирующей лампой.",
+          "reviewLabel": "Какая пара проверяет влияние порядка выдержки при одной лампе?",
+          "options": [
+            "А и В",
+            "Б и В",
+            "А и Б"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. В каком порядке камера собирает кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-3-2.svg\" alt=\"Схема к заданию «В каком порядке камера собирает кадр?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th><th scope=\"col\">7</th><th scope=\"col\">8</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему полосы попали в кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-1-1.svg\" alt=\"Схема к заданию «Почему полосы попали в кадр?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Может ли свет меняться при ровном кадре?",
+      "body": "<p>Для записи В представьте, что все группы одновременно сняты на шаге 3. На этом шаге уровень света равен 2. Назовите уровни для верха и низа кадра.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Свет</th><th scope=\"col\">Начало выдержки</th><th scope=\"col\">Вид кадра</th></tr></thead><tbody><tr><td>А</td><td>Дневной, постоянный</td><td>По очереди</td><td>Ровный</td></tr><tr><td>Б</td><td>Лампа, уровень меняется</td><td>По очереди</td><td>С полосой</td></tr><tr><td>В</td><td>Та же лампа, свет меняется</td><td>Одновременно</td><td>Ровный в каждом кадре</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой уровень получит низ кадра?",
+          "explanation": "Все группы сняты в один момент на третьем шаге.",
+          "reviewLabel": "Какой уровень получит низ кадра?",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "2",
+            "8"
+          ]
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. В каком порядке камера собирает кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-3-2.svg\" alt=\"Схема к заданию «В каком порядке камера собирает кадр?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th><th scope=\"col\">7</th><th scope=\"col\">8</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему полосы попали в кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-1-1.svg\" alt=\"Схема к заданию «Почему полосы попали в кадр?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какое объяснение поддерживают записи?",
+      "body": "<p>Сначала объясните различие записей Б и В. Затем прочитайте два ответа помощника. Для каждого назовите утверждение, которое сверили, и его основание.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Свет</th><th scope=\"col\">Начало выдержки</th><th scope=\"col\">Вид кадра</th></tr></thead><tbody><tr><td>А</td><td>Дневной, постоянный</td><td>По очереди</td><td>Ровный</td></tr><tr><td>Б</td><td>Лампа, уровень меняется</td><td>По очереди</td><td>С полосой</td></tr><tr><td>В</td><td>Та же лампа, свет меняется</td><td>Одновременно</td><td>Ровный в каждом кадре</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что опровергает вывод Б о постоянном свете?",
+          "explanation": "Лампа меняет яркость между шагами, хотя все строки сняты одновременно.",
+          "reviewLabel": "Что опровергает вывод Б о постоянном свете?",
+          "options": [
+            "Неподвижность плаката",
+            "Смена уровня с 2 на 8",
+            "Ровный кадр"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «В записи В кадр ровный. Все группы строк начали выдержку в один момент и получили одинаковый уровень света. По журналу лампа продолжала пульсировать».</blockquote><blockquote>Ответ ИИ Б. «В записи Б появилась полоса. В записи В она исчезла. Кадр В выглядит ровным, поэтому в этой записи лампа светила постоянно».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. В каком порядке камера собирает кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-3-2.svg\" alt=\"Схема к заданию «В каком порядке камера собирает кадр?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th><th scope=\"col\">7</th><th scope=\"col\">8</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему полосы попали в кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-1-1.svg\" alt=\"Схема к заданию «Почему полосы попали в кадр?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сравниваю начало выдержки в Б и В",
+        "Сверяю работу лампы с журналом",
+        "Объясняю, почему кадры выглядят по-разному"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Что изменится при другом начале съёмки?",
+      "body": "<p>В первой пробе камера начала съёмку на шаге 1, во второй — на шаге 3. Для второй пробы выпишите уровни света на шагах 3–8. Сравните расположение тёмных групп.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-8-3.svg\" alt=\"Схема к заданию «Что изменится при другом начале съёмки?». Открыть крупнее\"></a></figure><details class=\"case-reference\"><summary>Дополнительный пример · нужен интернет</summary><p><a href=\"https://www.sony.co.uk/electronics/support/articles/00122281\" target=\"_blank\" rel=\"noopener\">Два снимка Sony с известной выдержкой</a></p><p>Сравните фон при выдержках 1/200 и 1/50 с. Какие сведения о лампе ещё нужны, чтобы объяснить полосы в зале?</p></details>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какие группы станут темнее во второй пробе?",
+          "explanation": "При старте с шага 3 получаем 2, 2, 8, 8, 2, 2. Меньшее число даёт более тёмную полосу.",
+          "reviewLabel": "Какие группы станут темнее во второй пробе?",
+          "options": [
+            "3 и 4",
+            "1, 2, 5 и 6",
+            "Все шесть"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие две записи помогут проверить причину?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Свет</th><th scope=\"col\">Начало выдержки</th><th scope=\"col\">Вид кадра</th></tr></thead><tbody><tr><td>А</td><td>Дневной, постоянный</td><td>По очереди</td><td>Ровный</td></tr><tr><td>Б</td><td>Лампа, уровень меняется</td><td>По очереди</td><td>С полосой</td></tr><tr><td>В</td><td>Та же лампа, свет меняется</td><td>Одновременно</td><td>Ровный в каждом кадре</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. В каком порядке камера собирает кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-3-2.svg\" alt=\"Схема к заданию «В каком порядке камера собирает кадр?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th><th scope=\"col\">7</th><th scope=\"col\">8</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему полосы попали в кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-1-1.svg\" alt=\"Схема к заданию «Почему полосы попали в кадр?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Что покажет камера под другой лампой?",
+      "body": "<p>Снимали тот же плакат под другим светильником. В построчной пробе группа 1 соответствует шагу 1 и далее по порядку. В одновременной пробе все группы сняты на шаге 4.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th></tr></thead><tbody><tr><td>Уровень света</td><td>7</td><td>3</td><td>7</td><td>3</td><td>7</td><td>3</td></tr></tbody></table></div><blockquote>Ответ ИИ для проверки. «В построчном кадре будут тёмные полосы. При одновременной выдержке на шаге 4 все группы будут одинаково тёмными. Лампа в обоих опытах пульсирует».</blockquote><p>1. Какие группы получатся темнее при построчной съёмке?</p><p>2. Какой уровень получит каждая группа при одновременной выдержке на шаге 4?</p><p>3. Можно ли принять объяснение ИИ? Подтвердите ответ данными о свете.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Тёмные группы при построчной съёмке",
+          "explanation": "Уровень 3 приходится на чётные шаги.",
+          "reviewLabel": "Тёмные группы при построчной съёмке",
+          "options": [
+            "Все шесть",
+            "1, 3 и 5",
+            "2, 4 и 6"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "Уровень каждой группы при одновременной выдержке на шаге 4",
+          "explanation": "Все группы собирают свет на одном шаге с уровнем 3.",
+          "reviewLabel": "Уровень каждой группы при одновременной выдержке на шаге 4",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "3",
+            "7"
+          ]
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11",
+      "reviewPoints": [
+        "Называю тёмные группы при построчной съёмке",
+        "Проверяю уровень света на четвёртом шаге",
+        "Сверяю объяснение ИИ с обоими режимами"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если на видео появились полосы, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "12"
+    }
+  ]
+}

@@ -63,7 +63,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=review-3');
+  const response = await fetch(base + 'practice.json?v=review-4');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
@@ -273,29 +273,6 @@ async function start() {
     return '';
   }
 
-  function criteria(step, i) {
-    const title = step.questions.filter(q => q.mode === 'write').map(q => q.title).join(' ').toLowerCase();
-    if (step.questions.some(q=>q.id==='noteFinal')) return ['Своими словами объясняю главную мысль','Есть пример из урока','Говорю, как проверить результат'];
-    if (grade === 7 && number === 1) {
-      const byStep = {
-        0:['Указаны линии для сравнения','Я знаю, какую часть корпуса отслеживать','Объясняю, как сравню отставание'],
-        3:['Описаны оба кадра','Я учитываю промежуток между кадрами','Объясняю, можно ли установить порядок'],
-        5:['Назван объект проверки','Указана контрольная линия','Я сверю найденный кадр с предыдущим'],
-        8:['Есть ответ на вопрос помощника','Есть наблюдения по кадрам 14 и 17','Объясняю, зачем нужны пропущенные кадры']
-      };
-      if (byStep[i]) return byStep[i];
-    }
-    if (step.revealContent) return ['Есть мой вывод','Привожу данные для сравнения с ИИ','Объясняю, что принимаю или исправляю'];
-    if (/запрос|вопрос.*автор/.test(title)) return ['Ясно, что нужно узнать','Есть конкретные условия','Понятно, как проверить ответ'];
-    if (/предполож|версии|версия|прогноз/.test(title)) return ['Есть моя версия','Объясняю, почему так думаю','Предлагаю способ проверки'];
-    if (/подпис|фраз|текст|для чата/.test(title)) return ['Основная мысль понятна','Есть факт из задания','Отделяю факт от предположения'];
-    if (/измер|провер|сравн|взвешив|мой первый шаг|данные нужны|что.*узнать|условия|как проверю/.test(title))
-      return ['Назван объект проверки','Я указал, какие нужны данные','Понятно, что я сделаю с ними'];
-    if (/изменил|что видно|признак|наблюда|показало|произошло/.test(title)) return ['Названо наблюдение','Есть конкретный признак или число','Я отделяю увиденное от догадки'];
-    if (/итог|замечание|науч|улучш|правк/.test(title)) return ['Есть конкретный пример','Объясняю свой выбор','Есть следующий шаг'];
-    return ['Есть ответ на вопрос','Привожу пример или данные из задания','Объясняю, как они связаны с ответом'];
-  }
-
   function reviewPanel(steps, final) {
     const items = [];
     let total = 0, right = 0;
@@ -315,7 +292,16 @@ async function start() {
         total++;
         if (isCorrect(q,value,key)) right++;
       }
-      if (notes.length) items.push({i,notes,points:criteria(s,i),s});
+      if (notes.length && s.reviewPoints?.length === 3) {
+        const points = s.reviewPoints;
+        const entry = state.reviews?.[i];
+        // Never attribute checks from a previous rubric to newly worded statements.
+        if (entry?.marks && entry.rubric !== points.join('|')) {
+          entry.previousMarks = entry.marks;
+          delete entry.marks;
+        }
+        items.push({i,notes,points,s});
+      }
     });
     const panel = document.createElement('section');
     panel.className = 'review-score';
@@ -360,11 +346,13 @@ async function start() {
         const m=entry.marks;
         buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===3 ? m?.length===0 : !!m?.includes(j))));
         const missing=points.find((_,j)=>!m?.includes(j));
-        box.querySelector('[role=status]').textContent = !m ? 'Можно пропустить без потери баллов.' :
-          'Отмечено '+m.length+' из 3. '+(missing ? 'Проверь, подходит ли ещё один пункт. «'+missing+'»' : 'Найди в своём ответе подтверждение каждого пункта.');
+        box.querySelector('[role=status]').textContent = !m ? (entry.previousMarks ? 'Пункты изменились. Проверь свой ответ ещё раз. Прежние отметки в результат не входят.' : 'Можно пропустить без потери баллов.') :
+          'Отмечено '+m.length+' из 3. '+(missing ? 'Найди в ответе подтверждение для пункта «'+missing+'»' : 'Найди в своём ответе подтверждение каждого пункта.');
         if(m && !final) box.querySelector('[role=status]').textContent+=' Общий результат · '+panel.dataset.result;
       }
       buttons.forEach((b,j)=>b.onclick=()=>{
+        entry.rubric=points.join('|');
+        delete entry.previousMarks;
         const m=entry.marks || [];
         entry.marks=j===3 ? (entry.marks?.length===0 ? undefined : []) :
           m.includes(j) ? (m.length===1 ? undefined : m.filter(k=>k!==j)) : [...m,j];

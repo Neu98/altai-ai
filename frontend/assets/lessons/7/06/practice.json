@@ -32,7 +32,12 @@
           "hint": "Можно ответить устно или записать свою мысль для самопроверки."
         }
       ],
-      "slide": "2"
+      "slide": "2",
+      "reviewPoints": [
+        "Называю полки, подходящие по массе",
+        "Объясняю, как измерить прогиб под грузом 2 кг",
+        "Сверяю прогиб с допустимым пределом"
+      ]
     },
     {
       "screen": 2,
@@ -132,7 +137,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Два отсчёта по шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Полка до и после установки груза</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure></details>",
-      "slide": "7–8"
+      "slide": "7–8",
+      "reviewPoints": [
+        "Объясняю, как найти прогиб по замерам",
+        "Задаю пределы массы и прогиба",
+        "Прошу обосновать выбор строками испытаний"
+      ]
     },
     {
       "screen": 7,
@@ -183,7 +193,12 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Результаты испытания с грузом 2 кг</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Полка</th><th scope=\"col\">Масса полки</th><th scope=\"col\">Высота под грузом</th></tr></thead><tbody><tr><td>А</td><td>650 г</td><td>29 мм</td></tr><tr><td>Б</td><td>750 г</td><td>31 мм</td></tr><tr><td>В</td><td>950 г</td><td>32 мм</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Расстояние между опорами</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-4-3.svg\" alt=\"Схема к заданию «Расстояние между опорами». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Два отсчёта по шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Полка до и после установки груза</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure></details>",
-      "slide": "11–12"
+      "slide": "11–12",
+      "reviewPoints": [
+        "Называю полку и её массу",
+        "Сравниваю прогиб с пределом",
+        "Указываю испытанный груз"
+      ]
     },
     {
       "screen": 9,
@@ -238,7 +253,12 @@
         }
       ],
       "independent": true,
-      "slide": "13–14"
+      "slide": "13–14",
+      "reviewPoints": [
+        "Проверяю массу самой полки",
+        "Различаю нагрузки 2 и 3 кг",
+        "Предлагаю повторный замер прогиба"
+      ]
     },
     {
       "screen": 10,

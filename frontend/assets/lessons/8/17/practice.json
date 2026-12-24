@@ -1,0 +1,243 @@
+{
+  "grade": 8,
+  "lesson": 17,
+  "title": "Почему собака выполнила команду, хотя человек ничего не сказал?",
+  "theme": "Жест, голос и порядок событий",
+  "summary": "Что можно понять по короткому ролику?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_17_8_klass.docx",
+    "sha256": "00375c31e64bc45abf31e76e245d83d5b06067b413dadeed8566bf4cd466530b",
+    "materials": {
+      "handout-1.pdf": "bbc49dc9a2f752a139d0d42bf955dee792cb8046a8ef271de7085c17a55569da",
+      "scenario.pdf": "1e2c0a666f68c8bdb1df284195690fdff26fd6873f5409b84b8adb392cc84f9c",
+      "presentation.pdf": "8bd9d83a751011414e776872cc19fdb36f26cd8e050e74c9e83da4f36662e058",
+      "handout-1.docx": "07870970849979006dba10c77d12154f58308d72d778c9b043a2fcc26a0a5778",
+      "presentation.pptx": "8e36d8bf35c1ccc7a2461f551767b627508c435afe1df1629bdffdda05b90c4b",
+      "scenario.docx": "00375c31e64bc45abf31e76e245d83d5b06067b413dadeed8566bf4cd466530b"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что можно понять по короткому ролику?",
+      "body": "<p>В ленте появился ролик с подписью «Собака села без команды». На коротком фрагменте видно Рэя. Сначала он стоит, затем садится. Звук при публикации выключен, руки человека не попали в кадр.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-1-1.svg\" alt=\"Схема к заданию «Что можно понять по короткому ролику?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что можно подтвердить по ролику?",
+          "explanation": "Звук выключен, а руки вне кадра.",
+          "reviewLabel": "Что можно подтвердить по ролику?",
+          "options": [
+            "Жеста не было",
+            "Человек молчал",
+            "Рэй сел"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Как собака может узнать, какое действие ожидают?",
+      "body": "<p>Собака может научиться связывать знакомый сигнал с действием. Сигналом может быть звук слова или вид движения руки. Например, если движение ладони много раз сопровождало знакомое действие, собака может выполнить его при показе ладони. Какой сигнал сработал в конкретной записи, выясняют по наблюдениям.</p>",
+      "questions": [
+        {
+          "id": "oral2",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что было перед тем, как Рэй сел?",
+      "body": "<p>Открыта исходная запись Б. В ней видно человека целиком. По исходной звуковой дорожке установили, что человек молчал. Время отсчитывается от начала записи.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-3-2.svg\" alt=\"Схема к заданию «Что было перед тем, как Рэй сел?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Через сколько секунд после жеста Рэй сел?",
+          "explanation": "Вычти 1,0 из 2,2.",
+          "reviewLabel": "Через сколько секунд после жеста Рэй сел?",
+          "mode": "short",
+          "answer": "1,2",
+          "accepted": [
+            "1,2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как проверить версию о жесте?",
+      "body": "<p>Жест появился до посадки. Предложите, с какой другой записью можно сравнить этот фрагмент, чтобы проверить роль жеста.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "С какой записью сравнить исходную?",
+      "body": "<p>Редактор хочет проверить роль жеста в тишине. Исходная запись Б — ладонь показана, голосовой команды нет. В архиве есть ещё три записи. Выберите одну для сравнения с Б.</p><p>Запись А. Человек показывает ладонь и произносит «Сидеть».</p><p>Запись В. Человек держит руки опущенными и произносит «Сидеть».</p><p>Запись Г. Человек держит руки опущенными и молчит.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-3-2.svg\" alt=\"Схема к заданию «Что было перед тем, как Рэй сел?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Что должно происходить в записи для сравнения с Б?",
+          "explanation": "Меняем только наличие жеста.",
+          "reviewLabel": "Что должно происходить в записи для сравнения с Б?",
+          "options": [
+            "Команда и ладонь",
+            "Только команда",
+            "Молчание, руки опущены"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 1. Что можно понять по короткому ролику?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-1-1.svg\" alt=\"Схема к заданию «Что можно понять по короткому ролику?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6–7"
+    },
+    {
+      "screen": 6,
+      "title": "Что показало сравнение?",
+      "body": "<p>Открыт журнал. Все четыре записи длятся по 4 секунды. В них одни и те же собака, человек и место. Человек обращён к собаке. В начале каждой записи Рэй стоит.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Жест</th><th scope=\"col\">Голосовая команда</th><th scope=\"col\">Действие Рэя</th></tr></thead><tbody><tr><td>А</td><td>Ладонь в 1,0 с</td><td>«Сидеть» в 1,0 с</td><td>Сел в 2,0 с</td></tr><tr><td>Б</td><td>Ладонь в 1,0 с</td><td>Нет</td><td>Сел в 2,2 с</td></tr><tr><td>В</td><td>Нет</td><td>«Сидеть» в 1,0 с</td><td>Стоял до 4,0 с</td></tr><tr><td>Г</td><td>Нет</td><td>Нет</td><td>Стоял до 4,0 с</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Что делал Рэй в Г к концу записи?",
+          "explanation": "В Г Рэй стоял все четыре секунды.",
+          "reviewLabel": "Что делал Рэй в Г к концу записи?",
+          "options": [
+            "Лежал",
+            "Стоял",
+            "Сидел"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что было перед тем, как Рэй сел?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-3-2.svg\" alt=\"Схема к заданию «Что было перед тем, как Рэй сел?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что можно понять по короткому ролику?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-1-1.svg\" alt=\"Схема к заданию «Что можно понять по короткому ролику?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Какой вывод выдерживает проверку по журналу?",
+      "body": "<p>Сначала напишите свой вывод по записям Б и Г. Затем проверьте два ответа ИИ. Для каждого объяснения найдите в журнале отметку, которая его поддерживает или показывает, почему вывод преждевременен.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Жест</th><th scope=\"col\">Голосовая команда</th><th scope=\"col\">Действие Рэя</th></tr></thead><tbody><tr><td>А</td><td>Ладонь в 1,0 с</td><td>«Сидеть» в 1,0 с</td><td>Сел в 2,0 с</td></tr><tr><td>Б</td><td>Ладонь в 1,0 с</td><td>Нет</td><td>Сел в 2,2 с</td></tr><tr><td>В</td><td>Нет</td><td>«Сидеть» в 1,0 с</td><td>Стоял до 4,0 с</td></tr><tr><td>Г</td><td>Нет</td><td>Нет</td><td>Стоял до 4,0 с</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой сигнал пропустил первый ответ?",
+          "explanation": "Ладонь появилась до посадки.",
+          "reviewLabel": "Какой сигнал пропустил первый ответ?",
+          "options": [
+            "Голос",
+            "Жест",
+            "Свист"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ 1. «В Б голосовой команды нет. Рэй сел в 2,2 с. Поэтому голосовое объяснение в этой записи отпадает, а реакцию можно отнести к тому, что собака села по собственной инициативе.»</blockquote><blockquote>Ответ ИИ 2. «В Б ладонь появилась в 1,0 с, посадка — в 2,2 с. В Г без ладони и голоса Рэй остался стоять. Эти записи поддерживают версию о реакции на жест.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что было перед тем, как Рэй сел?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-3-2.svg\" alt=\"Схема к заданию «Что было перед тем, как Рэй сел?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что можно понять по короткому ролику?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-1-1.svg\" alt=\"Схема к заданию «Что можно понять по короткому ролику?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10",
+      "reviewPoints": [
+        "Сопоставляю время команды и действия собаки",
+        "Проверяю наличие жеста в Б и Г",
+        "Объясняю, какой сигнал мог повлиять на реакцию"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Что показывают повторные наблюдения?",
+      "body": "<p>Условия начала те же. В повторе Б₂ человек молчал и показал ладонь в 1,0 с. Рэй сел в 2,4 с. В повторе Г₂ человек молчал и держал руки опущенными. Рэй сел в 3,6 с. Прочитайте обе записи и уточните вывод.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Жест</th><th scope=\"col\">Голосовая команда</th><th scope=\"col\">Действие Рэя</th></tr></thead><tbody><tr><td>А</td><td>Ладонь в 1,0 с</td><td>«Сидеть» в 1,0 с</td><td>Сел в 2,0 с</td></tr><tr><td>Б</td><td>Ладонь в 1,0 с</td><td>Нет</td><td>Сел в 2,2 с</td></tr><tr><td>В</td><td>Нет</td><td>«Сидеть» в 1,0 с</td><td>Стоял до 4,0 с</td></tr><tr><td>Г</td><td>Нет</td><td>Нет</td><td>Стоял до 4,0 с</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Сколько раз из двух Рэй сел без обоих сигналов?",
+          "explanation": "В Г он стоял, в Г₂ сел.",
+          "reviewLabel": "Сколько раз из двух Рэй сел без обоих сигналов?",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что было перед тем, как Рэй сел?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-3-2.svg\" alt=\"Схема к заданию «Что было перед тем, как Рэй сел?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что можно понять по короткому ролику?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/17/fig-1-1.svg\" alt=\"Схема к заданию «Что можно понять по короткому ролику?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Луна начала ложиться из-за жеста?",
+      "body": "<p>Новая запись, другая собака. В 1,0 с человек сказал «Лежать». В 2,0 с Луна начала опускать грудь к полу. В 3,0 с человек показал жест рукой. ИИ подписал кадр «Луна начала ложиться в ответ на жест». В архиве есть записи для проверки роли голоса.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Голосовая команда</th><th scope=\"col\">Жест</th></tr></thead><tbody><tr><td>К</td><td>«Лежать»</td><td>Нет</td></tr><tr><td>Л</td><td>Нет</td><td>Нет</td></tr><tr><td>М</td><td>«Лежать»</td><td>Есть</td></tr></tbody></table></div><p>1. Что было до начала действия Луны, а что после? Укажите время и проверьте подпись ИИ.</p><p>2. Какие две записи сравните, чтобы проверить роль голоса без жеста? Что в них будет отличаться?</p><p>3. Какая разница в поведении поддержала бы версию о роли голоса?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Что произошло до начала движения Луны?",
+          "explanation": "Голос звучал на первой секунде, жест появился на третьей.",
+          "reviewLabel": "Что произошло до начала движения Луны?",
+          "options": [
+            "Прозвучала команда",
+            "Появился жест",
+            "Оба события"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q2",
+          "title": "Какая пара проверяет роль голоса без жеста?",
+          "explanation": "В К и Л руки не подают сигнал, меняется только голос.",
+          "reviewLabel": "Какая пара проверяет роль голоса без жеста?",
+          "options": [
+            "Л и М",
+            "К и Л",
+            "К и М"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13",
+      "reviewPoints": [
+        "Восстанавливаю порядок голоса, жеста и действия",
+        "Сравниваю К и Л по положению рук",
+        "Объясняю, как проверить роль голоса"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Прежде чем сказать, что собака отреагировала на сигнал, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

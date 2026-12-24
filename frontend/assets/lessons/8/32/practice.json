@@ -1,0 +1,257 @@
+{
+  "grade": 8,
+  "lesson": 32,
+  "title": "На тепловом снимке один телефон ярче другого. Какой сильнее нагрелся за матч?",
+  "theme": "Исходная температура и время нагрева",
+  "summary": "Какой телефон сильнее нагрелся за матч?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_32_8_klass.docx",
+    "sha256": "37be0ce983636be5b83f46bb7f42ed4d18c7e1e9a0e8f447f7c60f9da3058d92",
+    "materials": {
+      "handout-1.pdf": "2efd540d38d135fe11cdf9b8e55c097310e6c4b50aec0e476b3ef1db0b061b63",
+      "scenario.pdf": "86873a6090d893aa4283350f6d236a65468a2ce135b74a4fb393554c1cf6d49e",
+      "presentation.pdf": "f772d0a3386c1bc51ed2ba21b0629b8147d8d2c714361975df3eafb8565d94b7",
+      "handout-1.docx": "edfda339a1507ade3f7be00ff0e6246bd710e1e228172c32ef0573693bfb7086",
+      "presentation.pptx": "1408e0a7064b443720e4972016696012bb493bac364c8b001a114639556a68e5",
+      "scenario.docx": "37be0ce983636be5b83f46bb7f42ed4d18c7e1e9a0e8f447f7c60f9da3058d92"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Какой телефон сильнее нагрелся за матч?",
+      "body": "<p>Участники школьного игрового клуба записали температуры двух телефонов. Для ролика из журнала взяли по одному тепловому кадру и обрезали подписи. Автор заметил, что Б выглядит ярче, и решил, что Б сильнее нагрелся за матч.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-1-1.svg\" alt=\"Схема к заданию «Какой телефон сильнее нагрелся за матч?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что запросить для сравнения нагрева?",
+          "explanation": "Для прироста нужны два измерения за известное время.",
+          "reviewLabel": "Что запросить для сравнения нагрева?",
+          "options": [
+            "Только более яркую картинку",
+            "Шкалы, время и показания до и после",
+            "Только последний кадр без шкалы"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Может ли один цвет обозначать разные температуры?",
+      "body": "<p>Тепловизор оценивает температуру поверхности и назначает цвет по шкале. Для двух кадров можно задать разные границы шкал. Тогда один и тот же цвет может соответствовать разным числам градусов.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Всегда ли одинаковый цвет означает одинаковую температуру?",
+          "explanation": "У кадров могут быть разные границы шкалы.",
+          "reviewLabel": "Всегда ли одинаковый цвет означает одинаковую температуру?",
+          "options": [
+            "Нет",
+            "Да"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что выяснилось после возвращения подписей?",
+      "body": "<p>Редакция восстановила исходные шкалы, числа у отмеченных точек и время каждого кадра. Сравните эти сведения с первым впечатлением от цветов.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-3-2.svg\" alt=\"Схема к заданию «Что выяснилось после возвращения подписей?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "На каком исходном кадре число градусов выше?",
+          "explanation": "У А показано 42 °C, у Б 37 °C.",
+          "reviewLabel": "На каком исходном кадре число градусов выше?",
+          "options": [
+            "Числа равны",
+            "А",
+            "Б"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какие записи нужны из игрового журнала?",
+      "body": "<p>Какие записи нужны для сравнения первых десяти минут игры?</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Где теплее и где температура выросла больше?",
+      "body": "<p>Оба телефона запустили один игровой режим в одной комнате. А использовали перед матчем, Б до запуска лежал на столе. В таблице показания тепловизора в отмеченных местах. Тире показывает, что для этого момента записи нет.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минуты после запуска</th><th scope=\"col\">Точка А, °C</th><th scope=\"col\">Точка Б, °C</th></tr></thead><tbody><tr><td>0</td><td>34</td><td>22</td></tr><tr><td>10</td><td>42</td><td>34</td></tr><tr><td>14</td><td>—</td><td>37</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Прирост А за первые 10 минут, °C",
+          "explanation": "Вычти 34 из 42.",
+          "reviewLabel": "Прирост А за первые 10 минут, °C",
+          "mode": "short",
+          "answer": "8",
+          "accepted": [
+            "8"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s5q2",
+          "title": "Прирост Б за первые 10 минут, °C",
+          "explanation": "Для Б вычти 22 из 34.",
+          "reviewLabel": "Прирост Б за первые 10 минут, °C",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        }
+      ],
+      "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Назовите самую раннюю уже записанную минуту, к которой можно честно сопоставить приросты обоих телефонов после старта. Для 14-й минуты предложите способ получить сопоставимое сравнение. Объясните, почему одной частоты нагрева «градусов в минуту» здесь мало.</p></details>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что выяснилось после возвращения подписей?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-3-2.svg\" alt=\"Схема к заданию «Что выяснилось после возвращения подписей?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какой телефон сильнее нагрелся за матч?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-1-1.svg\" alt=\"Схема к заданию «Какой телефон сильнее нагрелся за матч?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6–7"
+    },
+    {
+      "screen": 6,
+      "title": "Одинаковое ли время использовал помощник?",
+      "body": "<blockquote>Ответ ИИ. «Б ярче, значит, он горячее. А нагрелся на 42 − 34 = 8 °C. Б нагрелся на 37 − 22 = 15 °C. Сравнение этих двух разниц показывает, что Б нагрелся на 7 °C больше».</blockquote><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минуты после запуска</th><th scope=\"col\">Точка А, °C</th><th scope=\"col\">Точка Б, °C</th></tr></thead><tbody><tr><td>0</td><td>34</td><td>22</td></tr><tr><td>10</td><td>42</td><td>34</td></tr><tr><td>14</td><td>—</td><td>37</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Где ошибка сравнения ИИ?",
+          "explanation": "У А взяли 10 минут, у Б 14 минут.",
+          "reviewLabel": "Где ошибка сравнения ИИ?",
+          "options": [
+            "Неверное вычитание для А",
+            "Разная длительность",
+            "Неверное вычитание для Б"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что выяснилось после возвращения подписей?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-3-2.svg\" alt=\"Схема к заданию «Что выяснилось после возвращения подписей?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какой телефон сильнее нагрелся за матч?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-1-1.svg\" alt=\"Схема к заданию «Какой телефон сильнее нагрелся за матч?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Как исправить сравнение ИИ?",
+      "body": "<p>Сформулируйте короткий запрос. Укажите, на каких отметках из журнала взять показания, какую операцию выполнить и какие два вывода сообщить отдельно.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проверка</th><th scope=\"col\">Данные для исправления</th></tr></thead><tbody><tr><td>Откуда температуры</td><td>Тепловизор. Отмеченные точки корпусов.</td></tr><tr><td>Общий промежуток</td><td>От запуска до одной и той же минуты.</td></tr><tr><td>Два вывода</td><td>Где температура выше в конце. Где изменение температуры больше.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "На сколько градусов различаются приросты за 10 минут?",
+          "explanation": "Сравниваем приросты 12 и 8 °C.",
+          "reviewLabel": "На сколько градусов различаются приросты за 10 минут?",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Где теплее и где температура выросла больше?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минуты после запуска</th><th scope=\"col\">Точка А, °C</th><th scope=\"col\">Точка Б, °C</th></tr></thead><tbody><tr><td>0</td><td>34</td><td>22</td></tr><tr><td>10</td><td>42</td><td>34</td></tr><tr><td>14</td><td>—</td><td>37</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что выяснилось после возвращения подписей?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-3-2.svg\" alt=\"Схема к заданию «Что выяснилось после возвращения подписей?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какой телефон сильнее нагрелся за матч?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-1-1.svg\" alt=\"Схема к заданию «Какой телефон сильнее нагрелся за матч?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Какую подпись поставить к сравнению?",
+      "body": "<p>Редакция вывела оба кадра через десять минут на одной шкале. Подготовьте подпись с двумя выводами. Укажите конечные показания и изменение от начала игры.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-8-3.svg\" alt=\"Схема к заданию «Какую подпись поставить к сравнению?». Открыть крупнее\"></a></figure><details class=\"case-reference\"><summary>Дополнительный пример · нужен интернет</summary><p><a href=\"https://support.flir.com/DSDownload/Assets/T810442-en-US_A4.pdf#page=17\" target=\"_blank\" rel=\"noopener\">FLIR. Автоматический и ручной диапазон отображения, рисунок 3.8</a></p><p>На одном кадре шкала автоматическая, на другом настроена вручную. Какие подписи вернуть для сравнения?</p></details>",
+      "questions": [
+        {
+          "id": "note8",
+          "mode": "write",
+          "title": "Какие подписи нужны для сравнения шкал?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Как исправить сравнение ИИ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проверка</th><th scope=\"col\">Данные для исправления</th></tr></thead><tbody><tr><td>Откуда температуры</td><td>Тепловизор. Отмеченные точки корпусов.</td></tr><tr><td>Общий промежуток</td><td>От запуска до одной и той же минуты.</td></tr><tr><td>Два вывода</td><td>Где температура выше в конце. Где изменение температуры больше.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Где теплее и где температура выросла больше?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минуты после запуска</th><th scope=\"col\">Точка А, °C</th><th scope=\"col\">Точка Б, °C</th></tr></thead><tbody><tr><td>0</td><td>34</td><td>22</td></tr><tr><td>10</td><td>42</td><td>34</td></tr><tr><td>14</td><td>—</td><td>37</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что выяснилось после возвращения подписей?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-3-2.svg\" alt=\"Схема к заданию «Что выяснилось после возвращения подписей?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какой телефон сильнее нагрелся за матч?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/32/fig-1-1.svg\" alt=\"Схема к заданию «Какой телефон сильнее нагрелся за матч?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11–12",
+      "reviewPoints": [
+        "Подписываю температуры на десятой минуте",
+        "Нахожу прирост от старта в обеих точках",
+        "Различаю более горячую точку и больший прирост"
+      ]
+    },
+    {
+      "screen": 9,
+      "title": "Как проверить другой фрагмент игрового ролика?",
+      "body": "<p>В новом ролике показали К1 на восьмой минуте, К2 на двенадцатой. Шкалы двух кадров разные. ИИ вычел начальные температуры и решил, что К2 нагрелся сильнее. Он сравнил прирост 12 °C у К2 с 11 °C у К1. Проверьте вывод по журналу.</p><p>Цель самостоятельной работы. Проверьте подпись к двум кадрам, используя журнал. Выберите общий промежуток и отдельно обоснуйте конечную температуру и изменение.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минуты после запуска</th><th scope=\"col\">Точка К1, °C</th><th scope=\"col\">Точка К2, °C</th></tr></thead><tbody><tr><td>0</td><td>25</td><td>31</td></tr><tr><td>8</td><td>36</td><td>39</td></tr><tr><td>12</td><td>—</td><td>43</td></tr></tbody></table></div><p>1. Какие строки образуют общий промежуток? Почему запись на двенадцатой минуте не берём в это сравнение?</p><p>2. Какая точка теплее к концу общего промежутка? Назовите оба показания.</p><p>3. На сколько изменилась температура в каждой точке за общий промежуток? Запишите исправленный вывод.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какая точка теплее на восьмой минуте?",
+          "explanation": "У К2 показание 39 °C, у К1 36 °C.",
+          "reviewLabel": "Какая точка теплее на восьмой минуте?",
+          "options": [
+            "К1",
+            "Температуры равны",
+            "К2"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "Где больше прирост за первые восемь минут?",
+          "explanation": "К1 прибавил 11 °C, К2 только 8 °C.",
+          "reviewLabel": "Где больше прирост за первые восемь минут?",
+          "options": [
+            "Одинаковый",
+            "К1",
+            "К2"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "13–14",
+      "reviewPoints": [
+        "Проверяю минуты съёмки К1 и К2",
+        "Сравниваю показания за одинаковый срок",
+        "Вычитаю начальную температуру каждого устройства"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Чтобы узнать, какой телефон нагрелся сильнее, я сравню…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "15"
+    }
+  ]
+}

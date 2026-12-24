@@ -1,0 +1,285 @@
+{
+  "grade": 7,
+  "lesson": 33,
+  "title": "Что доказывает испытание подъёмника?",
+  "theme": "Сравнение испытаний при одинаковой нагрузке",
+  "summary": "Что обещает реклама?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_33_7_klass.docx",
+    "sha256": "db9a9b244ff07a83622bcda1c2a2a0ebf3c3ea685c65de50c504dc2f6ff53764",
+    "materials": {
+      "handout-1.pdf": "2831193c7f95b5d23a3b778c862b2c7f01aeba916bb5dd008d33204ab922e6d0",
+      "scenario.pdf": "e9957f33690c55051877a5f4b878a47d1d91447cd3db5bcce1174baa47a5833d",
+      "presentation.pdf": "dd3a046c93d3b9d1bc14986866830de6527f8198a83c8d45948be43833adc2a0",
+      "handout-1.docx": "c81820a2d061c161f6bb5a4af7cc01bdbb8807aeedd4fd37dcb30bd35d7d85bc",
+      "presentation.pptx": "6984aa254704fcf42bf4a71239a488079f67e663d770f28ccbd0682717acaeed",
+      "scenario.docx": "db9a9b244ff07a83622bcda1c2a2a0ebf3c3ea685c65de50c504dc2f6ff53764"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что обещает реклама?",
+      "body": "<p>В рекламе сказано «Подъёмник А быстрее Б при любом грузе». Редакция решает, можно ли повторить это обещание в заметке. Что уже можно утверждать по первому испытанию?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-1-1.svg\" alt=\"Схема к заданию «Что обещает реклама?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "На сколько секунд А быстрее в первом испытании?",
+          "explanation": "Сравни времена 15 и 10 с.",
+          "reviewLabel": "На сколько секунд А быстрее в первом испытании?",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Когда сравнение времени имеет смысл?",
+      "body": "<p>Полезная работа при подъёме равна весу груза, умноженному на высоту. При одинаковом весе и одинаковой высоте эта работа одинакова у обоих подъёмников. Чтобы сравнить время, отсчитывайте его от начала подъёма до одной и той же отметки.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Работа при подъёме груза 200 Н на 1,5 м, Дж",
+          "explanation": "Умножь вес на высоту.",
+          "reviewLabel": "Работа при подъёме груза 200 Н на 1,5 м, Дж",
+          "mode": "short",
+          "answer": "300",
+          "accepted": [
+            "300"
+          ],
+          "match": "quantity",
+          "unit": "Дж"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Можно ли сравнить эти секунды?",
+      "body": "<p>В двух записях поднимали груз весом 400 Н. Проверьте высоты и сравните полезную работу.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-3-2.svg\" alt=\"Схема к заданию «Можно ли сравнить эти секунды?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Полезная работа Б, Дж",
+          "explanation": "Для Б умножь 400 Н на 1,5 м.",
+          "reviewLabel": "Полезная работа Б, Дж",
+          "mode": "short",
+          "answer": "600",
+          "accepted": [
+            "600"
+          ],
+          "match": "quantity",
+          "unit": "Дж"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какой результат опровергнет слово «любой»?",
+      "body": "<p>Если при одинаковом весе и одинаковой высоте А затратит столько же времени, сколько Б, или больше, это будет контрпримером для обещания «А быстрее при любом грузе».</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Что показали три испытания?",
+      "body": "<p>Проверьте высоты для каждого веса. В сопоставимых строках сравните время. Укажите строку, которая опровергает обещание.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вес груза, Н</th><th scope=\"col\">А · высота, м</th><th scope=\"col\">А · время, с</th><th scope=\"col\">Б · высота, м</th><th scope=\"col\">Б · время, с</th></tr></thead><tbody><tr><td>200</td><td>1,5</td><td>10</td><td>1,5</td><td>15</td></tr><tr><td>300</td><td>1,5</td><td>18</td><td>1,5</td><td>16</td></tr><tr><td>400</td><td>1</td><td>17</td><td>1,5</td><td>20</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "При каком весе груза результат опровергает обещание, Н?",
+          "explanation": "При одинаковой высоте Б тратит 16 с, а А — 18 с.",
+          "reviewLabel": "При каком весе груза результат опровергает обещание, Н?",
+          "mode": "short",
+          "answer": "300",
+          "accepted": [
+            "300"
+          ],
+          "match": "quantity",
+          "unit": "Н",
+          "picks": [
+            "200",
+            "300",
+            "400"
+          ],
+          "pickSuffix": " Н"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Можно ли сравнить эти секунды?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-3-2.svg\" alt=\"Схема к заданию «Можно ли сравнить эти секунды?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что обещает реклама?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-1-1.svg\" alt=\"Схема к заданию «Что обещает реклама?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что сообщить читателю?",
+      "body": "<p>Укажите, в каком опыте А быстрее и какой опыт опровергает обещание. Для каждой пары назовите вес груза, высоту и время обоих подъёмников.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вес груза, Н</th><th scope=\"col\">А · высота, м</th><th scope=\"col\">А · время, с</th><th scope=\"col\">Б · высота, м</th><th scope=\"col\">Б · время, с</th></tr></thead><tbody><tr><td>200</td><td>1,5</td><td>10</td><td>1,5</td><td>15</td></tr><tr><td>300</td><td>1,5</td><td>18</td><td>1,5</td><td>16</td></tr><tr><td>400</td><td>1</td><td>17</td><td>1,5</td><td>20</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Выигрыш Б по времени при 300 Н, с",
+          "explanation": "Вычти 16 с из 18 с.",
+          "reviewLabel": "Выигрыш Б по времени при 300 Н, с",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": "с"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Можно ли сравнить эти секунды?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-3-2.svg\" alt=\"Схема к заданию «Можно ли сравнить эти секунды?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что обещает реклама?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-1-1.svg\" alt=\"Схема к заданию «Что обещает реклама?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Что подтверждает журнал?",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Груз, Н</th><th scope=\"col\">Результат</th><th scope=\"col\">Данные для вывода</th></tr></thead><tbody><tr><td>200</td><td>А быстрее</td><td>Одна высота. А — 10 с, Б — 15 с.</td></tr><tr><td>300</td><td>Б быстрее</td><td>Одна высота. А — 18 с, Б — 16 с.</td></tr><tr><td>400</td><td>Нужен повтор опыта</td><td>А — 1 м, Б — 1,5 м.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Почему 17 и 20 с не доказывают преимущество А?",
+          "explanation": "Подъём на разную высоту требует разной работы.",
+          "reviewLabel": "Почему 17 и 20 с не доказывают преимущество А?",
+          "options": [
+            "Грузы разные",
+            "Высоты разные",
+            "Время одинаковое"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «При 200 Н А затратил меньше времени. При 400 Н он тоже затратил меньше — 17 с вместо 20 с. Значит, А быстрее при любом грузе».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Что показали три испытания?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вес груза, Н</th><th scope=\"col\">А · высота, м</th><th scope=\"col\">А · время, с</th><th scope=\"col\">Б · высота, м</th><th scope=\"col\">Б · время, с</th></tr></thead><tbody><tr><td>200</td><td>1,5</td><td>10</td><td>1,5</td><td>15</td></tr><tr><td>300</td><td>1,5</td><td>18</td><td>1,5</td><td>16</td></tr><tr><td>400</td><td>1</td><td>17</td><td>1,5</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Можно ли сравнить эти секунды?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-3-2.svg\" alt=\"Схема к заданию «Можно ли сравнить эти секунды?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что обещает реклама?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-1-1.svg\" alt=\"Схема к заданию «Что обещает реклама?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9",
+      "reviewPoints": [
+        "Сравниваю время при 300 Н",
+        "Указываю общую высоту подъёма",
+        "Предлагаю проверку для груза 400 Н"
+      ]
+    },
+    {
+      "screen": 8,
+      "title": "Как написать вывод для редакции?",
+      "body": "<p>Составьте одно предложение о результате при 200 Н. Затем добавьте предложение о результате при 300 Н. Читатель должен увидеть условия и основания.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-8-3.svg\" alt=\"Схема к заданию «Как написать вывод для редакции?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8",
+          "mode": "write",
+          "title": "Как меняется результат при 200 Н и 300 Н?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Что подтверждает журнал?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Груз, Н</th><th scope=\"col\">Результат</th><th scope=\"col\">Данные для вывода</th></tr></thead><tbody><tr><td>200</td><td>А быстрее</td><td>Одна высота. А — 10 с, Б — 15 с.</td></tr><tr><td>300</td><td>Б быстрее</td><td>Одна высота. А — 18 с, Б — 16 с.</td></tr><tr><td>400</td><td>Нужен повтор опыта</td><td>А — 1 м, Б — 1,5 м.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Что показали три испытания?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вес груза, Н</th><th scope=\"col\">А · высота, м</th><th scope=\"col\">А · время, с</th><th scope=\"col\">Б · высота, м</th><th scope=\"col\">Б · время, с</th></tr></thead><tbody><tr><td>200</td><td>1,5</td><td>10</td><td>1,5</td><td>15</td></tr><tr><td>300</td><td>1,5</td><td>18</td><td>1,5</td><td>16</td></tr><tr><td>400</td><td>1</td><td>17</td><td>1,5</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Можно ли сравнить эти секунды?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-3-2.svg\" alt=\"Схема к заданию «Можно ли сравнить эти секунды?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что обещает реклама?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/33/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/33/fig-1-1.svg\" alt=\"Схема к заданию «Что обещает реклама?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10",
+      "reviewPoints": [
+        "Привожу время А и Б при 200 Н",
+        "Повторяю сравнение при 300 Н",
+        "Объясняю смену лидера при одной высоте"
+      ]
+    },
+    {
+      "screen": 9,
+      "title": "Как исправить заголовок про В и Г?",
+      "body": "<p>Для другой заметки проверяют подъёмники В и Г. Прочитайте журнал и сверьте с ним заголовок ИИ.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вес груза, Н</th><th scope=\"col\">В · высота, м</th><th scope=\"col\">В · время, с</th><th scope=\"col\">Г · высота, м</th><th scope=\"col\">Г · время, с</th></tr></thead><tbody><tr><td>180</td><td>1</td><td>9</td><td>1</td><td>12</td></tr><tr><td>240</td><td>1</td><td>10</td><td>1,5</td><td>16</td></tr><tr><td>360</td><td>1</td><td>18</td><td>1</td><td>18</td></tr></tbody></table></div><blockquote>Ответ ИИ. «В быстрее Г при любом грузе».</blockquote><p>1. Какие две строки сопоставимы по высоте?</p><p>2. Какой результат опровергает заголовок ИИ?</p><p>3. Напишите два предложения для заметки о сопоставимых опытах. Укажите вес, высоту и времена.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "При каком весе В и Г финишировали одновременно, Н?",
+          "explanation": "Оба затратили по 18 с на подъём на 1 м.",
+          "reviewLabel": "При каком весе В и Г финишировали одновременно, Н?",
+          "mode": "short",
+          "answer": "360",
+          "accepted": [
+            "360"
+          ],
+          "match": "quantity",
+          "unit": "Н",
+          "picks": [
+            "180",
+            "240",
+            "360"
+          ],
+          "pickSuffix": " Н"
+        },
+        {
+          "id": "s9q2",
+          "title": "Для какого веса нужны новые данные, Н?",
+          "explanation": "В этой паре высота подъёма различалась.",
+          "reviewLabel": "Для какого веса нужны новые данные, Н?",
+          "mode": "short",
+          "answer": "240",
+          "accepted": [
+            "240"
+          ],
+          "match": "quantity",
+          "unit": "Н",
+          "picks": [
+            "180",
+            "240",
+            "360"
+          ],
+          "pickSuffix": " Н"
+        },
+        {
+          "id": "s9q3",
+          "title": "Какой заголовок подтверждён?",
+          "explanation": "При 180 Н у В 9 с против 12 с у Г. При 360 Н преимущества нет.",
+          "reviewLabel": "Какой заголовок подтверждён?",
+          "options": [
+            "Г всегда быстрее",
+            "В быстрее при 180 Н на высоте 1 м",
+            "В быстрее с любым грузом"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12",
+      "reviewPoints": [
+        "Выбираю строки с одинаковой высотой",
+        "Нахожу контрпример при 360 Н",
+        "Уточняю фразу о скорости по двум нагрузкам"
+      ]
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы проверить слова “при любом грузе”, я…» или «В заметке об испытании я всегда указываю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}
