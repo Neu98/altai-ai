@@ -61,7 +61,7 @@
             "7",
             "8"
           ],
-          "retryHint": "Найди первый кадр, где правый край А уже не перед чертой."
+          "retryHint": "Увеличь схему. Начни с кадра 6 и следи за правым краем прямоугольника А. Когда исчезает просвет до линии?"
         },
         {
           "id": "s2q2",
@@ -80,7 +80,7 @@
             "7",
             "8"
           ],
-          "retryHint": "Проверь, остался ли зазор между Б и чертой на предыдущем кадре."
+          "retryHint": "Увеличь схему и смотри на нижнюю дорожку. Проверь правый край Б сначала на выбранном кадре, затем на соседнем слева."
         },
         {
           "id": "check2",
@@ -92,7 +92,7 @@
           ],
           "answer": "0",
           "explanation": "В кадре 7 корпус А уже за линией, а корпус Б ещё до неё.",
-          "retryHint": "Сопоставь номера первых пересечений А и Б."
+          "retryHint": "Найди первый кадр пересечения для каждого участника. Какой из двух кадров снят раньше?"
         }
       ],
       "slide": "3"
@@ -195,7 +195,7 @@
           ],
           "match": "quantity",
           "unit": "",
-          "retryHint": "В столбце К1 вычти меньший номер из большего."
+          "retryHint": "Найди строку К1. Вычти номер кадра команды А из номера кадра команды Б."
         },
         {
           "id": "s5q2",
@@ -209,7 +209,7 @@
           ],
           "match": "quantity",
           "unit": "",
-          "retryHint": "Сравни две отметки К2 по вертикали."
+          "retryHint": "В строке К2 посмотри на оба номера кадров. Сколько шагов от первого номера до второго?"
         },
         {
           "id": "s5q3",
@@ -287,7 +287,7 @@
             "38"
           ],
           "pickPrefix": "Кадр ",
-          "retryHint": "Следи только за передним краем корпуса Б у К3."
+          "retryHint": "Увеличь схему. Проверь, есть ли просвет между правым краем прямоугольника Б и линией. Палочку пока не учитывай."
         },
         {
           "id": "check7a",
@@ -299,7 +299,7 @@
           ],
           "answer": "1",
           "explanation": "Смотри на передний край корпуса. За линией пока только палочка.",
-          "retryHint": "Различи палочку и корпус на кадре 36."
+          "retryHint": "Увеличь кадр 36. Проследи отдельно, где заканчивается прямоугольник Б и где кончик тонкой палочки."
         },
         {
           "id": "check7b",
@@ -311,7 +311,7 @@
           ],
           "answer": "2",
           "explanation": "Непосредственно перед кадром 38 идёт кадр 37.",
-          "retryHint": "Отступи на один кадр назад от первого пересечения Б."
+          "retryHint": "Найди первый кадр, где корпус Б достиг линии. Посмотри на соседний кадр слева и проверь, виден ли просвет."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Запись тренера</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>Уточняем</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",

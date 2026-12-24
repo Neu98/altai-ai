@@ -55,7 +55,7 @@ button:disabled { cursor:default;opacity:.65; }
 .restart-dialog .practice-actions { margin-bottom:0; }
 
 .illustrated-source { display:grid; grid-template-columns:minmax(100px,190px) minmax(0,1fr); gap:22px; align-items:center; }
-.illustrated-source > img { display:block; width:100%; max-height:210px; object-fit:contain; }
+.illustrated-source img { display:block; width:100%; max-height:210px; object-fit:contain; }
 .source-excerpt { background:#f5f1fe; border-left:4px solid #7048e8; padding:14px 18px; border-radius:12px; margin:16px 0; }
 .source-excerpt p { margin:6px 0 0; }
 .specimen-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px;margin:18px 0; }
@@ -78,7 +78,7 @@ button:disabled { cursor:default;opacity:.65; }
 .visual-note { font-size:14px;color:#655c72; }
 @media(max-width:600px) {
  .illustrated-source { grid-template-columns:1fr;gap:8px; }
- .illustrated-source > img { max-height:120px; }
+ .illustrated-source img { max-height:120px; }
  .experiment-card { padding:12px; }
  .experiment-card dl > div { display:block; }
  .specimen-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
@@ -201,3 +201,20 @@ html:has(.picture-view[open]){overflow:hidden}
  #practice h2 {font-size:15pt;break-after:avoid}
  #practice, #practice p,#practice td,#practice th {font-size:10pt}
 }
+
+#practice .retry-here { display:block; margin-top:10px; white-space:normal; max-width:100%; font-size:1rem; }
+#practice .zoom-hint { display:inline-flex; gap:8px; align-items:center; background:#f3efff; border:1px solid #d2c6fc; color:#4c2bab; font:700 .94rem Manrope,sans-serif; text-align:left; border-radius:12px; min-height:44px; margin:6px 0; padding:8px 12px; cursor:zoom-in; max-width:100%; }
+#practice .zoom-hint::before { content:'＋'; font-size:1.15em }
+#practice .zoom-hint:hover { background:#e9e1ff }
+.picture-view p { font-size:.9rem; margin:8px 14px 12px; line-height:1.4 }
+.picture-view div { max-height:calc(86dvh - 126px) }
+#practice .review-step { color:#5130af; background:#f2efff; padding:6px 14px; width:fit-content; border-radius:24px; font-weight:700 }
+#practice .result-details summary { color:#4c2bab; font-weight:700; padding:12px 0; cursor:pointer }
+#practice .result-details { margin:18px 0; min-width:0 }
+@media print { #practice .zoom-hint, #practice .result-details summary { display:none } }
+
+#practice .zoom-guide { color:#5130af; font-weight:600; margin-bottom:6px }
+#practice .zoom-small { width:44px; height:44px; padding:0; justify-content:center; justify-self:center; gap:0 }
+#practice .zoom-small::before { font-size:1.4rem }
+#practice .zoom-hint { overflow-wrap:anywhere; min-width:0; white-space:normal }
+@media print { #practice .zoom-guide { display:none } }

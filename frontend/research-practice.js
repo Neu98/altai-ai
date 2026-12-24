@@ -17,11 +17,32 @@ function enableZoom() {
     img.setAttribute("role","button");
     img.tabIndex = 0;
     img.title = "Увеличить изображение";
-    img.setAttribute("aria-label", "Увеличить изображение. " + img.alt);
+    img.setAttribute('aria-label', 'Увеличить изображение. ' + (img.alt || img.closest('figure')?.querySelector('figcaption')?.textContent || ''));
     img.onkeydown = e => {
       if(e.key==="Enter" || e.key===" ") { e.preventDefault(); img.click(); }
     };
+    const zoom = document.createElement('button');
+    zoom.type='button';
+    zoom.className='zoom-hint';
+    const grid=img.closest('.frame-examples,.seed-cards');
+    if (grid) {
+      if (!grid.previousElementSibling?.classList.contains('zoom-guide')) {
+        grid.insertAdjacentHTML('beforebegin','<p class="zoom-guide">Нажми на картинку или на плюс, чтобы рассмотреть детали.</p>');
+      }
+      zoom.setAttribute('aria-label','Увеличить изображение '+(img.closest('figure')?.querySelector('figcaption')?.textContent || img.alt));
+      zoom.classList.add('zoom-small');
+    } else zoom.textContent='Увеличить изображение';
+    zoom.setAttribute('aria-haspopup','dialog');
+    const caption = img.closest('figure')?.querySelector('figcaption a');
+    if (caption && caption.href===img.src) caption.replaceWith(zoom);
+    else if (img.closest('.illustrated-source')) {
+      const wrapper=document.createElement('div');
+      img.replaceWith(wrapper);
+      wrapper.append(img,zoom);
+    } else img.after(zoom);
+    zoom.onclick = () => img.click();
     img.onclick = () => {
+      const returnFocus = document.activeElement === zoom ? zoom : img;
       const dialog = document.createElement("dialog");
       dialog.className = "picture-view";
       dialog.setAttribute("aria-label", "Просмотр изображения");
@@ -47,7 +68,10 @@ function enableZoom() {
       plus.onclick = () => resize(scale+.5);
       close.onclick = () => dialog.close();
       dialog.onclick = e => { if(e.target===dialog) dialog.close(); };
-      dialog.onclose = () => { dialog.remove(); img.focus({preventScroll:true}); };
+      dialog.onclose = () => { dialog.remove(); returnFocus.focus({preventScroll:true}); };
+      const help=document.createElement('p');
+      help.textContent='Меняй масштаб кнопками − и +. Чтобы увидеть края, прокрути изображение.';
+      dialog.append(help);
       document.body.append(dialog);
       dialog.showModal();
       resize(innerWidth<680 ? 2 : 1);
@@ -63,7 +87,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=review-7');
+  const response = await fetch(base + 'practice.json?v=review-8');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
@@ -205,7 +229,7 @@ async function start() {
       const originalLabel = revised !== undefined && revised !== answer ? 'Первая попытка · ' : '';
       if (isMissing(question, answer)) return `<p class="practice-info">${escapeText(question.reviewLabel || question.title)}: ${escapeText(answer)}. Пропуск сохранён; для вывода нужно получить показание.</p>`;
       if (expected === null) return `<p>${escapeText(question.title)}: ${escapeText(label(id, answer))}</p>`;
-      return `<p class="reviewed-answer ${matches ? 'answer-correct' : 'answer-incorrect'}">${originalLabel}${escapeText(question.reviewLabel || `Измерение ${i + 1}`)}: ${escapeText(label(id, answer))}</p>
+      return `<p class="reviewed-answer ${matches ? 'answer-correct' : 'answer-incorrect'}">${originalLabel}${escapeText(question.reviewLabel || question.title || `Ответ ${i + 1}`)}: ${escapeText(label(id, answer))}</p>
         ${originalLabel ? '<p>Вторая попытка · '+escapeText(label(id,revised))+(isCorrect(question,revised,expected) ? ' · верно' : ' · есть ошибка')+'</p>' : ''}
         ${matches ? '' : `<p class="answer-error">${escapeText(question.explanation)} Правильный ответ: ${escapeText(correctLabel(question, expected))}.</p>`}`;
     }).join('')}</div>`;
@@ -243,19 +267,24 @@ async function start() {
     });
   }
 
+  // Hold a fixed queue for each checkpoint, including when a child reloads mid-review.
   function enterDelayedReview(steps) {
-    if (state.returnTo != null) return;
-    const current = steps[state.index];
+    if (state.returnTo != null && state.reviewQueue) return;
+    const resume = state.returnTo ?? state.index;
+    const current = steps[resume];
     const ids = current?.reviewPrevious;
-    if (current && !ids) return;
-    const i = steps.findIndex((s,j) => {
+    if (current && !ids && state.returnTo == null) return;
+    const queue = [];
+    if (state.returnTo != null) queue.push(state.index);
+    steps.forEach((s,j) => {
       const r = state.records[j];
-      return j < state.index && s.deferFeedback && r?.attempt === 1 &&
-        (!current || s.questions.some(q => ids.includes(q.id))) && errorsFor(s,r).length;
+      if (j < resume && !queue.includes(j) && s.deferFeedback && r?.attempt === 1 &&
+          (!current || s.questions.some(q => ids?.includes(q.id))) && errorsFor(s,r).length) queue.push(j);
     });
-    if (i !== -1) {
-      state.returnTo = state.index;
-      state.index = i;
+    if (queue.length) {
+      state.reviewQueue = queue;
+      state.returnTo = resume;
+      state.index = queue[0];
       persist();
     }
   }
@@ -354,6 +383,7 @@ async function start() {
     panel.innerHTML = '<div role="status"><strong>Пройдено '+percent+'</strong>'+
       '<progress aria-label="Пройденные этапы" max="'+steps.length+'" value="'+completed+'" style="max-width:100%;accent-color:#7048e8"></progress></div>';
     root.querySelector('h1').insertAdjacentElement('afterend',panel);
+    if (!final && (root.querySelector('#retry-stage') || state.records[state.index]?.revising)) return;
     const target = final ? root.querySelector('.practice-actions') : root.querySelector('#next').parentElement;
     if (final) {
       const print = document.createElement('button');
@@ -442,7 +472,7 @@ async function start() {
       if (top >= 12 && target.getBoundingClientRect().bottom <= innerHeight-20) return;
     } else if (action === 'feedback' && area.matches('h3')) {
       top = find('#feedback').getBoundingClientRect().top;
-      if (top >= 12 && rect.bottom+100 <= innerHeight) return;
+      if (top >= 12 && rect.bottom+180 <= innerHeight) return;
     } else if (!align && top >= 12 && rect.bottom <= innerHeight-20) return;
     const inset = align ? 8 : action === 'feedback' && area.id==='feedback' ? Math.min(innerHeight*.45,120) : 24;
     window.scrollTo({top:Math.max(0,scrollY+top-inset),behavior:'instant'});
@@ -462,9 +492,8 @@ async function start() {
       <p class="practice-status">${storageAvailable ? 'Ответы сохраняются в этом браузере на устройстве.' : 'Браузер не разрешает сохранение. Не закрывай страницу до завершения работы.'}</p>`;
     if (!step) {
       root.innerHTML += `<section class="panel practice-content"><h1 tabindex="-1">Мои результаты</h1>
-        <p>Посмотри, что получилось и к каким вопросам стоит вернуться.</p>
-        ${reminders(steps)}
-        ${resultsHtml()}
+        ${reminders(steps) || '<p>Заданий для повторения нет. Можно посмотреть свои ответы и обсудить их с классом.</p>'}
+        <details class="result-details"><summary>Мои ответы и разбор по этапам</summary>${resultsHtml()}</details>
         <p class="practice-info">Давайте обсудим вместе с классом, что получилось и какие вопросы остались.</p>
         <div class="practice-actions"><a class="primary" href="index.html#lesson-${grade}-${number}">К уроку</a>
         <button class="secondary" id="restart" type="button">Пройти ещё раз</button></div>
@@ -482,6 +511,8 @@ async function start() {
       const observing = beforeAI || (frames && !frameView.recording && (!record || record.revising)) || (reveal && !revealed);
       const pendingInput = record && step.questions.some(q => q.mode === 'short' && record.answers[q.id] === 'Устное обсуждение');
       const delayed = state.returnTo != null;
+      const reviewIndex = delayed ? state.reviewQueue.indexOf(state.index) : -1;
+      const moreReviews = delayed && reviewIndex+1 < state.reviewQueue.length;
       const checking = !step.deferFeedback || delayed;
       const wrong = record && checking && record.attempt === 1 && !pendingInput ? errorsFor(step,record) : [];
       const offer = wrong.length > 0;
@@ -495,9 +526,13 @@ async function start() {
       const diagnostic = step.showDiagnostic ? `<aside class="practice-record"><strong>Первая диагностика</strong>${recordsHtml(['d1', 'd2', 'd3', 'd4'])}</aside>
         <details><summary>Открыть ключ диагностики для сравнения</summary><p>1 — распознавать объекты или речь; 2 — да; 3 — сравнить признаки со справочником; 4 — изображение листа.</p></details>` : '';
       root.innerHTML += `<section class="panel practice-content">
-        <p>Этап ${state.index + 1} из ${course.steps.length}${grade >= 6 && step.slide ? ` · ${String(step.slide).includes("–") ? "слайды" : "слайд"} ${step.slide}` : step.screen ? ` · экран ${step.screen} сценария` : step.slide ? ` · страница ${step.slide} презентации` : ''}</p>
-        <h1 tabindex="-1">${escapeText(step.title)}</h1>
-        ${delayed ? `<p class="practice-info">Сейчас сверим сохранённый ответ на этапе ${state.index+1}. ${state.returnTo >= steps.length ? 'После сверки перейдём к итогам.' : 'Затем продолжим с этапа '+(state.returnTo+1)+'.'}</p>` : ''}${projectContextHtml(step.projectContext)}${previous}${diagnostic}${beforeAI ? '' : reviewedAnswersHtml(step.reviewPrevious, step.reviewTitle)}${frames ? '' : visualHtml(step.visual)}
+        ${delayed ? `<p class="review-step">Сверка ${reviewIndex+1} из ${state.reviewQueue.length}</p>
+          <h1 tabindex="-1">Вернёмся к первым предположениям</h1>
+          <p>Пройденные этапы сохранены. ${state.returnTo >= steps.length ? 'После сверки откроются итоги.' : 'После всей сверки продолжим с этапа '+(state.returnTo+1)+'.'}</p>
+          <h2>Этап ${state.index+1} · ${escapeText(step.title)}</h2>` :
+          `<p>Этап ${state.index + 1} из ${course.steps.length}${grade >= 6 && step.slide ? `${String(step.slide).includes("–") ? " · слайды" : " · слайд"} ${step.slide}` : step.screen ? ` · экран ${step.screen} сценария` : step.slide ? ` · страница ${step.slide} презентации` : ''}</p>
+          <h1 tabindex="-1">${escapeText(step.title)}</h1>`}
+        ${projectContextHtml(step.projectContext)}${previous}${diagnostic}${beforeAI ? '' : reviewedAnswersHtml(step.reviewPrevious, step.reviewTitle)}${frames ? '' : visualHtml(step.visual)}
         ${step.image ? `<div class="illustrated-source"><img src="${step.image.src}" alt="${escapeText(step.image.alt)}"><div>${step.body}</div></div>` : `<div>${step.body}</div>`}
         ${(beforeAI ? step.firstTable : step.fullTable) || ''}
         ${step.reference ? `<details class="case-reference"><summary>Данные предыдущих этапов</summary>${step.reference}</details>` : ''}
@@ -506,7 +541,7 @@ async function start() {
           <button type="button" class="primary" id="reveal-model">Сравнить с ответом ИИ</button>` :
           step.revealContent ? `<div id="comparison">${state.conclusions?.[state.index] ? `<p class="practice-record"><strong>Мой вывод</strong><br>${escapeText(state.conclusions[state.index])}</p>` : ''}${step.revealContent}</div>` : ''}
         ${step.deferFeedback && !delayed && !(grade === 6 && record) ? `<p class="practice-info">${grade === 6 ? 'Сначала сохрани ответ. Сверим его позже.' : 'Сначала сохрани своё решение. Сверка будет на следующем этапе разбора.'}</p>` : ''}
-        ${retrying ? '<p class="practice-info">Вторая попытка. Проверь только отмеченные вопросы.</p>' : ''}
+        ${retrying ? '<p class="practice-info retry-active">Вторая попытка. Проверь только отмеченные вопросы.</p>' : ''}
         ${step.afterAttempt && record && !offer && checking ? step.afterAttempt : ''}
         ${frames ? framesHtml(frames, frameView, record && !retrying) : ''}
         ${reveal ? `<section class="model-reveal"><figure class="practice-figure"><img src="${revealed ? reveal.after : reveal.before}" alt="${escapeText(revealed ? reveal.alt : 'Учебная модель до открытия показаний')}"></figure>${revealed ? '<p>Модельное время · 5 минут</p>' : `<button class="primary" id="reveal-model" type="button">${escapeText(reveal.label)}</button>`}</section>` : ''}
@@ -536,7 +571,7 @@ async function start() {
         const status = root.querySelector('#feedback');
         status.textContent = 'Ответ сохранён.';
         if (!checking) return;
-        if (offer) status.textContent = retrying ? 'Измени ответы и нажми «Проверить ещё раз».' : 'Посмотри подсказки. Можно попробовать ещё раз или сразу открыть разбор.';
+        if (offer) status.textContent = retrying ? 'Измени ответы и нажми «Проверить ещё раз».' : 'Для второй попытки нажми кнопку под подсказкой. Если хочешь увидеть решение, открой разбор.';
         else if (record.attempt === 'shown') status.textContent = 'Разбор открыт. Сравни свой ответ с объяснением.';
         else if (record.attempt === 2) status.textContent = 'Вторая попытка проверена.';
         for (const question of step.questions) {
@@ -677,8 +712,12 @@ async function start() {
           record.attempt = 'shown';
           delete record.revising; delete record.retryDraft;
         } else if (delayed) {
-          state.index = state.returnTo;
-          delete state.returnTo;
+          if (moreReviews) state.index = state.reviewQueue[reviewIndex+1];
+          else {
+            state.index = state.returnTo;
+            delete state.returnTo;
+            delete state.reviewQueue;
+          }
         } else state.index++;
         persist(); render(offer ? 'feedback' : 'stage');
       };
@@ -705,18 +744,35 @@ async function start() {
       }
       feedback();
       if (!offer && !delayed && record && step.deferFeedback) root.querySelector('#feedback').textContent = 'Ответ сохранён. К нему вернёмся позже.';
-      if (delayed && !offer) root.querySelector('#next').textContent = state.returnTo >= steps.length ? 'К итогам' : 'Продолжить с этапа '+(state.returnTo+1);
+      if (delayed && !offer) root.querySelector('#next').textContent = moreReviews ? 'Следующий ответ' : state.returnTo >= steps.length ? 'К итогам' : 'Продолжить с этапа '+(state.returnTo+1);
       if (offer) {
         const next=root.querySelector('#next');
         next.textContent = 'Показать разбор';
         next.className = 'secondary';
         if (!retrying) {
-          next.insertAdjacentHTML('beforebegin','<button class="primary" id="retry-stage" type="button">Попробовать ещё раз</button>');
-          root.querySelector('#retry-stage').onclick = () => {
+          const retry = () => {
             record.revising=true;
             record.retryDraft=Object.fromEntries(wrong.map(q=>[q.id,'']));
             persist(); render('retry');
           };
+          const notes = form.querySelectorAll('.answer-error');
+          notes.forEach((note,i) => {
+            // A disabled fieldset would also block the hint button.
+            const field = note.closest('fieldset');
+            field.querySelectorAll('input,textarea,select,button').forEach(el => el.disabled = true);
+            field.disabled = false;
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'primary retry-here';
+            if (!i) button.id = 'retry-stage';
+            button.textContent = notes.length > 1 ? 'Исправить ответы' : 'Попробовать ещё раз';
+            button.onclick = retry;
+            note.append(button);
+          });
+          if (!notes.length) {
+            next.insertAdjacentHTML('beforebegin','<button class="primary" id="retry-stage" type="button">Попробовать ещё раз</button>');
+            root.querySelector('#retry-stage').onclick=retry;
+          }
         }
       }
     }
@@ -745,6 +801,14 @@ async function start() {
     }
     positionView(action, frameControl);
   }
+  window.addEventListener('beforeprint', () => {
+    const details=root.querySelector('.result-details:not([open])');
+    if (details) { details.dataset.printOnly='true'; details.open=true; }
+  });
+  window.addEventListener('afterprint', () => {
+    const details=root.querySelector('.result-details[data-print-only]');
+    if (details) { details.open=false; delete details.dataset.printOnly; }
+  });
   window.addEventListener('pagehide', persist);
   window.addEventListener('pageshow', event => { if (event.persisted) render('restore'); });
   render('initial');
