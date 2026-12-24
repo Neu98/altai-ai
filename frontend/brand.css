@@ -406,3 +406,34 @@ html:has(#grade-info[open]) { overflow:hidden; }
 .course-stages .task-card:nth-child(1){--module-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2056%22%20stroke%3D%22%237048e8%22%20fill%3D%22none%22%20stroke-width%3D%222.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M32%2017Q21%209%206%2012V43Q21%2040%2032%2048Q43%2040%2058%2043V12Q43%209%2032%2017V48M13%2021Q20%2020%2025%2024M13%2029Q20%2028%2025%2032M39%2024Q44%2020%2051%2021M39%2032Q44%2028%2051%2029%22%2F%3E%3C%2Fsvg%3E")}
 .course-stages .task-card:nth-child(2){--module-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2056%22%20stroke%3D%22%237048e8%22%20fill%3D%22none%22%20stroke-width%3D%222.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M13%2017L28%2010M13%2017L28%2028M13%2039L28%2028M13%2039L28%2046M36%2010L51%2028L36%2046M36%2028H50%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2217%22%20r%3D%224.5%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2239%22%20r%3D%224.5%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%229%22%20r%3D%224.5%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2228%22%20r%3D%224.5%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2247%22%20r%3D%224.5%22%2F%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2228%22%20r%3D%224.5%22%2F%3E%3C%2Fsvg%3E")}
 .course-stages .task-card:nth-child(3){--module-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2056%22%20stroke%3D%22%237048e8%22%20fill%3D%22none%22%20stroke-width%3D%222.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%225%22%20y%3D%2213%22%20width%3D%2254%22%20height%3D%2236%22%20rx%3D%226%22%2F%3E%3Cpath%20d%3D%22M22%2013V9Q22%205%2026%205H38Q42%205%2042%209V13M5%2024Q14%2031%2027%2031M37%2031Q50%2031%2059%2024%22%2F%3E%3Crect%20x%3D%2227%22%20y%3D%2227%22%20width%3D%2210%22%20height%3D%229%22%20rx%3D%222%22%2F%3E%3C%2Fsvg%3E")}
+
+/* Share the five content rows across neighbouring class cards. */
+@media (min-width:681px) {
+  .classes-grid .class-choice-card {justify-content:flex-start}
+  .classes-grid .class-open {margin-top:auto}
+  @supports (grid-template-rows:subgrid) {
+    .classes-grid .class-choice-card {
+      display:grid;
+      grid-row:span 5;
+      grid-template-rows:subgrid;
+      grid-template-columns:minmax(0,1fr);
+      row-gap:0;
+      align-items:start;
+      min-height:0;
+    }
+    .classes-grid .class-open {justify-self:start;align-self:end;margin-top:8px}
+  }
+}
+.classes-grid .class-choice-card p {
+  font-size:16px;
+  font-weight:600;
+  line-height:1.5;
+  letter-spacing:normal;
+}
+.classes-grid .class-choice-card .topic-list li {
+  font-size:13px;
+  font-weight:650;
+  letter-spacing:normal;
+  background:#ffffffa6;
+  color:var(--ink);
+}
