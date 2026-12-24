@@ -63,7 +63,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=review-6');
+  const response = await fetch(base + 'practice.json?v=review-7');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
@@ -396,7 +396,62 @@ async function start() {
     }
   }
 
-  function render() {
+  // Each redraw has one destination. Focusing it must not start another scroll.
+  function positionView(action, frameControl) {
+    const find = selector => root.querySelector(selector);
+    const heading = find('h1');
+    const stage = find('.practice-content');
+    let target = heading, area = stage, align = action === 'stage';
+    if (action === 'feedback') {
+      const note = find('#answers .answer-error');
+      const field = note?.closest('fieldset');
+      target = note || find('#feedback');
+      area = target;
+      // Include the question when short. Keep the actual hint in view for long lists.
+      if (field && note.getBoundingClientRect().bottom-field.getBoundingClientRect().top < innerHeight-80) area=field;
+      if (!note) area = find('.review-box h3') || find('#feedback');
+    } else if (action === 'retry') {
+      const field = find('#answers fieldset:not(:disabled)');
+      target = field?.querySelector('.answer-error') || field;
+      area = field;
+    } else if (action === 'reveal') {
+      target = area = find('#comparison, .model-reveal');
+    } else if (action === 'frame') {
+      if (frameControl!=='.short-answer' && frameControl.top != null) {
+        const control=find(frameControl.selector) || find('#frame-record');
+        if (control) {
+          control.focus({preventScroll:true});
+          const offset=control.getBoundingClientRect().top-frameControl.top;
+          if (Math.abs(offset)>1) window.scrollBy({top:offset,behavior:'instant'});
+          return;
+        }
+        frameControl=frameControl.selector;
+      }
+      target = find(frameControl) || find('#frame-record') || find('#answers legend');
+      area = frameControl === '.short-answer' ? find('#answers fieldset') : find('.practice-frames');
+    } else if (action === 'restore' || action === 'initial') {
+      if (action === 'initial') heading.focus({preventScroll:true});
+      return;
+    }
+    if (!target || !area) return;
+    if (target.tabIndex < 0) target.tabIndex = -1;
+    target.focus({preventScroll:true});
+    const rect = area.getBoundingClientRect();
+    let top = rect.top;
+    if (action === 'feedback' && area.matches('fieldset')) {
+      if (top >= 12 && target.getBoundingClientRect().bottom <= innerHeight-20) return;
+    } else if (action === 'feedback' && area.matches('h3')) {
+      top = find('#feedback').getBoundingClientRect().top;
+      if (top >= 12 && rect.bottom+100 <= innerHeight) return;
+    } else if (!align && top >= 12 && rect.bottom <= innerHeight-20) return;
+    const inset = align ? 8 : action === 'feedback' && area.id==='feedback' ? Math.min(innerHeight*.45,120) : 24;
+    window.scrollTo({top:Math.max(0,scrollY+top-inset),behavior:'instant'});
+  }
+
+  function render(action='stage', frameControl) {
+    const frameRatio = root.querySelector('.practice-frame img');
+    const imageSizes = new Map([...root.querySelectorAll('img')].filter(img=>img.naturalWidth).map(img=>[img.src,img.naturalWidth+' / '+img.naturalHeight]));
+
     clearInterval(timerInterval);
     const steps = activeSteps();
     enterDelayedReview(steps);
@@ -441,16 +496,16 @@ async function start() {
         <details><summary>Открыть ключ диагностики для сравнения</summary><p>1 — распознавать объекты или речь; 2 — да; 3 — сравнить признаки со справочником; 4 — изображение листа.</p></details>` : '';
       root.innerHTML += `<section class="panel practice-content">
         <p>Этап ${state.index + 1} из ${course.steps.length}${grade >= 6 && step.slide ? ` · ${String(step.slide).includes("–") ? "слайды" : "слайд"} ${step.slide}` : step.screen ? ` · экран ${step.screen} сценария` : step.slide ? ` · страница ${step.slide} презентации` : ''}</p>
-        <h1 tabindex="-1">${escapeText(step.title)}</h1>${projectContextHtml(step.projectContext)}${previous}${diagnostic}${beforeAI ? '' : reviewedAnswersHtml(step.reviewPrevious, step.reviewTitle)}${frames ? '' : visualHtml(step.visual)}
+        <h1 tabindex="-1">${escapeText(step.title)}</h1>
+        ${delayed ? `<p class="practice-info">Сейчас сверим сохранённый ответ на этапе ${state.index+1}. ${state.returnTo >= steps.length ? 'После сверки перейдём к итогам.' : 'Затем продолжим с этапа '+(state.returnTo+1)+'.'}</p>` : ''}${projectContextHtml(step.projectContext)}${previous}${diagnostic}${beforeAI ? '' : reviewedAnswersHtml(step.reviewPrevious, step.reviewTitle)}${frames ? '' : visualHtml(step.visual)}
         ${step.image ? `<div class="illustrated-source"><img src="${step.image.src}" alt="${escapeText(step.image.alt)}"><div>${step.body}</div></div>` : `<div>${step.body}</div>`}
         ${(beforeAI ? step.firstTable : step.fullTable) || ''}
         ${step.reference ? `<details class="case-reference"><summary>Данные предыдущих этапов</summary>${step.reference}</details>` : ''}
         ${step.pause ? '<p class="practice-info">Для обсуждения отложите устройство. Продолжайте по сигналу учителя.</p>' : ''}
         ${beforeAI ? `<div class="practice-question"><label for="draft-conclusion">Мой вывод до сверки</label><textarea class="written-answer" id="draft-conclusion" maxlength="800" placeholder="Можно объяснить устно и перейти к сверке">${escapeText(state.conclusions?.[state.index] || '')}</textarea></div>
           <button type="button" class="primary" id="reveal-model">Сравнить с ответом ИИ</button>` :
-          step.revealContent ? `${state.conclusions?.[state.index] ? `<p class="practice-record"><strong>Мой вывод</strong><br>${escapeText(state.conclusions[state.index])}</p>` : ''}${step.revealContent}` : ''}
+          step.revealContent ? `<div id="comparison">${state.conclusions?.[state.index] ? `<p class="practice-record"><strong>Мой вывод</strong><br>${escapeText(state.conclusions[state.index])}</p>` : ''}${step.revealContent}</div>` : ''}
         ${step.deferFeedback && !delayed && !(grade === 6 && record) ? `<p class="practice-info">${grade === 6 ? 'Сначала сохрани ответ. Сверим его позже.' : 'Сначала сохрани своё решение. Сверка будет на следующем этапе разбора.'}</p>` : ''}
-        ${delayed ? '<p class="practice-info">Сверка предыдущего этапа. После проверки вернёмся к заданию.</p>' : ''}
         ${retrying ? '<p class="practice-info">Вторая попытка. Проверь только отмеченные вопросы.</p>' : ''}
         ${step.afterAttempt && record && !offer && checking ? step.afterAttempt : ''}
         ${frames ? framesHtml(frames, frameView, record && !retrying) : ''}
@@ -534,8 +589,8 @@ async function start() {
           state.frameViews ||= {};
           state.frameViews[state.index] = { index, recording };
           persist();
-          render();
-          (root.querySelector(focus) || root.querySelector('#frame-record'))?.focus();
+          const control = root.querySelector('#frame-next, #frame-record');
+          render('frame',!recording && control ? {selector:focus,top:control.getBoundingClientRect().top} : focus);
         };
         root.querySelector('#frame-next')?.addEventListener('click', () => updateFrame(frameView.index + 1, false, '#frame-next'));
         root.querySelector('#frame-previous')?.addEventListener('click', () => updateFrame(frameView.index - 1, false, '#frame-next'));
@@ -607,13 +662,14 @@ async function start() {
           delete record.retryDraft;
           delete record.revising;
           record.attempt = 2;
-          persist(); render(); return;
+          persist(); render('feedback'); return;
         }
+        const savedIndex = state.index;
         state.records[state.index] = { answers, attempt:1, savedAt: new Date().toISOString() };
         if (step.reviewPrevious) state.records[state.index].keyOpenedAt = new Date().toISOString();
         if (step.questions.every(q => !isAnsweredQuestion(q) || q.optional) && !state.conclusions?.[state.index]?.trim() && !step.questions.some(q=>q.mode==="write" && answers[q.id]?.trim())) state.index++;
         persist();
-        render();
+        render(state.index === savedIndex ? 'feedback' : 'stage');
       });
       root.querySelector('#next').onclick = () => {
         if (!record || pendingInput) return;
@@ -624,10 +680,10 @@ async function start() {
           state.index = state.returnTo;
           delete state.returnTo;
         } else state.index++;
-        persist(); render();
+        persist(); render(offer ? 'feedback' : 'stage');
       };
       root.querySelector('#reveal-model')?.addEventListener('click', () => {
-        state.reveals ||= {}; state.reveals[state.index] = true; persist(); render();
+        state.reveals ||= {}; state.reveals[state.index] = true; persist(); render('reveal');
       });
       if (step.roundSeconds) {
         state.timers ||= {};
@@ -648,6 +704,8 @@ async function start() {
         updateTimer(); timerInterval = setInterval(updateTimer, 500);
       }
       feedback();
+      if (!offer && !delayed && record && step.deferFeedback) root.querySelector('#feedback').textContent = 'Ответ сохранён. К нему вернёмся позже.';
+      if (delayed && !offer) root.querySelector('#next').textContent = state.returnTo >= steps.length ? 'К итогам' : 'Продолжить с этапа '+(state.returnTo+1);
       if (offer) {
         const next=root.querySelector('#next');
         next.textContent = 'Показать разбор';
@@ -657,8 +715,7 @@ async function start() {
           root.querySelector('#retry-stage').onclick = () => {
             record.revising=true;
             record.retryDraft=Object.fromEntries(wrong.map(q=>[q.id,'']));
-            persist(); render();
-            root.querySelector('#answers fieldset:not(:disabled) input:not([type=hidden])')?.focus();
+            persist(); render('retry');
           };
         }
       }
@@ -682,11 +739,15 @@ async function start() {
     });
     reviewPanel(steps,!step);
     enableZoom();
-    root.querySelector('h1').focus();
+    for (const img of root.querySelectorAll('img')) {
+      const ratio = imageSizes.get(img.src) || (action==='frame' && img.closest('.practice-frame') && imageSizes.get(frameRatio?.src));
+      if (ratio) img.style.aspectRatio = 'auto '+ratio;
+    }
+    positionView(action, frameControl);
   }
   window.addEventListener('pagehide', persist);
-  window.addEventListener('pageshow', event => { if (event.persisted) render(); });
-  render();
+  window.addEventListener('pageshow', event => { if (event.persisted) render('restore'); });
+  render('initial');
 }
 start().catch(error => {
   const valid = [5, 6, 7, 8].includes(grade) && Number.isInteger(number) && number >= 1 && number <= (grade >= 7 ? 34 : 17);
