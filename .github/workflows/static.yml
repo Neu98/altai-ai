@@ -27,6 +27,8 @@ jobs:
           echo "d066358daccd2ac81956b3212b671dc8f5c9053d6266ceeff25aac9c743bbeb0  $RUNNER_TEMP/portal.zip" | sha256sum -c -
           unzip -q "$RUNNER_TEMP/portal.zip" -d site
           cp -a frontend/. site/
+          rm -f site/assets/logo-aictioko-white.png
+          test -s site/assets/logo-aictioko.png
           echo "030c03f22eca536b6bcf13d753a543c29851f124ad1a683668a7995d6834ad6d  diagrams.zip" | sha256sum -c -
           unzip -qo diagrams.zip -d site
           for art in site/assets/lessons/{6,7,8}/*/*.svg; do

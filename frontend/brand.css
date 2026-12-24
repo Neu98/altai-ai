@@ -226,8 +226,7 @@ h3 { font-family: var(--font-body); font-weight: 500; line-height: 1.3; }
 .participants > div { grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; }
 .participants a { display:flex; align-items:center; gap:8px; color:white; line-height:1.35; font-size:13px; }
 .participants a:hover, .participants a:focus-visible { text-decoration:underline; }
-.participants a:not(.institute) img { flex:none; object-fit:contain; width:34px; height:34px; padding:4px; background:white; border-radius:9px; }
-.institute img { width:100%; max-width:138px; height:auto; }
+.participants a img { flex:none; object-fit:contain; width:34px; height:34px; padding:4px; background:white; border-radius:9px; }
 .footer-bottom { border-top:1px solid #ffffff40; padding-block:14px; align-items:center; }
 .site-footer a:focus-visible { outline-color:white; }
 @media(max-width:1150px) {
@@ -441,16 +440,3 @@ html:has(#grade-info[open]) { overflow:hidden; }
   color:#fff;
   text-shadow:0 1px 2px #4511334d;
 }
-.participants a.institute {
-  flex-direction:column;
-  align-items:flex-start;
-  justify-content:center;
-  gap:4px;
-  width:fit-content;
-  max-width:100%;
-  border-radius:4px;
-  font-weight:600;
-}
-.institute > span {text-decoration:underline;text-underline-offset:3px}
-.participants a.institute:is(:hover,:focus-visible) {color:var(--lime);text-decoration:none}
-.participants a.institute:focus-visible {outline:2px solid white;outline-offset:4px}
