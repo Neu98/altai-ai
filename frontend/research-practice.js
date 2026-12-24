@@ -201,11 +201,75 @@ async function start() {
       const answer = recorded(id);
       const expected = expectedAnswer(question);
       const matches = expected !== null && isCorrect(question, answer, expected);
+      const revised = state.secondAnswers?.[id];
+      const originalLabel = revised !== undefined && revised !== answer ? 'Первая попытка · ' : '';
       if (isMissing(question, answer)) return `<p class="practice-info">${escapeText(question.reviewLabel || question.title)}: ${escapeText(answer)}. Пропуск сохранён; для вывода нужно получить показание.</p>`;
       if (expected === null) return `<p>${escapeText(question.title)}: ${escapeText(label(id, answer))}</p>`;
-      return `<p class="reviewed-answer ${matches ? 'answer-correct' : 'answer-incorrect'}">${escapeText(question.reviewLabel || `Измерение ${i + 1}`)}: ${escapeText(label(id, answer))}</p>
+      return `<p class="reviewed-answer ${matches ? 'answer-correct' : 'answer-incorrect'}">${originalLabel}${escapeText(question.reviewLabel || `Измерение ${i + 1}`)}: ${escapeText(label(id, answer))}</p>
+        ${originalLabel ? '<p>Вторая попытка · '+escapeText(label(id,revised))+(isCorrect(question,revised,expected) ? ' · верно' : ' · есть ошибка')+'</p>' : ''}
         ${matches ? '' : `<p class="answer-error">${escapeText(question.explanation)} Правильный ответ: ${escapeText(correctLabel(question, expected))}.</p>`}`;
     }).join('')}</div>`;
+  }
+
+  // Preserve the original predictions for subsequent tasks that count mismatches.
+  function gradedValue(q) {
+    return state.secondAnswers?.[q.id] ?? recorded(q.id);
+  }
+
+  function pointsFor(q, key) {
+    if (!isCorrect(q, gradedValue(q), key)) return 0;
+    if (state.secondAnswers?.[q.id] !== undefined) return 0.5;
+    const first = state.firstAnswers?.[q.id];
+    // In older saved attempts corrections were made with the answer visible.
+    return first !== undefined && !isCorrect(q, first, key) ? 0 : 1;
+  }
+
+  function questionHint(q) {
+    const title = q.title.toLowerCase();
+    if (grade===7 && number===1 && q.id==='check2') return 'Сравни номера первых кадров у А и Б. У кого передний край корпуса достиг линии раньше?';
+    if (grade===8 && number===1 && q.id==='s1q1') return 'Найди дисплей прибора и проверь положение запятой. Нужны вольты.';
+    if (grade===8 && number===1 && q.id==='s1q2') return 'Посмотри на значок батареи телефона. Введи число рядом со знаком процента.';
+    if (q.id.startsWith('trial') && grade===5 && number===6) return 'На каком кадре кристаллов уже не видно? Если они видны даже в конце, укажи предел наблюдения.';
+    if (q.frameNumbers) return 'Сравни соседние кадры. Где передний край корпуса оказался относительно линии?';
+    if (q.pickCount) return 'Сверь каждый выбранный пример с правилом. Проверь, все ли признаки подходят.';
+    if (q.answerCountOf || q.answer === 'dynamic') return 'Сравни первые прогнозы с метками по одному. Считай только несовпадения.';
+    if (/давлен/.test(title)) return 'Проверь, к какому месту или площади относится каждое измерение. Сверь единицы.';
+    if (/кадр/.test(title)) return 'Проследи за одним и тем же объектом. Сравни его положение в начале и конце фрагмента.';
+    if (/врем|минут|секунд/.test(title)) return 'Найди начало и конец нужного промежутка. Проверь единицы времени.';
+    if (/скорост/.test(title)) return 'Убедись, что путь и время относятся к одному участку движения.';
+    if (/температур|нагрев/.test(title)) return 'Сверь место и время замера. Различай само показание и его изменение.';
+    if (/разниц|изменил|прирост|разност/.test(title)) return 'Выпиши оба значения для сравнения. Проверь порядок вычитания.';
+    if (/масса|массу|массы/.test(title)) return 'Проверь, что именно взвешивают или рассчитывают. Приведи массы к одним единицам.';
+    if (q.mode === 'short') return 'Сверь исходные числа с условием. Проверь, в каких единицах нужно дать ответ.';
+    if (/почему|обосн|довод|причин/.test(title)) return 'Найди факт, который подтверждает объяснение. Проверь, нет ли другой возможной причины.';
+    if (/вывод|верн|утвержден|ответ|подтверж/.test(title)) return 'Проверь каждую часть фразы. Не выходит ли вывод за пределы того, что показано в задании?';
+    return 'Сопоставь свой выбор с условием. Найди деталь, которая ему противоречит.';
+  }
+
+  function errorsFor(s, r) {
+    return s.questions.filter(q => {
+      const v = r.answers[q.id];
+      if (!isAnsweredQuestion(q) || !v?.trim() || v === 'Устное обсуждение' || isMissing(q,v)) return false;
+      const key = expectedAnswer(q);
+      return key != null && !isCorrect(q,v,key);
+    });
+  }
+
+  function enterDelayedReview(steps) {
+    if (state.returnTo != null) return;
+    const current = steps[state.index];
+    const ids = current?.reviewPrevious;
+    if (current && !ids) return;
+    const i = steps.findIndex((s,j) => {
+      const r = state.records[j];
+      return j < state.index && s.deferFeedback && r?.attempt === 1 &&
+        (!current || s.questions.some(q => ids.includes(q.id))) && errorsFor(s,r).length;
+    });
+    if (i !== -1) {
+      state.returnTo = state.index;
+      state.index = i;
+      persist();
+    }
   }
 
   function resultsHtml() {
@@ -213,19 +277,21 @@ async function start() {
       const choices = stage.questions.filter(q => isAnsweredQuestion(q) && recorded(q.id).trim() && (!q.optional || recorded(q.id).trim()));
       if (!choices.length) return '';
       const checked = choices.filter(question => expectedAnswer(question) !== null);
-      const correct = checked.filter(question => isCorrect(question, recorded(question.id), expectedAnswer(question))).length;
+      const scores = checked.map(q => pointsFor(q,expectedAnswer(q)));
+      const count = v => scores.filter(x => x === v).length;
       const heading = stage.diagnostic ? 'С чего я начал · входная диагностика' : stage.title;
       return `<section class="result-section"><h2>${escapeText(heading)}</h2>
-        ${checked.length ? `<p class="result-count">${stage.diagnostic ? 'Совпало с ключом' : 'Верно'}: ${correct} из ${checked.length}</p>` : ''}
+        ${checked.length ? `<p class="result-count">Сразу · ${count(1)}　Со второй попытки · ${count(0.5)}　После разбора · ${count(0)}</p>` : ''}
         <div class="result-table-wrap"><table class="result-table">
           <thead><tr><th scope="col">Вопрос</th><th scope="col">Мой ответ</th><th scope="col">Проверка</th></tr></thead>
           <tbody>${choices.map(question => {
             const expected = expectedAnswer(question);
-            const value = recorded(question.id);
+            const value = gradedValue(question);
             const first = state.firstAnswers?.[question.id];
             const matches = isCorrect(question, value, expected);
             const status = expected === null ? (isMissing(question, value) ? 'Пропуск сохранён' : ['write', 'date'].includes(question.mode) ? 'Запись сохранена' : 'Сохранённый выбор') :
-              matches ? '✓ Верно' : stage.diagnostic ? '↗ Теперь знаю' : '↗ Есть ошибка';
+              pointsFor(question, expected) === 1 ? '✓ С первой попытки · 1 балл' :
+              pointsFor(question, expected) === 0.5 ? '✓ Со второй попытки · 0,5 балла' : 'Разбор · 0 баллов';
             return `<tr><th scope="row">${escapeText(question.title)}</th>
               <td class="${question.mode === 'write' ? 'result-written' : ''}">${escapeText(label(question.id, value))}${first !== undefined && first !== value ? `<small class="initial-answer">Первая попытка — ${escapeText(label(question.id, first))}</small>` : ''}</td>
               <td class="${expected === null ? '' : matches ? 'result-right' : 'result-review'}">
@@ -290,7 +356,7 @@ async function start() {
         const key = expectedAnswer(q);
         if (key == null || isMissing(q,value)) continue;
         total++;
-        if (isCorrect(q,value,key)) right++;
+        right += pointsFor(q,key);
       }
       if (notes.length && s.reviewPoints?.length === 3) {
         const points = s.reviewPoints;
@@ -305,7 +371,7 @@ async function start() {
     });
     const panel = document.createElement('section');
     panel.className = 'review-score';
-    panel.innerHTML = '<div role="status"></div><details><summary>Как считается результат?</summary><p>За каждый верный ответ с ключом даётся один балл. За самопроверку этапа — по трети балла за каждый отмеченный пункт. Делим набранные баллы на возможные и округляем до целого процента. Учитываем последние ответы. Отложенные проверки добавим в конце.</p><p>Пропущенные самопроверки не учитываем. Смысл текста программа не оценивает. Это твоя оценка своей работы.</p></details>';
+    panel.innerHTML = '<div role="status"></div><details><summary>Как считается результат?</summary><p>Верно с первого раза — 1 балл, со второго — 0,5 балла. После показа решения — 0 баллов. За уточнение своего текста баллы не снимаются. За самопроверку этапа — по трети балла за каждый отмеченный пункт. Делим набранные баллы на возможные и округляем до целого процента. Отложенные проверки добавим в конце.</p><p>Пропущенные самопроверки не учитываем. Смысл текста программа не оценивает. Это твоя оценка своей работы.</p></details>';
     const heading = root.querySelector('h1');
     heading.insertAdjacentElement('afterend',panel);
     function refresh() {
@@ -315,7 +381,7 @@ async function start() {
         if (marks) { count++; ticks+=marks.length; }
       }
       const percent = total+count ? Math.round((3*right+ticks)*100/(3*(total+count)))+'%' : '—';
-      panel.firstElementChild.innerHTML = '<strong>Результат практикума · '+percent+'</strong><span>По ключу · '+right+' из '+total+'</span><span>Самопроверка · '+ticks+' из '+3*count+' пунктов</span>';
+      panel.firstElementChild.innerHTML = '<strong>Результат практикума · '+percent+'</strong><span>Баллы по ключу · '+String(right).replace('.',',')+' из '+total+'</span><span>Самопроверка · '+ticks+' из '+3*count+' пунктов</span>';
       panel.dataset.result = percent;
       panel.hidden = !total && !items.length;
       if (!count) panel.firstElementChild.lastElementChild.textContent = items.length ? 'Самопроверка пока не пройдена' : '';
@@ -368,6 +434,7 @@ async function start() {
   function render() {
     clearInterval(timerInterval);
     const steps = activeSteps();
+    enterDelayedReview(steps);
     const step = steps[state.index];
     root.innerHTML = `<p class="kicker">${grade} класс · урок ${number}</p>
       <div class="practice-top"><strong>Исследовательский практикум</strong>
@@ -391,9 +458,15 @@ async function start() {
       const reveal = step.visual?.kind === 'reveal' ? step.visual : null;
       const revealed = state.reveals?.[state.index] || record;
       const beforeAI = step.revealContent && !revealed;
-      const observing = beforeAI || (frames && !frameView.recording && !record) || (reveal && !revealed);
+      const observing = beforeAI || (frames && !frameView.recording && (!record || record.revising)) || (reveal && !revealed);
       const pendingInput = record && step.questions.some(q => q.mode === 'short' && record.answers[q.id] === 'Устное обсуждение');
-      const answers = record?.answers || state.drafts[state.index] || {};
+      const delayed = state.returnTo != null;
+      const checking = !step.deferFeedback || delayed;
+      const wrong = record && checking && record.attempt === 1 && !pendingInput ? errorsFor(step,record) : [];
+      const offer = wrong.length > 0;
+      const retrying = offer && !!record.revising;
+      const editable = q => retrying && wrong.includes(q);
+      const answers = record ? {...record.answers,...record.second,...(retrying ? record.retryDraft : {})} : state.drafts[state.index] || {};
       if (isGrade5 && number > 14 && step.questions.some(q => q.id === 'project-route') && !('project-route' in answers)) {
         answers['project-route'] = (readSaved(number - 1)?.state.records || []).map(r => r.answers?.['project-route']).find(v => v !== undefined) || '0';
       }
@@ -410,14 +483,16 @@ async function start() {
         ${beforeAI ? `<div class="practice-question"><label for="draft-conclusion">Мой вывод до сверки</label><textarea class="written-answer" id="draft-conclusion" maxlength="800" placeholder="Можно объяснить устно и перейти к сверке">${escapeText(state.conclusions?.[state.index] || '')}</textarea></div>
           <button type="button" class="primary" id="reveal-model">Сравнить с ответом ИИ</button>` :
           step.revealContent ? `${state.conclusions?.[state.index] ? `<p class="practice-record"><strong>Мой вывод</strong><br>${escapeText(state.conclusions[state.index])}</p>` : ''}${step.revealContent}` : ''}
-        ${step.deferFeedback && !(grade === 6 && record) ? `<p class="practice-info">${grade === 6 ? 'Сначала сохрани ответ. Сверим его позже.' : 'Сначала сохрани своё решение. Сверка будет на следующем этапе разбора.'}</p>` : ''}
-        ${step.afterAttempt && record ? step.afterAttempt : ''}
-        ${frames ? framesHtml(frames, frameView, record) : ''}
+        ${step.deferFeedback && !delayed && !(grade === 6 && record) ? `<p class="practice-info">${grade === 6 ? 'Сначала сохрани ответ. Сверим его позже.' : 'Сначала сохрани своё решение. Сверка будет на следующем этапе разбора.'}</p>` : ''}
+        ${delayed ? '<p class="practice-info">Сверка предыдущего этапа. После проверки вернёмся к заданию.</p>' : ''}
+        ${retrying ? '<p class="practice-info">Вторая попытка. Проверь только отмеченные вопросы. За верный ответ можно получить 0,5 балла.</p>' : ''}
+        ${step.afterAttempt && record && !offer && checking ? step.afterAttempt : ''}
+        ${frames ? framesHtml(frames, frameView, record && !retrying) : ''}
         ${reveal ? `<section class="model-reveal"><figure class="practice-figure"><img src="${revealed ? reveal.after : reveal.before}" alt="${escapeText(revealed ? reveal.alt : 'Учебная модель до открытия показаний')}"></figure>${revealed ? '<p>Модельное время · 5 минут</p>' : `<button class="primary" id="reveal-model" type="button">${escapeText(reveal.label)}</button>`}</section>` : ''}
         ${step.roundSeconds ? `<section class="round-timer"><output id="round-clock" aria-label="Осталось времени раунда">5:00</output><button class="secondary" id="round-toggle" type="button">Начать раунд</button><p>По сигналу педагога. Таймер не открывает следующий этап автоматически.</p></section>` : ''}
 
         <form id="answers" autocomplete="off" ${observing ? 'hidden' : ''}>${step.questions.map(question => `
-          <fieldset class="practice-question" data-question="${question.id}" ${record && !(pendingInput && question.mode === 'short') ? 'disabled' : ''}>
+          <fieldset class="practice-question" data-question="${question.id}" ${record && !editable(question) && !(pendingInput && question.mode === 'short') ? 'disabled' : ''}>
             ${question.id === 'reflection' ? '' : `<legend>${escapeText(question.title)}</legend>`}
             ${question.id === 'reflection' ? `<div class="reflection-prompts">${(question.prompts || ['Теперь я могу объяснить…', 'Мне ещё нужно разобраться…']).map(text => `<p>${escapeText(text)}</p>`).join('')}</div>` : ''}
             ${question.options ? question.options.map((option, i) => `<label><input type="radio" name="${question.id}" value="${i}" required ${String(answers[question.id]) === String(i) ? 'checked' : ''}><span>${escapeText(option)}</span></label>`).join('')
@@ -429,7 +504,7 @@ async function start() {
                 <textarea class="written-answer" name="${question.id}" aria-label="${escapeText(question.title)}" ${question.hint ? `aria-describedby="hint-${question.id}"` : ''} ${question.optional ? '' : 'required'} maxlength="1200">${escapeText(answers[question.id] || '')}</textarea>`
               : ''}
           </fieldset>`).join('')}
-          ${record && !pendingInput ? '' : `<button class="primary" type="submit">${step.questions.every(q => !isAnsweredQuestion(q) || q.optional) ? (state.index === steps.length - 1 ? 'Показать результаты' : 'Продолжить') : 'Сохранить ответ'}</button>`}</form>
+          ${retrying ? '<button class="primary" type="submit">Проверить ещё раз</button>' : record && !pendingInput ? '' : `<button class="primary" type="submit">${step.questions.every(q => !isAnsweredQuestion(q) || q.optional) ? (state.index === steps.length - 1 ? 'Показать результаты' : 'Продолжить') : 'Сохранить ответ'}</button>`}</form>
         <div id="feedback" role="status"></div>
         <div class="practice-actions"><button class="primary" id="next" type="button" ${record && !pendingInput ? '' : 'hidden'}>Продолжить</button></div>
         ${state.records.slice(0, state.index).some((r,i) => steps[i].questions.some(q => isAnsweredQuestion(q) && recorded(q.id).trim())) && !step.hideHistory ? `<details><summary>Посмотреть ответы этого практикума</summary>${state.records.slice(0, state.index).map((r, i) => {const ids = steps[i].questions.filter(q => isAnsweredQuestion(q) && recorded(q.id).trim()).map(q => q.id); return ids.length ? `<h3>${escapeText(steps[i].title)}</h3><div class="practice-record">${recordsHtml(ids)}</div>` : '';}).join('')}</details>` : ''}
@@ -439,13 +514,24 @@ async function start() {
         if (!record) return;
         const status = root.querySelector('#feedback');
         status.textContent = 'Ответ сохранён.';
-        if (step.deferFeedback) return;
+        if (!checking) return;
+        if (offer) status.textContent = retrying ? 'Измени ответы и нажми «Проверить ещё раз».' : 'Есть ошибки. За исправленный ответ можно получить 0,5 балла. Если открыть разбор сейчас, за этот вопрос будет 0 баллов.';
+        else if (record.attempt === 'shown') status.textContent = 'Разбор открыт. Баллы за верные ответы сохранены.';
+        else if (record.attempt === 2) status.textContent = 'Вторая попытка проверена.';
         for (const question of step.questions) {
           if (!isAnsweredQuestion(question)) continue;
           // A forecast's author label remains hidden until the later verification stage.
-          const expected = question.answerBy || question.answer === 'dynamic' ? expectedAnswer(question) : question.answer;
+          const expected = expectedAnswer(question);
+          if (editable(question)) {
+            const field=root.querySelector('[data-question="'+question.id+'"]');
+            const hint=document.createElement('p');
+            hint.className='answer-error';
+            hint.textContent=questionHint(question);
+            field.querySelector('legend')?.after(hint);
+            continue;
+          }
           if (expected === null || record.answers[question.id] === 'Устное обсуждение') continue;
-          const value = record.answers[question.id];
+          const value = answers[question.id];
           if (isMissing(question, value)) continue;
           const correct = isCorrect(question, value, expected);
           const field = root.querySelector('[data-question="' + question.id + '"]');
@@ -456,10 +542,18 @@ async function start() {
           if (!selected) continue;
           selected.classList.add(correct ? 'answer-correct' : 'answer-incorrect');
           selected.setAttribute('aria-label', (selected.textContent || question.title).trim() + (correct ? '. Верно' : '. Есть ошибка'));
-          if (correct) continue;
+          if (correct) {
+            if (record.second?.[question.id] !== undefined) {
+              const success = document.createElement('p');
+              success.className='practice-info';
+              success.textContent='Верно со второй попытки · 0,5 балла';
+              field.append(success);
+            }
+            continue;
+          }
           const note = document.createElement('p');
           note.className = 'answer-error';
-          note.textContent = (question.explanation || 'Этот ответ не соответствует условию задания.') +
+          note.textContent = offer ? questionHint(question) : (question.explanation || 'Этот ответ не соответствует условию задания.') +
             (question.pickCount ? ' Один из верных вариантов — ' : ' Правильный ответ: ') + correctLabel(question, expected) + '.';
           (question.picks ? field.querySelector('.value-picks') : question.frameNumbers ? field.querySelector('.frame-picks') : selected).insertAdjacentElement('afterend', note);
         }
@@ -469,7 +563,7 @@ async function start() {
         state.conclusions[state.index] = event.target.value;
         persist();
       });
-      if (frames && !record) {
+      if (frames && (!record || retrying)) {
         const updateFrame = (index, recording, focus) => {
           state.frameViews ||= {};
           state.frameViews[state.index] = { index, recording };
@@ -490,14 +584,18 @@ async function start() {
           group.querySelector('input[type=hidden]').value = checked.map(el => el.value).join(', ');
           root.querySelector('#feedback').textContent = '';
         }
+        if (retrying) {
+          record.retryDraft = Object.fromEntries(new FormData(form));
+          persist(); return;
+        }
         if (state.records[state.index] && !pendingInput) return;
         state.drafts[state.index] = Object.fromEntries(new FormData(form));
         persist();
       });
       form.addEventListener('submit', event => {
         event.preventDefault();
-        if (state.records[state.index] && !pendingInput) return;
-        if (beforeAI) return;
+        if (state.records[state.index] && !pendingInput && !retrying) return;
+        if (observing) return;
         const answers = { ...(record?.answers || {}), ...Object.fromEntries(new FormData(form)) };
         for (const q of step.questions) {
           if (q.pickCount && form.elements && answers[q.id]?.split(', ').length !== q.pickCount) {
@@ -509,7 +607,7 @@ async function start() {
           root.querySelector('#feedback').textContent = 'Заполни ответ перед проверкой.';
           return;
         }
-        if (step.forecastRule) {
+        if (step.forecastRule && !retrying) {
           const expected = step.forecastRule.values[recorded(step.forecastRule.id)];
           if (expected && Object.entries(expected).some(([id, value]) => answers[id] !== value)) {
             root.querySelector('#feedback').textContent = 'Применяй сохранённое правило одинаково ко всем карточкам. Проверь выбранный признак. Метки пока закрыты.';
@@ -517,7 +615,7 @@ async function start() {
           }
         }
         for (const question of step.questions) {
-          if (question.requiredIf && answers[question.requiredIf.id] === question.requiredIf.value && !answers[question.id]?.trim()) {
+          if (!retrying && question.requiredIf && answers[question.requiredIf.id] === question.requiredIf.value && !answers[question.id]?.trim()) {
             root.querySelector('#feedback').textContent = 'Ты выбрал уточнение. Запиши исправленную фразу, чтобы сохранить решение.';
             root.querySelector(`[name="${question.id}"]`)?.focus();
             return;
@@ -526,7 +624,26 @@ async function start() {
         for (const question of step.questions) {
           if (!isAnsweredQuestion(question) && !(question.id in answers)) answers[question.id] = 'Устное обсуждение';
         }
-        state.records[state.index] = { answers, savedAt: new Date().toISOString() };
+        if (retrying) {
+          if (wrong.some(q => isMissing(q, answers[q.id]))) {
+            root.querySelector('#feedback').textContent = 'Укажи результат измерения или открой разбор.'; return;
+          }
+          record.second = {};
+          state.firstAnswers ||= {};
+          state.secondAnswers ||= {};
+          for (const q of wrong) {
+            state.firstAnswers[q.id] = record.answers[q.id];
+            state.secondAnswers[q.id] = record.second[q.id] = answers[q.id];
+            const keepOriginal = step.diagnostic || step.forecastRule || q.id.startsWith('prediction') ||
+              (grade === 5 && number === 3 && ['p9','p10'].includes(q.id));
+            if (!keepOriginal) record.answers[q.id] = answers[q.id];
+          }
+          delete record.retryDraft;
+          delete record.revising;
+          record.attempt = 2;
+          persist(); render(); return;
+        }
+        state.records[state.index] = { answers, attempt:1, savedAt: new Date().toISOString() };
         if (step.reviewPrevious) state.records[state.index].keyOpenedAt = new Date().toISOString();
         if (step.questions.every(q => !isAnsweredQuestion(q) || q.optional) && !state.conclusions?.[state.index]?.trim() && !step.questions.some(q=>q.mode==="write" && answers[q.id]?.trim())) state.index++;
         persist();
@@ -534,7 +651,14 @@ async function start() {
       });
       root.querySelector('#next').onclick = () => {
         if (!record || pendingInput) return;
-        state.index++; persist(); render();
+        if (offer) {
+          record.attempt = 'shown';
+          delete record.revising; delete record.retryDraft;
+        } else if (delayed) {
+          state.index = state.returnTo;
+          delete state.returnTo;
+        } else state.index++;
+        persist(); render();
       };
       root.querySelector('#reveal-model')?.addEventListener('click', () => {
         state.reveals ||= {}; state.reveals[state.index] = true; persist(); render();
@@ -558,35 +682,17 @@ async function start() {
         updateTimer(); timerInterval = setInterval(updateTimer, 500);
       }
       feedback();
-      if (record && !pendingInput && root.querySelector('#answers .answer-incorrect')) {
-        const next = root.querySelector('#next');
-        next.insertAdjacentHTML('beforebegin', '<button class="secondary" id="retry-stage" type="button">Исправить ответ</button>');
-        root.querySelector('#retry-stage').onclick = () => {
-          state.firstAnswers ||= {};
-          for (const [id, value] of Object.entries(record.answers)) state.firstAnswers[id] ??= value;
-          state.drafts[state.index] = {...record.answers};
-          if (state.reviews) delete state.reviews[state.index];
-          state.records.splice(state.index, 1);
-          persist(); render();
-          root.querySelector('#answers input, #answers textarea')?.focus();
-        };
-      }
-      if (!beforeAI && grade >= 6 && step.reviewPrevious?.length) {
-        for (const id of step.reviewPrevious) {
-          const old = state.records.find(r => id in r.answers);
-          const q = steps.flatMap(s => s.questions).find(item => item.id === id);
-          if (!old || expectedAnswer(q) === null || isCorrect(q, old.answers[id], q.answer)) continue;
-          const review = root.querySelector('.practice-record--review');
-          const html = q.picks ? `<select name="value" required><option value="">Выбери вариант</option>${q.picks.map(v => `<option value="${escapeText(v)}">${escapeText(pickLabel(q,v))}</option>`).join('')}</select>` : q.options ? `<select name="value" required><option value="">Выбери вариант</option>${q.options.map((o,i) => `<option value="${i}">${escapeText(o)}</option>`).join('')}</select>` : '<input type="text" name="value" maxlength="100" required>';
-          review.insertAdjacentHTML('beforeend', `<form class="review-fix"><label>${escapeText(q.title)} ${html}</label><button type="submit" class="secondary">Исправить</button></form>`);
-          review.lastElementChild.onsubmit = event => {
-            event.preventDefault();
-            const value = new FormData(event.target).get('value').trim();
-            if (!value) return;
-            state.firstAnswers ||= {};
-            state.firstAnswers[id] ??= old.answers[id];
-            old.answers[id] = value;
+      if (offer) {
+        const next=root.querySelector('#next');
+        next.textContent = 'Показать разбор';
+        next.className = 'secondary';
+        if (!retrying) {
+          next.insertAdjacentHTML('beforebegin','<button class="primary" id="retry-stage" type="button">Попробовать ещё раз</button>');
+          root.querySelector('#retry-stage').onclick = () => {
+            record.revising=true;
+            record.retryDraft=Object.fromEntries(wrong.map(q=>[q.id,'']));
             persist(); render();
+            root.querySelector('#answers fieldset:not(:disabled) input:not([type=hidden])')?.focus();
           };
         }
       }
