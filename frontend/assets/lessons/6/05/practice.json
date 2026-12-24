@@ -28,7 +28,7 @@
     },
     {
       "title": "Различи воздух и поверхности",
-      "body": "<figure class=\"practice-figure grade6-figure\"><img src=\"assets/lessons/6/05/scheme-11.svg\" alt=\"Учебные измерения в 14:00: воздух в тени 27 °C, асфальт на солнце 47 °C, трава на солнце 31 °C.\"><figcaption><a href=\"assets/lessons/6/05/scheme-11.svg\" target=\"_blank\" rel=\"noopener\">Увеличить схему</a></figcaption></figure><div class=\"result-table-wrap\"><table class=\"result-table source-table\"><caption>Учебные данные</caption><thead><tr><th scope=\"col\">Что измерили в 14:00</th><th scope=\"col\">Температура</th></tr></thead><tbody><tr><td>Воздух в тени</td><td>+27 °C</td></tr><tr><td>Асфальт на солнце</td><td>+47 °C</td></tr><tr><td>Трава на солнце</td><td>+31 °C</td></tr></tbody></table></div>",
+      "body": "<p>Числа условны. Сравни, что измеряли в каждом случае.</p><figure class=\"practice-figure grade6-figure\"><img style=\"aspect-ratio:1600/600\" data-study-src=\"assets/lessons/6/05/scheme-11.svg\" alt=\"Учебные измерения в 14:00: воздух в тени 27 °C, асфальт на солнце 47 °C, трава на солнце 31 °C.\"></figure><div class=\"result-table-wrap\"><table class=\"result-table source-table\"><caption>Учебные данные</caption><thead><tr><th scope=\"col\">Что измерили в 14:00</th><th scope=\"col\">Температура</th></tr></thead><tbody><tr><td>Воздух в тени</td><td>+27 °C</td></tr><tr><td>Асфальт на солнце</td><td>+47 °C</td></tr><tr><td>Трава на солнце</td><td>+31 °C</td></tr></tbody></table></div>",
       "questions": [
         {
           "id": "different-measurements",
@@ -62,7 +62,10 @@
           "retryHint": "Вычти показание травы из показания асфальта."
         }
       ],
-      "slide": 3
+      "slide": 3,
+      "studyLabels": [
+        "Числа условны. Температура воздуха и температура поверхности — разные величины."
+      ]
     },
     {
       "title": "Куда поступает солнечная энергия?",

@@ -27,7 +27,7 @@
     },
     {
       "title": "Когда отметим начало цветения?",
-      "body": "<figure class=\"practice-figure\"><img src=\"assets/lessons/6/16/flower-states.svg\" alt=\"Слева закрытый бутон нарцисса со сомкнутыми лепестками, справа раскрытый цветок с видимой серединой.\"></figure>",
+      "body": "<figure class=\"practice-figure\"><img style=\"aspect-ratio:1360/510\" data-study-src=\"assets/lessons/6/16/flower-states.svg\" alt=\"У нарцисса слева лепестки сомкнуты, справа между лепестками видна середина.\"></figure>",
       "questions": [
         {
           "id": "flower",
@@ -56,7 +56,11 @@
           "retryHint": "Сколько раскрытых цветков требует условие начала?"
         }
       ],
-      "slide": 3
+      "slide": 3,
+      "studyLabels": [
+        "Закрытый бутон",
+        "Раскрытый цветок"
+      ]
     },
     {
       "title": "Вид, сорт и условия",

@@ -87,7 +87,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=review-8');
+  const response = await fetch(base + 'practice.json?v=review-9');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
@@ -478,6 +478,30 @@ async function start() {
     window.scrollTo({top:Math.max(0,scrollY+top-inset),behavior:'instant'});
   }
 
+  function oralTag(title) {
+    return `<span class="oral-tag"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10l-6 5v-5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M6 8h12M6 12h8"/></svg>${title}</span>`;
+  }
+
+  // Keep the original diagram for feedback. The first view omits conclusion labels.
+  async function showStudyDiagram(img, labels) {
+    try {
+      const response = await fetch(img.dataset.studySrc);
+      if (!response.ok) throw Error();
+      const svg = new DOMParser().parseFromString(await response.text(), 'image/svg+xml');
+      if (svg.documentElement.localName !== 'svg') throw Error();
+      for (const t of svg.querySelectorAll('text')) {
+        if (labels.includes(t.textContent.trim())) t.remove();
+      }
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(svg));
+      await img.decode();
+      img.closest('figure')?.classList.remove('study-loading');
+    } catch {
+      const note = document.createElement('p');
+      note.textContent = img.alt + ' Схема не загрузилась. Обнови страницу, чтобы повторить.';
+      img.closest('figure')?.replaceWith(note);
+    }
+  }
+
   function render(action='stage', frameControl) {
     const frameRatio = root.querySelector('.practice-frame img');
     const imageSizes = new Map([...root.querySelectorAll('img')].filter(img=>img.naturalWidth).map(img=>[img.src,img.naturalWidth+' / '+img.naturalHeight]));
@@ -492,7 +516,7 @@ async function start() {
       <p class="practice-status">${storageAvailable ? 'Ответы сохраняются в этом браузере на устройстве.' : 'Браузер не разрешает сохранение. Не закрывай страницу до завершения работы.'}</p>`;
     if (!step) {
       root.innerHTML += `<section class="panel practice-content"><h1 tabindex="-1">Мои результаты</h1>
-        ${reminders(steps) || '<p>Заданий для повторения нет. Можно посмотреть свои ответы и обсудить их с классом.</p>'}
+        ${reminders(steps) || '<p>Ты разобрался со всеми заданиями. Вспомни, что помогло тебе найти решение.</p>'}
         <details class="result-details"><summary>Мои ответы и разбор по этапам</summary>${resultsHtml()}</details>
         <p class="practice-info">Давайте обсудим вместе с классом, что получилось и какие вопросы остались.</p>
         <div class="practice-actions"><a class="primary" href="index.html#lesson-${grade}-${number}">К уроку</a>
@@ -545,11 +569,17 @@ async function start() {
         ${step.afterAttempt && record && !offer && checking ? step.afterAttempt : ''}
         ${frames ? framesHtml(frames, frameView, record && !retrying) : ''}
         ${reveal ? `<section class="model-reveal"><figure class="practice-figure"><img src="${revealed ? reveal.after : reveal.before}" alt="${escapeText(revealed ? reveal.alt : 'Учебная модель до открытия показаний')}"></figure>${revealed ? '<p>Модельное время · 5 минут</p>' : `<button class="primary" id="reveal-model" type="button">${escapeText(reveal.label)}</button>`}</section>` : ''}
-        ${step.roundSeconds ? `<section class="round-timer"><output id="round-clock" aria-label="Осталось времени раунда">5:00</output><button class="secondary" id="round-toggle" type="button">Начать раунд</button><p>По сигналу педагога. Таймер не открывает следующий этап автоматически.</p></section>` : ''}
+        ${step.oralPrompt ? oralTag('Ответь устно') : ''}
+        ${step.roundSeconds && (!record || retrying) ? `<section class="round-timer">
+          <strong>${escapeText(step.timerLabel || 'Время раунда')}</strong>
+          <output role="timer" id="round-clock" aria-label="Осталось времени"></output>
+          <button class="secondary" id="round-toggle" type="button"></button>
+          <button class="secondary" id="round-reset" type="button">Сбросить</button>
+          <p role="status" id="round-message"></p></section>` : ''}
 
         <form id="answers" autocomplete="off" ${observing ? 'hidden' : ''}>${step.questions.map(question => `
           <fieldset class="practice-question" data-question="${question.id}" ${record && !editable(question) && !(pendingInput && question.mode === 'short') ? 'disabled' : ''}>
-            ${question.id === 'reflection' ? '' : `<legend>${escapeText(question.title)}</legend>`}
+            <legend>${!isAnsweredQuestion(question) ? oralTag('Ответь устно') : question.optional && question.mode === 'write' && !question.hint ? oralTag('Устно или письменно') : ''}${question.id === 'reflection' || question.title === 'Обсуждение в классе' && !isAnsweredQuestion(question) ? '' : escapeText(question.title)}</legend>
             ${question.id === 'reflection' ? `<div class="reflection-prompts">${(question.prompts || ['Теперь я могу объяснить…', 'Мне ещё нужно разобраться…']).map(text => `<p>${escapeText(text)}</p>`).join('')}</div>` : ''}
             ${question.options ? question.options.map((option, i) => `<label><input type="radio" name="${question.id}" value="${i}" required ${String(answers[question.id]) === String(i) ? 'checked' : ''}><span>${escapeText(option)}</span></label>`).join('')
               : question.picks ? picksHtml(question, answers[question.id])
@@ -724,23 +754,49 @@ async function start() {
       root.querySelector('#reveal-model')?.addEventListener('click', () => {
         state.reveals ||= {}; state.reveals[state.index] = true; persist(); render('reveal');
       });
-      if (step.roundSeconds) {
+      const diagram = root.querySelector('img[data-study-src]');
+      if (diagram) {
+        if (record && !offer && checking && !pendingInput) diagram.src = diagram.dataset.studySrc;
+        else {
+          diagram.closest('figure').classList.add('study-loading');
+          showStudyDiagram(diagram, step.studyLabels);
+        }
+      }
+      const toggle = root.querySelector('#round-toggle');
+      if (toggle) {
         state.timers ||= {};
         const timer = state.timers[state.index] ||= { remaining: step.roundSeconds, until: null };
         const clock = root.querySelector('#round-clock');
-        const toggle = root.querySelector('#round-toggle');
-        const updateTimer = () => {
-          const seconds = timer.until ? Math.max(0, Math.ceil((timer.until - Date.now()) / 1000)) : timer.remaining;
-          clock.textContent = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
-          toggle.textContent = timer.until ? 'Пауза' : seconds ? 'Начать раунд' : 'Начать раунд заново';
-          if (timer.until && !seconds) { timer.until = null; timer.remaining = 0; persist(); }
-        };
+        const message = root.querySelector('#round-message');
+        const left = () => timer.until ? Math.max(0, Math.ceil((timer.until - Date.now()) / 1000)) : timer.remaining;
+        function updateTimer() {
+          const seconds = left();
+          if (!seconds && timer.until) {
+            timer.remaining = 0;
+            timer.until = null;
+            clearInterval(timerInterval);
+            persist();
+          }
+          clock.textContent = Math.floor(seconds/60) + ':' + String(seconds%60).padStart(2,'0');
+          toggle.textContent = timer.until ? 'Пауза' : !seconds ? 'Начать заново' : seconds < step.roundSeconds ? 'Продолжить отсчёт' : step.timerLabel ? 'Запустить таймер' : 'Начать раунд';
+          const note = seconds ? 'Таймер по желанию. Когда время закончится, можно продолжать отвечать.' : 'Время вышло. Можно закончить мысль или повторить.';
+          if (message.textContent !== note) message.textContent = note;
+        }
+        function refreshTimer() {
+          clearInterval(timerInterval);
+          updateTimer();
+          if (timer.until) timerInterval = setInterval(updateTimer, 250);
+        }
         toggle.onclick = () => {
-          if (timer.until) { timer.remaining = Math.max(0, Math.ceil((timer.until - Date.now()) / 1000)); timer.until = null; }
+          if (timer.until) { timer.remaining = left(); timer.until = null; }
           else timer.until = Date.now() + (timer.remaining || step.roundSeconds) * 1000;
-          persist(); updateTimer();
+          persist(); refreshTimer();
         };
-        updateTimer(); timerInterval = setInterval(updateTimer, 500);
+        root.querySelector('#round-reset').onclick = () => {
+          timer.until = null; timer.remaining = step.roundSeconds;
+          persist(); refreshTimer();
+        };
+        refreshTimer();
       }
       feedback();
       if (!offer && !delayed && record && step.deferFeedback) root.querySelector('#feedback').textContent = 'Ответ сохранён. К нему вернёмся позже.';

@@ -202,7 +202,7 @@
     {
       "screen": 8,
       "title": "Что сообщить, если значение пропущено?",
-      "body": "<p>Оператору дали два примера с двумя оборотами, начальным положением 40 см и конечным 40 см или пропуском. Выберите, какую запись запросить из архива, чтобы проверить статус во втором примере. Обоснуйте запрос.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-8-3.svg\" alt=\"Схема к заданию «Что сообщить, если значение пропущено?». Открыть крупнее\"></a></figure>",
+      "body": "<p>В журнале пропущено одно измерение. Какую запись нужно запросить из архива, чтобы найти смещение во втором примере? Объясните свой выбор.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пример</th><th scope=\"col\">Обороты</th><th scope=\"col\">В начале</th><th scope=\"col\">В конце</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>40 см</td><td>40 см</td></tr><tr><td>2</td><td>2</td><td>40 см</td><td>?</td></tr></tbody></table></div>",
       "questions": [
         {
           "id": "s8q1",
@@ -219,7 +219,8 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Помогло ли измерение положения?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Смещение, см</th><th scope=\"col\">Старый ответ</th><th scope=\"col\">Новый ответ</th><th scope=\"col\">Метка по видео</th></tr></thead><tbody><tr><td>11</td><td>30</td><td>Едет</td><td>Едет</td><td>Едет</td></tr><tr><td>12</td><td>0</td><td>Едет</td><td>Буксует на месте</td><td>Буксует на месте</td></tr><tr><td>13</td><td>0</td><td>Стоит</td><td>Стоит</td><td>Стоит</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 6. Что получится на трёх новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Начало, см</th><th scope=\"col\">Конец, см</th></tr></thead><tbody><tr><td>11</td><td>1</td><td>25</td><td>55</td></tr><tr><td>12</td><td>3</td><td>70</td><td>70</td></tr><tr><td>13</td><td>0</td><td>10</td><td>10</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. На сколько сантиметров продвинулся корпус?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-3-2.svg\" alt=\"Схема к заданию «На сколько сантиметров продвинулся корпус?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему одинаковый сигнал дал разные наблюдения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему одинаковый сигнал дал разные наблюдения?». Открыть крупнее\"></a></figure></details>",
-      "slide": "10"
+      "slide": "10",
+      "afterAttempt": "<figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-8-3.svg\" alt=\"Схема к заданию «Что сообщить, если значение пропущено?». Открыть крупнее\"></a></figure>"
     },
     {
       "screen": 9,

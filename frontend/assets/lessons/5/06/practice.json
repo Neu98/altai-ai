@@ -678,7 +678,8 @@
       "title": "Давайте обсудим вместе",
       "slide": 17,
       "body": "<div class=\"reflection-prompts\"><p>Перед наблюдением я теперь определяю…</p><p>Если точного времени нет, я…</p></div>",
-      "questions": []
+      "questions": [],
+      "oralPrompt": true
     }
   ]
 }

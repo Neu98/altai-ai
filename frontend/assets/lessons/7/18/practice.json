@@ -155,7 +155,7 @@
     {
       "screen": 6,
       "title": "Защитите выбранную подставку",
-      "body": "<p>Выберите подставку. Подготовьте одно числовое основание и объясните, почему проверяете именно малый остаток воды. Если нужна помощь ИИ, сами сформулируйте запрос.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Подъём бака, м</th><th scope=\"col\">Поверхность при малом остатке, м</th></tr></thead><tbody><tr><td>1. На месте</td><td>0,00</td><td>1,20</td></tr><tr><td>2. Низкая подставка</td><td>0,20</td><td>Вычислите</td></tr><tr><td>3. Высокая подставка</td><td>0,30</td><td>Вычислите</td></tr></tbody></table></div>",
+      "body": "<p>Выберите подставку. Приведите одно число в защиту выбора. Объясните, как меняется подача воды по мере опустошения бака. Если нужна помощь ИИ, сами сформулируйте запрос.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Подъём бака, м</th><th scope=\"col\">Поверхность при малом остатке, м</th></tr></thead><tbody><tr><td>1. На месте</td><td>0,00</td><td>1,20</td></tr><tr><td>2. Низкая подставка</td><td>0,20</td><td>Вычислите</td></tr><tr><td>3. Высокая подставка</td><td>0,30</td><td>Вычислите</td></tr></tbody></table></div>",
       "questions": [
         {
           "id": "s6q1",
@@ -172,7 +172,9 @@
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что поднимается вместе с баком</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-3-2.svg\" alt=\"Схема к заданию «Что поднимается вместе с баком». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как сохранить полив к концу дня?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-1-1.svg\" alt=\"Схема к заданию «Как сохранить полив к концу дня?». Открыть крупнее\"></a></figure></details>",
-      "slide": "7"
+      "slide": "7",
+      "roundSeconds": 80,
+      "timerLabel": "Защита выбранной подставки"
     },
     {
       "screen": 7,

@@ -23,7 +23,9 @@
           "answer": null
         }
       ],
-      "slide": 2
+      "slide": 2,
+      "roundSeconds": 30,
+      "timerLabel": "Обдумай свою версию"
     },
     {
       "title": "Тень и испарение",
