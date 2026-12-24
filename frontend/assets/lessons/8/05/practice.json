@@ -33,7 +33,8 @@
             "В воде рядом",
             "Внутри напитка"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Что именно автор обещает охладить для питья?"
         }
       ],
       "slide": "2"
@@ -53,7 +54,8 @@
             "Тепло не передаётся",
             "От воды к стенке"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни начальные температуры по сторонам стенки."
         }
       ],
       "slide": "3"
@@ -74,7 +76,8 @@
             "15"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Из начальной температуры стенки вычти её замер через две минуты."
         },
         {
           "id": "s3q2",
@@ -87,7 +90,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Возьми те же моменты только из столбца центра."
         }
       ],
       "slide": "4"
@@ -133,7 +137,8 @@
             "10",
             "12"
           ],
-          "pickSuffix": " мин"
+          "pickSuffix": " мин",
+          "retryHint": "Просмотри центр по времени до первого выполнения условия."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что произошло за первые две минуты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-3-3.svg\" alt=\"Схема к заданию «Что произошло за первые две минуты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. В каком месте теплее в начале охлаждения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-2-2.svg\" alt=\"Схема к заданию «В каком месте теплее в начале охлаждения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что в ролике назвали холодным?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-1-1.svg\" alt=\"Схема к заданию «Что в ролике назвали холодным?». Открыть крупнее\"></a></figure></details>",
@@ -154,7 +159,8 @@
             "В обоих местах",
             "На стенке"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Проверь подпись датчика у показания 7 °C."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что произошло за первые две минуты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-3-3.svg\" alt=\"Схема к заданию «Что произошло за первые две минуты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. В каком месте теплее в начале охлаждения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-2-2.svg\" alt=\"Схема к заданию «В каком месте теплее в начале охлаждения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что в ролике назвали холодным?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-1-1.svg\" alt=\"Схема к заданию «Что в ролике назвали холодным?». Открыть крупнее\"></a></figure></details>",
@@ -175,7 +181,8 @@
             "Место измерения",
             "Показание через 10 минут"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "В какой момент готовность действительно подтверждена измерением?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «Через 2 минуты на стенке уже 7 °C, а в центре ещё 19 °C. По стенке порог 10 °C пройден. По этой отметке можно считать готовой всю газировку через две минуты.»</blockquote><blockquote>Ответ ИИ Б. «Через 2 минуты в центре напитка ещё 19 °C. На десятой минуте журнал показывает 9 °C. Значит, напиток впервые достиг 10 °C ровно на десятой минуте.»</blockquote>",
@@ -202,7 +209,8 @@
             "В воде",
             "В центре напитка"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Какую часть напитка надо проверить между соседними замерами?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. На какой отметке напиток можно подавать?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, мин</th><th scope=\"col\">Стенка, °C</th><th scope=\"col\">Напиток в центре, °C</th></tr></thead><tbody><tr><td>0</td><td>22</td><td>22</td></tr><tr><td>2</td><td>7</td><td>19</td></tr><tr><td>4</td><td>5</td><td>16</td></tr><tr><td>6</td><td>4</td><td>13</td></tr><tr><td>8</td><td>4</td><td>11</td></tr><tr><td>10</td><td>4</td><td>9</td></tr><tr><td>12</td><td>4</td><td>8</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что произошло за первые две минуты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-3-3.svg\" alt=\"Схема к заданию «Что произошло за первые две минуты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. В каком месте теплее в начале охлаждения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-2-2.svg\" alt=\"Схема к заданию «В каком месте теплее в начале охлаждения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что в ролике назвали холодным?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/05/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/05/fig-1-1.svg\" alt=\"Схема к заданию «Что в ролике назвали холодным?». Открыть крупнее\"></a></figure></details>",
@@ -224,7 +232,8 @@
             "12"
           ],
           "match": "quantity",
-          "unit": "°C"
+          "unit": "°C",
+          "retryHint": "Найди пересечение шестой минуты и столбца центра."
         },
         {
           "id": "s9q2",
@@ -245,7 +254,8 @@
             "9",
             "12"
           ],
-          "pickSuffix": " мин"
+          "pickSuffix": " мин",
+          "retryHint": "Учитывай, допускается ли ровно 8 °C в центре."
         },
         {
           "id": "basis",

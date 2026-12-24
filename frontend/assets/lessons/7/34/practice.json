@@ -33,7 +33,8 @@
             "Тормозной путь",
             "Время разгона"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Что в обещании измеряется в сантиметрах?"
         }
       ],
       "slide": "2"
@@ -53,7 +54,8 @@
             "Скорость в начале торможения",
             "Модель тележки"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Раздели замену устройства и изменение условий движения."
         }
       ],
       "slide": "3"
@@ -74,7 +76,8 @@
             "35"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Вычти координату начала торможения из конечной."
         }
       ],
       "slide": "4"
@@ -109,7 +112,8 @@
             "Плитка",
             "Резиновое покрытие"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Ищи строку, нарушающую обещание для всех покрытий."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. От какой отметки отсчитывают путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какое обещание проверяет редакция?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure></details>",
@@ -130,7 +134,8 @@
             "Начальную скорость",
             "Тормозной путь"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сопоставь скорости перед торможением на плитке."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. От какой отметки отсчитывают путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какое обещание проверяет редакция?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure></details>",
@@ -152,7 +157,8 @@
             "12"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "На линолеуме вычти путь М из пути второго варианта."
         }
       ],
       "revealContent": "<blockquote>Текст для запроса 2. «При 1,0 м/с на линолеуме М прошла 32 см, Н — 44 см. На резиновом покрытии М прошла 38 см, Н — 30 см».</blockquote><blockquote>Ответ ИИ 1. «Сравнивать М и Н можно на линолеуме и на резиновом покрытии при 1,0 м/с. Пути М и Н — 32 и 44 см на линолеуме, 38 и 30 см на резине. На плитке нужен замер Н при 1,0 м/с».</blockquote><blockquote>Ответ ИИ 2. «М лучше тормозит на гладком полу, Н — на мягком».</blockquote>",
@@ -202,7 +208,8 @@
             "20"
           ],
           "match": "quantity",
-          "unit": "Дж"
+          "unit": "Дж",
+          "retryHint": "При одинаковом объёме вычти расход нового насоса из обычного."
         },
         {
           "id": "s9q2",
@@ -221,7 +228,8 @@
             "2",
             "3"
           ],
-          "pickSuffix": " м"
+          "pickSuffix": " м",
+          "retryHint": "Где при двух литрах новый насос тратит больше?"
         },
         {
           "id": "s9q3",
@@ -233,7 +241,8 @@
             "Разные высоты подъёма",
             "Только расход нового насоса"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сверь объёмы воды у насосов в последней строке."
         },
         {
           "id": "basis",

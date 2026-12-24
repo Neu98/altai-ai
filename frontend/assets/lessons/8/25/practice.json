@@ -62,7 +62,8 @@
             "У вершины первого подъёма",
             "В момент отпускания"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Проследи путь мяча от первого удара до начала следующего падения."
         }
       ],
       "slide": "3"
@@ -83,7 +84,8 @@
             "100"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Найди начальное положение мяча и проверь цену деления."
         }
       ],
       "slide": "4"
@@ -126,7 +128,8 @@
             "72",
             "65"
           ],
-          "pickSuffix": " см"
+          "pickSuffix": " см",
+          "retryHint": "В серии А выбери самую высокую точку после первого удара."
         },
         {
           "id": "s5q2",
@@ -146,7 +149,8 @@
             "0,38",
             "0,50"
           ],
-          "pickSuffix": " с"
+          "pickSuffix": " с",
+          "retryHint": "От вершины первого отскока Б проведи линию к оси времени."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Откуда отсчитывают высоту мяча?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-3-2.svg\" alt=\"Схема к заданию «Откуда отсчитывают высоту мяча?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Можно ли по двум кадрам объяснить отскок?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-1-1.svg\" alt=\"Схема к заданию «Можно ли по двум кадрам объяснить отскок?». Открыть крупнее\"></a></figure></details>",
@@ -167,7 +171,8 @@
             "Б и В",
             "А и В"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни начальные отметки мячей до падения."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие кадры ближе всего к вершине первого отскока?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-5-3.svg\" alt=\"Схема к заданию «Какие кадры ближе всего к вершине первого отскока?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">0,20 с</th><th scope=\"col\">0,34 с</th><th scope=\"col\">0,38 с</th><th scope=\"col\">0,50 с</th></tr></thead><tbody><tr><td>А</td><td>56 см</td><td>71 см</td><td>72 см</td><td>65 см</td></tr><tr><td>Б</td><td>48 см</td><td>58 см</td><td>57 см</td><td>46 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Откуда отсчитывают высоту мяча?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-3-2.svg\" alt=\"Схема к заданию «Откуда отсчитывают высоту мяча?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Можно ли по двум кадрам объяснить отскок?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-1-1.svg\" alt=\"Схема к заданию «Можно ли по двум кадрам объяснить отскок?». Открыть крупнее\"></a></figure></details>",
@@ -189,7 +194,8 @@
             "14"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Найди максимум каждой серии и вычти меньший из большего."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ 1. «Через 0,20 с мяч был на 56 см в А и на 48 см в Б. Первый отскок различается на 8 см. Причина в том, что охлаждённый мяч был хуже накачан».</blockquote><blockquote>Ответ ИИ 2. «В А и Б мяч отпускали со 100 см на одну плиту. Наибольшие отметки первого отскока — 72 и 58 см. Разница 14 см. Давление в журнале отсутствует, поэтому его вклад по этим данным не определить».</blockquote>",
@@ -216,7 +222,8 @@
             "Частота кадров",
             "Цвет покрытия"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Каким прибором можно проверить давление внутри мяча?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие кадры ближе всего к вершине первого отскока?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-5-3.svg\" alt=\"Схема к заданию «Какие кадры ближе всего к вершине первого отскока?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">0,20 с</th><th scope=\"col\">0,34 с</th><th scope=\"col\">0,38 с</th><th scope=\"col\">0,50 с</th></tr></thead><tbody><tr><td>А</td><td>56 см</td><td>71 см</td><td>72 см</td><td>65 см</td></tr><tr><td>Б</td><td>48 см</td><td>58 см</td><td>57 см</td><td>46 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Откуда отсчитывают высоту мяча?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-3-2.svg\" alt=\"Схема к заданию «Откуда отсчитывают высоту мяча?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Можно ли по двум кадрам объяснить отскок?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-1-1.svg\" alt=\"Схема к заданию «Можно ли по двум кадрам объяснить отскок?». Открыть крупнее\"></a></figure></details>",
@@ -237,7 +244,8 @@
             "Л и М",
             "К и Л"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Оставь одну плиту и найди опыты с разной температурой."
         },
         {
           "id": "s9q2",
@@ -250,7 +258,8 @@
             "15"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Сравни вершины К и Л по шкале высоты."
         },
         {
           "id": "basis",

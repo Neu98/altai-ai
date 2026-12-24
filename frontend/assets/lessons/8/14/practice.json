@@ -34,7 +34,8 @@
             "1020"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Умножь число километров на тысячу."
         }
       ],
       "slide": "2"
@@ -76,7 +77,8 @@
             "860"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Сложи только участки с отметками трекера."
         },
         {
           "id": "s3q2",
@@ -89,7 +91,8 @@
             "60"
           ],
           "match": "quantity",
-          "unit": "с"
+          "unit": "с",
+          "retryHint": "Вычти время перед пропуском из времени после него."
         }
       ],
       "slide": "4–5"
@@ -125,7 +128,8 @@
             "160"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Проследи все отрезки обхода сверху."
         },
         {
           "id": "s5q2",
@@ -138,7 +142,8 @@
             "120"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Сложи участки нижнего обхода от развилки до соединения."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько метров подтверждают записанные участки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-3-2.svg\" alt=\"Схема к заданию «Сколько метров подтверждают записанные участки?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Время</th><th scope=\"col\">Длина по исходной записи</th></tr></thead><tbody><tr><td>Старт → А</td><td>00:00–04:00</td><td>480 м</td></tr><tr><td>А → Б</td><td>04:00–05:00</td><td>Нет записей</td></tr><tr><td>Б → финиш</td><td>05:00–08:10</td><td>380 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли числа на экране для зачёта рекорда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли числа на экране для зачёта рекорда?». Открыть крупнее\"></a></figure></details>",
@@ -159,7 +164,8 @@
             "Только верхняя",
             "Только нижняя"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сверь каждую полную длину обхода с пределом."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько метров подтверждают записанные участки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-3-2.svg\" alt=\"Схема к заданию «Сколько метров подтверждают записанные участки?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Время</th><th scope=\"col\">Длина по исходной записи</th></tr></thead><tbody><tr><td>Старт → А</td><td>00:00–04:00</td><td>480 м</td></tr><tr><td>А → Б</td><td>04:00–05:00</td><td>Нет записей</td></tr><tr><td>Б → финиш</td><td>05:00–08:10</td><td>380 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли числа на экране для зачёта рекорда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли числа на экране для зачёта рекорда?». Открыть крупнее\"></a></figure></details>",
@@ -179,7 +185,8 @@
             "Нет",
             "Да"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какие точки в пропуске трекер записал сам?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «Измерено 860 м. С обходом возможны 980 и 1 020 м. Для рекорда нужна запись, указывающая на верхнюю дорожку. Нижний вариант порога 1 000 м не достигает.»</blockquote><blockquote>Ответ ИИ Б. «Верхний обход даёт 1 020 м, это больше порога 1 000 м. Восстановление сделано по карте, поэтому для протокола можно записать этот результат как измеренную длину всей пробежки.»</blockquote>",
@@ -207,7 +214,8 @@
             "1020"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Соедини известные участки с подтверждённым обходом."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Между А и Б можно пробежать двумя путями</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-5-3.svg\" alt=\"Схема к заданию «Между А и Б можно пробежать двумя путями». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Сколько метров подтверждают записанные участки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-3-2.svg\" alt=\"Схема к заданию «Сколько метров подтверждают записанные участки?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Время</th><th scope=\"col\">Длина по исходной записи</th></tr></thead><tbody><tr><td>Старт → А</td><td>00:00–04:00</td><td>480 м</td></tr><tr><td>А → Б</td><td>04:00–05:00</td><td>Нет записей</td></tr><tr><td>Б → финиш</td><td>05:00–08:10</td><td>380 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли числа на экране для зачёта рекорда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/14/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли числа на экране для зачёта рекорда?». Открыть крупнее\"></a></figure></details>",
@@ -229,7 +237,8 @@
             "135"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Используй ограничение скорости на все 45 секунд."
         },
         {
           "id": "s9q2",
@@ -242,7 +251,8 @@
             "990"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Прибавь допустимый обход к двум сохранённым участкам."
         },
         {
           "id": "basis",

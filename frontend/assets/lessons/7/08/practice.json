@@ -55,7 +55,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Выдели внутри пересадки путь пешком."
         }
       ],
       "slide": "3"
@@ -76,7 +77,8 @@
             "9"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Сравни крайний выход с 07:45."
         }
       ],
       "slide": "4"
@@ -96,7 +98,8 @@
             "07:53",
             "07:55"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Отсчитай от отправления назад и ходьбу, и запас."
         }
       ],
       "slide": "5"
@@ -117,7 +120,8 @@
             "1"
           ],
           "match": "quantity",
-          "unit": "мин"
+          "unit": "мин",
+          "retryHint": "Вычти время ходьбы из интервала между автобусами Б."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Как записать условие уравнением</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-3-2.svg\" alt=\"Схема к заданию «Как записать условие уравнением». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. От дверей школы до второго автобуса</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-2-1.svg\" alt=\"Схема к заданию «От дверей школы до второго автобуса». Открыть крупнее\"></a></figure></details>",
@@ -137,7 +141,8 @@
             "А",
             "Б"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Ищи вопрос о времени подхода ко второму автобусу."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Как записать условие уравнением</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-3-2.svg\" alt=\"Схема к заданию «Как записать условие уравнением». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. От дверей школы до второго автобуса</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-2-1.svg\" alt=\"Схема к заданию «От дверей школы до второго автобуса». Открыть крупнее\"></a></figure></details>",
@@ -158,7 +163,8 @@
             "Только число остановок",
             "Хватит ли времени на переход"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Проверь, возможна ли посадка на каждом участке."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Успеет ли команда на второй автобус</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Событие</th><th scope=\"col\">Маршрут А</th><th scope=\"col\">Маршрут Б</th></tr></thead><tbody><tr><td>Отправление первого автобуса</td><td>08:00</td><td>08:00</td></tr><tr><td>Прибытие на пересадку</td><td>08:08</td><td>08:12</td></tr><tr><td>Отправление второго автобуса</td><td>08:24</td><td>08:16</td></tr><tr><td>Прибытие к спорткомплексу</td><td>08:34</td><td>08:28</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Как записать условие уравнением</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-3-2.svg\" alt=\"Схема к заданию «Как записать условие уравнением». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. От дверей школы до второго автобуса</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-2-1.svg\" alt=\"Схема к заданию «От дверей школы до второго автобуса». Открыть крупнее\"></a></figure></details>",
@@ -208,7 +214,8 @@
             "7"
           ],
           "match": "quantity",
-          "unit": "мин"
+          "unit": "мин",
+          "retryHint": "Добавь задержку к обычной длительности перехода."
         },
         {
           "id": "s9q2",
@@ -220,7 +227,8 @@
             "08:16",
             "08:15"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Считай от прибытия первого автобуса до конца перехода."
         },
         {
           "id": "s9q3",
@@ -232,7 +240,8 @@
             "Да, это ускорит пересадку",
             "Нет, нужен другой маршрут"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Изменится ли время прибытия первого автобуса на пересадку?"
         },
         {
           "id": "basis",

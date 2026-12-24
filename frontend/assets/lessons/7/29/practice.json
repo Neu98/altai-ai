@@ -53,7 +53,8 @@
             "Число оборотов",
             "Подпись наблюдателя"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какое число получает правило до просмотра видео?"
         }
       ],
       "slide": "3"
@@ -79,7 +80,8 @@
             "0",
             "1",
             "3"
-          ]
+          ],
+          "retryHint": "Найди минимум оборотов только среди движущихся роботов."
         }
       ],
       "slide": "4"
@@ -115,7 +117,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Проверь каждую учебную строку при границе 1."
         },
         {
           "id": "s5q2",
@@ -128,7 +131,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Повтори сравнение меток с новой границей 2."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что видно в размеченных записях?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. По чему видно, что робот продвинулся?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-1-1.svg\" alt=\"Схема к заданию «По чему видно, что робот продвинулся?». Открыть крупнее\"></a></figure></details>",
@@ -148,7 +152,8 @@
             "Едет",
             "Стоит"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сопоставь обороты 05 с единицей."
         },
         {
           "id": "s6q2",
@@ -159,7 +164,8 @@
             "Стоит",
             "Едет"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Проверь, достигла ли запись 06 первого порога."
         },
         {
           "id": "s6q3",
@@ -170,7 +176,8 @@
             "Стоит",
             "Едет"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Применяй правило к оборотам 07 до просмотра движения."
         }
       ],
       "deferFeedback": true,
@@ -193,7 +200,8 @@
             "2"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Сосчитай совпадения прогнозов с наблюдением на видео."
         }
       ],
       "firstTable": "<div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Ответ модели</th></tr></thead><tbody><tr><td>05</td><td>2</td><td>Едет</td></tr><tr><td>06</td><td>0</td><td>Стоит</td></tr><tr><td>07</td><td>2</td><td>Едет</td></tr></tbody></table></div>",
@@ -227,7 +235,8 @@
             "Да",
             "Нет"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Различаются ли входные числа 05 и 07?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Где прогноз разошёлся с наблюдением?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Ответ модели</th><th scope=\"col\">Метка по видео</th></tr></thead><tbody><tr><td>05</td><td>2</td><td>Едет</td><td>Едет</td></tr><tr><td>06</td><td>0</td><td>Стоит</td><td>Стоит</td></tr><tr><td>07</td><td>2</td><td>Едет</td><td>Стоит</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 6. Что модель ответит на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты колеса за 4 с</th></tr></thead><tbody><tr><td>05</td><td>2</td></tr><tr><td>06</td><td>0</td></tr><tr><td>07</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что видно в размеченных записях?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. По чему видно, что робот продвинулся?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-1-1.svg\" alt=\"Схема к заданию «По чему видно, что робот продвинулся?». Открыть крупнее\"></a></figure></details>",
@@ -249,7 +258,8 @@
             "2"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "У каких номеров есть независимая запись движения?"
         },
         {
           "id": "s9q2",
@@ -261,7 +271,8 @@
             "Подтверждена остановка",
             "Есть только прогноз «едет»"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Раздели прогноз для 10 и возможность его проверки."
         },
         {
           "id": "basis",

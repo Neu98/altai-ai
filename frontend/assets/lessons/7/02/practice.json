@@ -54,7 +54,8 @@
             "Три",
             "Два"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Считай переходы между кадрами."
         }
       ],
       "slide": "3"
@@ -75,7 +76,8 @@
             "0,25"
           ],
           "match": "quantity",
-          "unit": "с"
+          "unit": "с",
+          "retryHint": "Раздели три промежутка на число кадров за секунду."
         }
       ],
       "slide": "4"
@@ -96,7 +98,8 @@
             "0,5"
           ],
           "match": "quantity",
-          "unit": "с"
+          "unit": "с",
+          "retryHint": "Переведи разность кадров тележки в секунды."
         },
         {
           "id": "s4q2",
@@ -109,7 +112,8 @@
             "0,8"
           ],
           "match": "quantity",
-          "unit": "м/с"
+          "unit": "м/с",
+          "retryHint": "Раздели путь тележки на длительность движения."
         }
       ],
       "slide": "5"
@@ -130,7 +134,8 @@
             "1,25"
           ],
           "match": "quantity",
-          "unit": "с"
+          "unit": "с",
+          "retryHint": "Вычти отметку Б у К2 из отметки Б у К3 и учти частоту."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Скорость по записи</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Сколько кадровых шагов прошло</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Два участка одной эстафеты</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure></details>",
@@ -151,7 +156,8 @@
             "2",
             "3"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сравни длины участков и время на каждом."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Скорость по записи</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Сколько кадровых шагов прошло</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Два участка одной эстафеты</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure></details>",
@@ -173,7 +179,8 @@
             "12"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Сверь частоту второй строки с данными самой записи."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Данные эстафеты</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>38</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Скорость по записи</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Сколько кадровых шагов прошло</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Два участка одной эстафеты</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure></details>",
@@ -194,7 +201,8 @@
             "Выросла",
             "Не изменилась"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сравни отношения пути ко времени для Б."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Какие данные использовал ИИ</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Расчёт времени в ответе ИИ</th><th scope=\"col\">Расчёт скорости в ответе ИИ</th></tr></thead><tbody><tr><td>К1–К2</td><td>12 шагов ÷ 12 = 1 с</td><td>3 м ÷ 1 с = 3 м/с</td></tr><tr><td>К2–К3</td><td>15 шагов ÷ 24 = 0,625 с</td><td>5 м ÷ 0,625 с = 8 м/с</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Данные эстафеты</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>38</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Скорость по записи</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Сколько кадровых шагов прошло</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Два участка одной эстафеты</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure></details>",
@@ -216,7 +224,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": "м/с"
+          "unit": "м/с",
+          "retryHint": "Раздели длину Л1–Л2 на время десяти промежутков."
         },
         {
           "id": "s9q2",
@@ -229,7 +238,8 @@
             "6"
           ],
           "match": "quantity",
-          "unit": "м/с"
+          "unit": "м/с",
+          "retryHint": "Для Л2–Л3 используй длину второго участка и его длительность."
         },
         {
           "id": "s9q3",
@@ -241,7 +251,8 @@
             "Л1–Л2",
             "Оба участка одинаковы по скорости"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Что позволит тренеру отличить изменение скорости от роста разрыва?"
         },
         {
           "id": "basis",

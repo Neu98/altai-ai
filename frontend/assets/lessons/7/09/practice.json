@@ -61,7 +61,8 @@
             "2",
             "4"
           ],
-          "pickSuffix": " с"
+          "pickSuffix": " с",
+          "retryHint": "Когда положение колеса перестало меняться?"
         }
       ],
       "slide": "3"
@@ -82,7 +83,8 @@
             "2,5"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Сравни отметки в начале торможения и через секунду."
         },
         {
           "id": "s3q2",
@@ -94,7 +96,8 @@
             "Увеличивалась",
             "Уменьшалась"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сопоставь пути за равные интервалы."
         }
       ],
       "slide": "4"
@@ -137,7 +140,8 @@
             "4,5"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Вычти положение при нажатии из положения остановки."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Пути за равные промежутки</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что видно на трёх кадрах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure></details>",
@@ -158,7 +162,8 @@
             "Старт съёмки и начало торможения",
             "Начало торможения и остановку"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Какие два события ограничивают торможение?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Пути за равные промежутки</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что видно на трёх кадрах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure></details>",
@@ -179,7 +184,8 @@
             "Последние 3 м",
             "Весь путь после нажатия"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Когда запись уже шла, а тормоз ещё не работал?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «Торможение началось у отметки 3 м в 1 с. Остановка — у 7,5 м в 4 с. Тормозной путь равен 7,5 − 3 = 4,5 м».</blockquote>",
@@ -207,7 +213,8 @@
             "0,5"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Вычти положение колеса из отметки линии."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Разбор ответа по журналу</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Событие</th><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th></tr></thead><tbody><tr><td>Начало записи</td><td>0 с</td><td>0 м</td></tr><tr><td>Начало торможения</td><td>1 с</td><td>3 м</td></tr><tr><td>Остановка</td><td>4 с</td><td>7,5 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие две отметки нужны</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th><th scope=\"col\">Событие</th></tr></thead><tbody><tr><td>0 с</td><td>0 м</td><td>Начало записи</td></tr><tr><td>1 с</td><td>3 м</td><td>Начало торможения</td></tr><tr><td>2 с</td><td>5,5 м</td><td>Торможение</td></tr><tr><td>3 с</td><td>7 м</td><td>Торможение</td></tr><tr><td>4 с</td><td>7,5 м</td><td>Остановка</td></tr><tr><td>5 с</td><td>7,5 м</td><td>Самокат стоит</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Пути за равные промежутки</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что видно на трёх кадрах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure></details>",
@@ -229,7 +236,8 @@
             "0,5"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Сравни вторую и третью отметки фрагмента."
         },
         {
           "id": "s9q2",
@@ -242,7 +250,8 @@
             "1,5"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Измерь промежуток от конечной отметки колеса до черты."
         },
         {
           "id": "s9q3",
@@ -254,7 +263,8 @@
             "Весь тормозной путь",
             "Расстояние до линии"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Проверь, от какого момента отсчитывались эти метры."
         },
         {
           "id": "basis",

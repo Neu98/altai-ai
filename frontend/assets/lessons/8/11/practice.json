@@ -33,7 +33,8 @@
             "Внутри обуви сухо",
             "Капли скатываются с ткани"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Отдели вид капель снаружи от состояния обуви внутри."
         }
       ],
       "slide": "2"
@@ -52,7 +53,8 @@
             "Капля почти круглая",
             "Капля расплылась"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Где капля растеклась на большей площади?"
         }
       ],
       "slide": "3"
@@ -72,7 +74,8 @@
             "Скатились ли капли",
             "Осталась ли сухой изнанка"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Посмотри, что именно подвергали действию воды в А."
         }
       ],
       "slide": "4"
@@ -107,7 +110,8 @@
             "Высушить салфетку внутри",
             "Проверить глубину воды"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Как не перенести каплю снаружи при осмотре внутри?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что показывает запись А?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-3-3.svg\" alt=\"Схема к заданию «Что показывает запись А?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему капли выглядят по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-2-2.svg\" alt=\"Схема к заданию «Почему капли выглядят по-разному?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что автор показал и что пообещал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-1-1.svg\" alt=\"Схема к заданию «Что автор показал и что пообещал?». Открыть крупнее\"></a></figure></details>",
@@ -128,7 +132,8 @@
             "А",
             "Обе одинаково"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Где обувь соприкасается с водой так же, как при шаге в лужу?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Было ли сухо внутри после пробы Б?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-5-4.svg\" alt=\"Схема к заданию «Было ли сухо внутри после пробы Б?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что показывает запись А?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-3-3.svg\" alt=\"Схема к заданию «Что показывает запись А?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему капли выглядят по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-2-2.svg\" alt=\"Схема к заданию «Почему капли выглядят по-разному?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что автор показал и что пообещал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-1-1.svg\" alt=\"Схема к заданию «Что автор показал и что пообещал?». Открыть крупнее\"></a></figure></details>",
@@ -148,7 +153,8 @@
             "Точный путь воды",
             "Наличие влаги в носке"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Показывает ли одно пятно весь путь проникновения воды?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «В А три капли скатились с лицевой стороны образца. Такой результат соответствует отталкиванию капель на ткани. Его можно распространить на кроссовку из этой ткани при неглубоком погружении.»</blockquote><blockquote>Ответ ИИ Б. «В А наблюдали только скатывание капель. В Б проверили целую кроссовку: при глубине 2 см за две минуты салфетка внутри стала влажной. Для этой пробы сухость обуви не подтвердилась.»</blockquote>",
@@ -174,7 +180,8 @@
             "Вторую",
             "Первую"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какая запись связывает условия с состоянием внутри обуви?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Было ли сухо внутри после пробы Б?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-5-4.svg\" alt=\"Схема к заданию «Было ли сухо внутри после пробы Б?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что показывает запись А?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-3-3.svg\" alt=\"Схема к заданию «Что показывает запись А?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему капли выглядят по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-2-2.svg\" alt=\"Схема к заданию «Почему капли выглядят по-разному?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что автор показал и что пообещал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/11/fig-1-1.svg\" alt=\"Схема к заданию «Что автор показал и что пообещал?». Открыть крупнее\"></a></figure></details>",
@@ -195,7 +202,8 @@
             "Полная защита при любом дожде",
             "Салфетка сухая после пяти минут брызг"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Откуда попадали капли в Г?"
         },
         {
           "id": "s9q2",
@@ -207,7 +215,8 @@
             "Повтором брызг сверху",
             "Съёмкой капель на ткани крупнее"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Как воспроизвести шаги в воде и проверить внутреннюю поверхность?"
         },
         {
           "id": "basis",

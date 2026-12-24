@@ -54,7 +54,8 @@
             "По вертикали",
             "По поверхности воды"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "От каких двух границ зависит сухая часть борта?"
         }
       ],
       "slide": "3"
@@ -74,7 +75,8 @@
             "Наклона нет",
             "Вправо"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сравни расстояния до воды по сторонам ящика."
         }
       ],
       "slide": "4"
@@ -117,7 +119,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "У Б выбери более близкий к воде край."
         },
         {
           "id": "s5q2",
@@ -129,7 +132,8 @@
             "Крена нет",
             "Вправо"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "В какую сторону опустился борт в В?"
         }
       ],
       "deferFeedback": true,
@@ -151,7 +155,8 @@
             "Б",
             "В"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Выпиши меньшую высоту каждого варианта и сравни их."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Как читать результаты макета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-3-2.svg\" alt=\"Схема к заданию «Как читать результаты макета». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что меняется при том же грузе?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-1-1.svg\" alt=\"Схема к заданию «Что меняется при том же грузе?». Открыть крупнее\"></a></figure></details>",
@@ -172,7 +177,8 @@
             "Масса груза",
             "Угол крена"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Раздели массу ящика и его положение."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ. «Во всех опытах масса лодки с грузом одинакова, поэтому объём вытесненной воды одинаков. Значит, лодка во всех случаях плавает без крена».</blockquote>",
@@ -204,7 +210,8 @@
             "Б",
             "В"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Проверяй порог по более низкому борту."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Одинаковый объём и разный наклон</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение ящика</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>А. По центру</td><td>0°</td><td>5</td><td>5</td></tr><tr><td>Б. Справа</td><td>8°</td><td>7</td><td>3</td></tr><tr><td>В. Слева</td><td>8°</td><td>3</td><td>7</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Что зависит от положения груза</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение ящика</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>А. По центру</td><td>0°</td><td>5</td><td>5</td></tr><tr><td>Б. Справа</td><td>8°</td><td>7</td><td>3</td></tr><tr><td>В. Слева</td><td>8°</td><td>3</td><td>7</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Как читать результаты макета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-3-2.svg\" alt=\"Схема к заданию «Как читать результаты макета». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что меняется при том же грузе?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-1-1.svg\" alt=\"Схема к заданию «Что меняется при том же грузе?». Открыть крупнее\"></a></figure></details>",
@@ -226,7 +233,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Сопоставь левый и правый замеры крепления 3."
         },
         {
           "id": "s9q2",
@@ -238,7 +246,8 @@
             "Все три",
             "Только 1"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Исключи крепления хотя бы с одним слишком низким краем."
         },
         {
           "id": "s9q3",
@@ -250,7 +259,8 @@
             "2",
             "3"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "После отбора по высоте сравни углы наклона."
         },
         {
           "id": "basis",

@@ -33,7 +33,8 @@
             "Вертикально",
             "Горизонтально"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни наклон левой и правой сторон после сдвига."
         }
       ],
       "slide": "2"
@@ -53,7 +54,8 @@
             "Число планок",
             "Длина планки"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Что допускает поворот без изменения длины планки?"
         }
       ],
       "slide": "3"
@@ -74,7 +76,8 @@
             "25,5"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Из новой диагонали вычти исходную."
         },
         {
           "id": "s3q2",
@@ -85,7 +88,8 @@
             "Нет",
             "Да"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сопоставь расстояние после перекоса с длиной распорки."
         }
       ],
       "slide": "4"
@@ -120,7 +124,8 @@
             "KL",
             "ST"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какая планка входит в оба контура треугольников?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Как меняется диагональ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение</th><th scope=\"col\">Перекладина, см</th><th scope=\"col\">Боковая планка, см</th><th scope=\"col\">Угол при N</th><th scope=\"col\">NL, см</th></tr></thead><tbody><tr><td>До сдвига</td><td>80</td><td>60</td><td>90°</td><td>100</td></tr><tr><td>После сдвига</td><td>80</td><td>60</td><td>≈ 53°</td><td>125,5</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось у выставочного стенда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось у выставочного стенда?». Открыть крупнее\"></a></figure></details>",
@@ -141,7 +146,8 @@
             "Б",
             "В"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Ищи жёсткую связь противоположных углов."
         }
       ],
       "deferFeedback": true,
@@ -162,7 +168,8 @@
             "Меняются",
             "Сохраняются"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни углы Б до и после смещения верха."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ. «Выберите Б. Длина средней стойки равна длине боковых планок. Значит, стойка удержит прямые углы и рама не перекосится».</blockquote>",
@@ -192,7 +199,8 @@
             "Нет",
             "Да"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Может ли диагональ менять длину при обратном сдвиге?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 6. Какой вариант пройдёт проверку?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Что есть у рамы</th></tr></thead><tbody><tr><td>А</td><td>Только четыре стороны</td></tr><tr><td>Б</td><td>Средняя стойка ST, 60 см</td></tr><tr><td>В</td><td>Распорка NL, 100 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какая планка образует треугольники?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-5-2.svg\" alt=\"Схема к заданию «Какая планка образует треугольники?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как меняется диагональ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение</th><th scope=\"col\">Перекладина, см</th><th scope=\"col\">Боковая планка, см</th><th scope=\"col\">Угол при N</th><th scope=\"col\">NL, см</th></tr></thead><tbody><tr><td>До сдвига</td><td>80</td><td>60</td><td>90°</td><td>100</td></tr><tr><td>После сдвига</td><td>80</td><td>60</td><td>≈ 53°</td><td>125,5</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось у выставочного стенда?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/25/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось у выставочного стенда?». Открыть крупнее\"></a></figure></details>",
@@ -212,7 +220,8 @@
             "P и R",
             "P и Q"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Найди противоположные углы новой рамы."
         },
         {
           "id": "s9q2",
@@ -224,7 +233,8 @@
             "Повторит уже жёсткую сторону",
             "Зафиксирует все углы"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Создаст ли дублирование стороны новый треугольник?"
         },
         {
           "id": "basis",

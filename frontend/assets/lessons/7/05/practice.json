@@ -54,7 +54,8 @@
             "М",
             "Н"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Найди меньшую массу среди образцов."
         }
       ],
       "slide": "3"
@@ -75,7 +76,8 @@
             "0,6"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Раздели массу набора на число одинаковых кубиков."
         }
       ],
       "slide": "4"
@@ -96,7 +98,8 @@
             "1000"
           ],
           "match": "quantity",
-          "unit": "см³"
+          "unit": "см³",
+          "retryHint": "Перемножь три размера в сантиметрах."
         },
         {
           "id": "s4q2",
@@ -109,7 +112,8 @@
             "600"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Умножь массу единицы объёма на объём полки."
         }
       ],
       "slide": "5"
@@ -130,7 +134,8 @@
             "0,95"
           ],
           "match": "quantity",
-          "unit": "г/см³"
+          "unit": "г/см³",
+          "retryHint": "Раздели массу образца В на его объём."
         }
       ],
       "deferFeedback": true,
@@ -151,7 +156,8 @@
             "1",
             "2"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Какие размеры и свойства материала нужны для расчёта?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Сколько материала в целой полке</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-4-3.svg\" alt=\"Схема к заданию «Сколько материала в целой полке». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Масса одного кубического сантиметра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-3-2.svg\" alt=\"Схема к заданию «Масса одного кубического сантиметра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Два образца одного размера</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-2-1.svg\" alt=\"Схема к заданию «Два образца одного размера». Открыть крупнее\"></a></figure></details>",
@@ -173,7 +179,8 @@
             "950"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Используй плотность В для всего объёма полки."
         }
       ],
       "reviewPrevious": [
@@ -198,7 +205,8 @@
             "Только А",
             "Б и В"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сверь каждую полку с пределом крепления."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Данные поставщика</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Материал</th><th scope=\"col\">Объём образца</th><th scope=\"col\">Масса образца</th></tr></thead><tbody><tr><td>А</td><td>100 см³</td><td>65 г</td></tr><tr><td>Б</td><td>80 см³</td><td>60 г</td></tr><tr><td>В</td><td>40 см³</td><td>38 г</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Сколько материала в целой полке</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-4-3.svg\" alt=\"Схема к заданию «Сколько материала в целой полке». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Масса одного кубического сантиметра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-3-2.svg\" alt=\"Схема к заданию «Масса одного кубического сантиметра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Два образца одного размера</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-2-1.svg\" alt=\"Схема к заданию «Два образца одного размера». Открыть крупнее\"></a></figure></details>",
@@ -220,7 +228,8 @@
             "1200"
           ],
           "match": "quantity",
-          "unit": "см³"
+          "unit": "см³",
+          "retryHint": "Учти новую толщину при умножении размеров."
         },
         {
           "id": "s9q2",
@@ -233,7 +242,8 @@
             "780"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Умножь плотность А на пересчитанный объём."
         },
         {
           "id": "s9q3",
@@ -245,7 +255,8 @@
             "Только Б",
             "Только А"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сопоставь обе новые массы с допустимой."
         },
         {
           "id": "basis",

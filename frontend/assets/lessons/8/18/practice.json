@@ -62,7 +62,8 @@
             "Высота голоса к концу",
             "Состав слова"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Проследи, как меняется высота голоса к концу слова."
         }
       ],
       "slide": "3"
@@ -82,7 +83,8 @@
             "А и Б",
             "В и Г"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Оставь «Ралу́» в обеих записях и сравни окончания по звучанию."
         },
         {
           "id": "s3q2",
@@ -94,7 +96,8 @@
             "В и Г",
             "Б и Г"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Найди две ровные записи с разными словами."
         }
       ],
       "slide": "4"
@@ -130,7 +133,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Считай только отмеченные реакции в строке Б."
         },
         {
           "id": "s5q2",
@@ -143,7 +147,8 @@
             "0"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Проверь отметки в строке Г по одной."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие записи помогут проверить каждую версию?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Условие</th><th scope=\"col\">Слово или сочетание звуков</th><th scope=\"col\">Интонация</th></tr></thead><tbody><tr><td>А</td><td>«Лежать» — знакомая команда</td><td>Привычная со спадом</td></tr><tr><td>Б</td><td>«Ралу́» — новое сочетание</td><td>Привычная со спадом</td></tr><tr><td>В</td><td>«Лежать» — знакомая команда</td><td>Ровная</td></tr><tr><td>Г</td><td>«Ралу́» — новое сочетание</td><td>Ровная</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Чем отличается слово от того, как оно произнесено?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/18/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/18/fig-2-2.svg\" alt=\"Схема к заданию «Чем отличается слово от того, как оно произнесено?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что подтверждает короткая запись?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/18/fig-1-1.svg\" alt=\"Схема к заданию «Что подтверждает короткая запись?». Открыть крупнее\"></a></figure></details>",
@@ -164,7 +169,8 @@
             "Со спадом",
             "Поровну"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сопоставь числа для двух произнесений «Ралу́»."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие записи помогут проверить каждую версию?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Условие</th><th scope=\"col\">Слово или сочетание звуков</th><th scope=\"col\">Интонация</th></tr></thead><tbody><tr><td>А</td><td>«Лежать» — знакомая команда</td><td>Привычная со спадом</td></tr><tr><td>Б</td><td>«Ралу́» — новое сочетание</td><td>Привычная со спадом</td></tr><tr><td>В</td><td>«Лежать» — знакомая команда</td><td>Ровная</td></tr><tr><td>Г</td><td>«Ралу́» — новое сочетание</td><td>Ровная</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Чем отличается слово от того, как оно произнесено?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/18/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/18/fig-2-2.svg\" alt=\"Схема к заданию «Чем отличается слово от того, как оно произнесено?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что подтверждает короткая запись?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/18/fig-1-1.svg\" alt=\"Схема к заданию «Что подтверждает короткая запись?». Открыть крупнее\"></a></figure></details>",
@@ -184,7 +190,8 @@
             "Да",
             "Нет"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Что ещё, кроме смысла слова, могло вызвать реакцию?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ 1. «Со спадом «Ралу́» Луна легла трижды из четырёх, с ровной интонацией — ни разу. Разница поддерживает роль подачи. Значение слова в этой серии остаётся неизвестным.»</blockquote><blockquote>Ответ ИИ 2. «В трёх из четырёх попыток со спадом после «Ралу́» Луна легла. Реакция повторилась несколько раз. Этого результата достаточно, чтобы записать, что собака выучила значение нового слова.»</blockquote>",
@@ -211,7 +218,8 @@
             "Поровну",
             "Больше на «Ралу́»"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Выбери только записи со спадом и сравни их числа."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Сколько раз Луна легла?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Условие</th><th scope=\"col\">Сигнал</th><th scope=\"col\">Интонация</th><th scope=\"col\">Попытки 1–4</th></tr></thead><tbody><tr><td>А</td><td>«Лежать»</td><td>Со спадом</td><td>Да, да, да, да</td></tr><tr><td>Б</td><td>«Ралу́»</td><td>Со спадом</td><td>Да, да, нет, да</td></tr><tr><td>В</td><td>«Лежать»</td><td>Ровная</td><td>Да, да, да, да</td></tr><tr><td>Г</td><td>«Ралу́»</td><td>Ровная</td><td>Нет, нет, нет, нет</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие записи помогут проверить каждую версию?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Условие</th><th scope=\"col\">Слово или сочетание звуков</th><th scope=\"col\">Интонация</th></tr></thead><tbody><tr><td>А</td><td>«Лежать» — знакомая команда</td><td>Привычная со спадом</td></tr><tr><td>Б</td><td>«Ралу́» — новое сочетание</td><td>Привычная со спадом</td></tr><tr><td>В</td><td>«Лежать» — знакомая команда</td><td>Ровная</td></tr><tr><td>Г</td><td>«Ралу́» — новое сочетание</td><td>Ровная</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Чем отличается слово от того, как оно произнесено?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/18/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/18/fig-2-2.svg\" alt=\"Схема к заданию «Чем отличается слово от того, как оно произнесено?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что подтверждает короткая запись?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/18/fig-1-1.svg\" alt=\"Схема к заданию «Что подтверждает короткая запись?». Открыть крупнее\"></a></figure></details>",
@@ -232,7 +240,8 @@
             "Л и Н",
             "К и Л"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Проверь, что у разных слов одинаково снижается голос."
         },
         {
           "id": "s9q2",
@@ -245,7 +254,8 @@
             "0"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Найди разницу между большим и меньшим числом реакций в Л и Н."
         },
         {
           "id": "basis",

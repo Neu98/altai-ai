@@ -55,7 +55,8 @@
             "6"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Вычти минимальное показание из максимального."
         }
       ],
       "slide": "3"
@@ -76,7 +77,8 @@
             "995"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Раздели сумму трёх взвешиваний на число замеров."
         }
       ],
       "slide": "4"
@@ -97,7 +99,8 @@
             "1005"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Добавь допустимое отклонение к среднему."
         }
       ],
       "slide": "5"
@@ -117,7 +120,8 @@
             "Лимит точно соблюдён",
             "Лимит точно превышен"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Где проходит лимит относительно концов интервала?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число представляет серию</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Подойдёт ли тариф для посылки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure></details>",
@@ -161,7 +165,8 @@
             "5"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Вычти лимит из наибольшей возможной массы."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «Среднее — 995 г. По заданному отклонению интервал от 985 до 1 005 г. Он пересекает лимит 1 000 г, поэтому нужно более точное взвешивание».</blockquote>",
@@ -189,7 +194,8 @@
             "2"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Теперь вычти новую верхнюю границу из лимита."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Достаточно ли верного среднего</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что известно</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Три показания весов А</td><td>992 г, 995 г, 998 г</td></tr><tr><td>Заданное отклонение от среднего</td><td>До 10 г в каждую сторону</td></tr><tr><td>Лимит учебного тарифа</td><td>1 000 г включительно</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Три результата сравнения</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение интервала</th><th scope=\"col\">Решение</th></tr></thead><tbody><tr><td>Верхняя граница не выше лимита</td><td>Тариф подходит.</td></tr><tr><td>Нижняя граница выше лимита</td><td>Масса превышает лимит.</td></tr><tr><td>В интервале есть допустимые значения и значения выше лимита</td><td>Нужно уточнить измерение.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое число представляет серию</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Подойдёт ли тариф для посылки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure></details>",
@@ -211,7 +217,8 @@
             "795"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Сложи три показания другой коробки и раздели поровну."
         },
         {
           "id": "s9q2",
@@ -224,7 +231,8 @@
             "800"
           ],
           "match": "quantity",
-          "unit": "г"
+          "unit": "г",
+          "retryHint": "Возьми среднюю массу новой коробки и добавь 5 г."
         },
         {
           "id": "s9q3",
@@ -236,7 +244,8 @@
             "Нет",
             "Да"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Проверь, включена ли предельная масса в тариф."
         },
         {
           "id": "s9q4",
@@ -248,7 +257,8 @@
             "Лимит точно превышен",
             "Нужно уточнить массу"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Расширь интервал в обе стороны и проверь верх."
         },
         {
           "id": "basis",

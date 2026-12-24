@@ -33,7 +33,8 @@
             "Заменили голос птицы",
             "Удалили все звуки"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни фон исходной записи и её копии."
         }
       ],
       "slide": "2"
@@ -53,7 +54,8 @@
             "Верхние, около 4 кГц",
             "Оба исчезли полностью"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Посмотри, какие линии сливаются с фоном."
         }
       ],
       "slide": "3"
@@ -74,7 +76,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "В каждой из шести строк сравни прогноз с меткой и посчитай совпадения."
         }
       ],
       "slide": "4–5"
@@ -109,7 +112,8 @@
             "Н3 и Н4",
             "Н1 и Н2"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Ищи учебные примеры с шумом, отложив проверочные записи."
         }
       ],
       "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Составьте план независимой проверки на 12 записях. Укажите, сколько фрагментов возьмёте с голосом и без него, какие два вида и фоны включите, как сохраните разные исходные записи для обучения и теста.</p></details>",
@@ -131,7 +135,8 @@
             "На тех же примерах",
             "На копиях учебных записей"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какие записи модель ещё не использовала для обучения?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие ошибки модель делает на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th></tr></thead><tbody><tr><td>Р1</td><td>Тихо</td><td>С</td><td>С</td></tr><tr><td>Р2</td><td>Тихо</td><td>В</td><td>В</td></tr><tr><td>Р3</td><td>Транспорт</td><td>С</td><td>В</td></tr><tr><td>Р4</td><td>Ветер</td><td>В</td><td>—</td></tr><tr><td>Р5</td><td>Транспорт</td><td>—</td><td>В</td></tr><tr><td>Р6</td><td>Ветер</td><td>—</td><td>—</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Какой признак труднее увидеть на спектрограмме?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/28/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/28/fig-2-1.svg\" alt=\"Схема к заданию «Какой признак труднее увидеть на спектрограмме?». Открыть крупнее\"></a></figure></details>",
@@ -175,7 +180,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Пройди по Т1–Т8 и отмечай совпадения только в столбце А."
         },
         {
           "id": "s8q2",
@@ -188,7 +194,8 @@
             "7"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Сравни столбец Б с метками всех восьми записей."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие записи добавить для обучения?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Набор</th><th scope=\"col\">Какие записи в нём</th></tr></thead><tbody><tr><td>Н1</td><td>Новые проверенные записи синицы и воробья. У каждого вида есть фрагменты с транспортом и с ветром.</td></tr><tr><td>Н2</td><td>Новые фрагменты транспорта и ветра. Голосов синицы и воробья в них нет.</td></tr><tr><td>Н3</td><td>Копии фрагментов из исходных записей, уже отложенных для итоговой проверки.</td></tr><tr><td>Н4</td><td>Новые тихие записи синицы и воробья с проверенными метками.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие ошибки модель делает на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Фон</th><th scope=\"col\">Метка</th><th scope=\"col\">Версия А</th></tr></thead><tbody><tr><td>Р1</td><td>Тихо</td><td>С</td><td>С</td></tr><tr><td>Р2</td><td>Тихо</td><td>В</td><td>В</td></tr><tr><td>Р3</td><td>Транспорт</td><td>С</td><td>В</td></tr><tr><td>Р4</td><td>Ветер</td><td>В</td><td>—</td></tr><tr><td>Р5</td><td>Транспорт</td><td>—</td><td>В</td></tr><tr><td>Р6</td><td>Ветер</td><td>—</td><td>—</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Какой признак труднее увидеть на спектрограмме?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/28/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/28/fig-2-1.svg\" alt=\"Схема к заданию «Какой признак труднее увидеть на спектрограмме?». Открыть крупнее\"></a></figure></details>",
@@ -209,7 +216,8 @@
             "Поровну",
             "А"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Для каждого варианта посчитай совпадения по К1–К4."
         },
         {
           "id": "s9q2",
@@ -221,7 +229,8 @@
             "Б исправила ошибку",
             "Обе версии пропустили голос"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "В строке К3 отдельно сравни с меткой оба прогноза."
         },
         {
           "id": "basis",

@@ -54,7 +54,8 @@
             "К одному колесу",
             "Ко всей тележке с грузом"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Определи, какая часть тележки учтена в указанном весе."
         }
       ],
       "slide": "3"
@@ -75,7 +76,8 @@
             "0,02"
           ],
           "match": "quantity",
-          "unit": "м²"
+          "unit": "м²",
+          "retryHint": "Сложи площади всех отпечатков комплекта А."
         },
         {
           "id": "s3q2",
@@ -88,7 +90,8 @@
             "0,04"
           ],
           "match": "quantity",
-          "unit": "м²"
+          "unit": "м²",
+          "retryHint": "Умножь площадь одного отпечатка Б на число колёс."
         }
       ],
       "slide": "4"
@@ -131,7 +134,8 @@
             "12000"
           ],
           "match": "quantity",
-          "unit": "Па"
+          "unit": "Па",
+          "retryHint": "Раздели полную силу на всю опору А."
         },
         {
           "id": "s5q2",
@@ -144,7 +148,8 @@
             "6000"
           ],
           "match": "quantity",
-          "unit": "Па"
+          "unit": "Па",
+          "retryHint": "Для Б сохрани силу, но пересчитай площадь."
         }
       ],
       "deferFeedback": true,
@@ -165,7 +170,8 @@
             "А",
             "Б"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какую величину дают сила и площадь без испытания на снегу?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Один отпечаток и вся опора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-3-2.svg\" alt=\"Схема к заданию «Один отпечаток и вся опора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти груз по снегу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти груз по снегу?». Открыть крупнее\"></a></figure></details>",
@@ -186,7 +192,8 @@
             "В выборе площади",
             "В выборе силы"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Одинаковое ли число колёс учтено в числителе и знаменателе?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ. «У широких колёс площадь опоры составляет 0,010 м². Среднее давление всей тележки равно 240 ÷ 0,010 = 24 000 Па».</blockquote>",
@@ -219,7 +226,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Раздели большую глубину на меньшую по замерам следов."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Когда деление выполнено верно</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект колёс</th><th scope=\"col\">Сила, Н</th><th scope=\"col\">Число колёс</th><th scope=\"col\">Площадь одного отпечатка, м²</th></tr></thead><tbody><tr><td>А. Узкие</td><td>240</td><td>4</td><td>0,005</td></tr><tr><td>Б. Широкие</td><td>240</td><td>4</td><td>0,010</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Используем данные о четырёх колёсах</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект колёс</th><th scope=\"col\">Сила, Н</th><th scope=\"col\">Число колёс</th><th scope=\"col\">Площадь одного отпечатка, м²</th></tr></thead><tbody><tr><td>А. Узкие</td><td>240</td><td>4</td><td>0,005</td></tr><tr><td>Б. Широкие</td><td>240</td><td>4</td><td>0,010</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Один отпечаток и вся опора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-3-2.svg\" alt=\"Схема к заданию «Один отпечаток и вся опора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти груз по снегу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти груз по снегу?». Открыть крупнее\"></a></figure></details>",
@@ -241,7 +249,8 @@
             "9000"
           ],
           "match": "quantity",
-          "unit": "Па"
+          "unit": "Па",
+          "retryHint": "Для А учти все опоры человека на снегу."
         },
         {
           "id": "s9q2",
@@ -254,7 +263,8 @@
             "3000"
           ],
           "match": "quantity",
-          "unit": "Па"
+          "unit": "Па",
+          "retryHint": "Раздели вес человека на общую площадь Б."
         },
         {
           "id": "s9q3",
@@ -266,7 +276,8 @@
             "Да, глубины одинаковы",
             "Да, глубины различаются втрое"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Есть ли правило перевода паскалей в сантиметры следа?"
         },
         {
           "id": "basis",

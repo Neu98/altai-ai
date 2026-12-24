@@ -62,7 +62,8 @@
             "Уменьшить плечо",
             "Оставить плечо прежним"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Как момент зависит от расстояния до опоры?"
         }
       ],
       "slide": "3"
@@ -83,7 +84,8 @@
             "30"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Найди расстояние между отметками нажатия и опоры в А."
         }
       ],
       "slide": "4"
@@ -119,7 +121,8 @@
             "60"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Измерь промежуток от нажатия до опоры В."
         },
         {
           "id": "s5q2",
@@ -132,7 +135,8 @@
             "20"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "В варианте В возьми только участок от опоры до груза."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. От каких отметок считать?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/23/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/23/fig-3-2.svg\" alt=\"Схема к заданию «От каких отметок считать?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как нажать вниз и поднять край?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/23/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/23/fig-1-1.svg\" alt=\"Схема к заданию «Как нажать вниз и поднять край?». Открыть крупнее\"></a></figure></details>",
@@ -153,7 +157,8 @@
             "Только в варианте Б",
             "Только в варианте В"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сравни произведения каждой силы на своё плечо."
         }
       ],
       "deferFeedback": true,
@@ -175,7 +180,8 @@
             "От начала шкалы при любом положении опоры",
             "От опоры"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Найди центр поворота рычага."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ. «В Б точка нажатия на отметке 0, груз на 80, значит, плечо нажатия 80 см. Сила для равновесия равна 180 × 30 ÷ 80 = 67,5 Н. Поэтому 90 Н хватит для подъёма».</blockquote>",
@@ -229,7 +235,8 @@
             "4800"
           ],
           "match": "quantity",
-          "unit": "Н·см"
+          "unit": "Н·см",
+          "retryHint": "Умножь усилие в Г на плечо нажатия."
         },
         {
           "id": "s9q2",
@@ -242,7 +249,8 @@
             "3200"
           ],
           "match": "quantity",
-          "unit": "Н·см"
+          "unit": "Н·см",
+          "retryHint": "Возьми вес груза и его плечо в Д."
         },
         {
           "id": "s9q3",
@@ -254,7 +262,8 @@
             "В обоих вариантах",
             "Д"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Для начала движения проверь строгое превышение моментов."
         },
         {
           "id": "basis",

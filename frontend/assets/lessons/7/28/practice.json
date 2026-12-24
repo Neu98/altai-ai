@@ -32,7 +32,8 @@
             "Нет",
             "Да"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Что показывают часы и что показывает счётчик энергии?"
         }
       ],
       "slide": "2"
@@ -82,7 +83,8 @@
             "500"
           ],
           "match": "quantity",
-          "unit": "Дж"
+          "unit": "Дж",
+          "retryHint": "Найди прирост показаний счётчика А."
         },
         {
           "id": "s3q2",
@@ -95,7 +97,8 @@
             "400"
           ],
           "match": "quantity",
-          "unit": "Дж"
+          "unit": "Дж",
+          "retryHint": "Вычти начальную запись Б из конечной."
         }
       ],
       "slide": "4"
@@ -131,7 +134,8 @@
             "60"
           ],
           "match": "quantity",
-          "unit": "%"
+          "unit": "%",
+          "retryHint": "Раздели полезную работу на расход А и переведи в проценты."
         },
         {
           "id": "s5q2",
@@ -144,7 +148,8 @@
             "75"
           ],
           "match": "quantity",
-          "unit": "%"
+          "unit": "%",
+          "retryHint": "Возьми 300 Дж как часть всей энергии Б."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько энергии затрачено за один подъём?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-3-2.svg\" alt=\"Схема к заданию «Сколько энергии затрачено за один подъём?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Хватит ли знать, кто быстрее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-1-1.svg\" alt=\"Схема к заданию «Хватит ли знать, кто быстрее?». Открыть крупнее\"></a></figure></details>",
@@ -165,7 +170,8 @@
             "А",
             "Б"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сравни затраты на одинаковый подъём."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько энергии затрачено за один подъём?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-3-2.svg\" alt=\"Схема к заданию «Сколько энергии затрачено за один подъём?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Хватит ли знать, кто быстрее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-1-1.svg\" alt=\"Схема к заданию «Хватит ли знать, кто быстрее?». Открыть крупнее\"></a></figure></details>",
@@ -187,7 +193,8 @@
             "100"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Из большего расхода вычти меньший."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ. «А закончил подъём за 10 секунд, Б — за 15. А работал меньше времени, поэтому затратил меньше энергии».</blockquote>",
@@ -214,7 +221,8 @@
             "Только Б",
             "Оба"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Проверь время каждого подъёма по предельному сроку."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Можно ли по времени определить расход?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Время, с</th><th scope=\"col\">Работа, Дж</th><th scope=\"col\">Затраты, Дж</th><th scope=\"col\">КПД</th></tr></thead><tbody><tr><td>А</td><td>10</td><td>300</td><td>500</td><td>60 %</td></tr><tr><td>Б</td><td>15</td><td>300</td><td>400</td><td>75 %</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какая доля энергии пошла на подъём?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Полезная работа, Дж</th><th scope=\"col\">Затраченная энергия, Дж</th></tr></thead><tbody><tr><td>А</td><td>300</td><td>500</td></tr><tr><td>Б</td><td>300</td><td>400</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Сколько энергии затрачено за один подъём?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-3-2.svg\" alt=\"Схема к заданию «Сколько энергии затрачено за один подъём?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Хватит ли знать, кто быстрее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-1-1.svg\" alt=\"Схема к заданию «Хватит ли знать, кто быстрее?». Открыть крупнее\"></a></figure></details>",
@@ -236,7 +244,8 @@
             "300"
           ],
           "match": "quantity",
-          "unit": "Дж"
+          "unit": "Дж",
+          "retryHint": "Используй начальную и конечную записи счётчика В."
         },
         {
           "id": "s9q2",
@@ -249,7 +258,8 @@
             "225"
           ],
           "match": "quantity",
-          "unit": "Дж"
+          "unit": "Дж",
+          "retryHint": "Для Г вычти значение до запуска."
         },
         {
           "id": "s9q3",
@@ -261,7 +271,8 @@
             "В для обеих задач",
             "Г для скорости, В для экономии"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Распредели по отдельности минимум секунд и минимум джоулей."
         },
         {
           "id": "basis",

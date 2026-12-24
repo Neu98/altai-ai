@@ -63,7 +63,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=review-4');
+  const response = await fetch(base + 'practice.json?v=review-6');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
@@ -212,38 +212,26 @@ async function start() {
   }
 
   // Preserve the original predictions for subsequent tasks that count mismatches.
-  function gradedValue(q) {
+  function latestValue(q) {
     return state.secondAnswers?.[q.id] ?? recorded(q.id);
   }
 
-  function pointsFor(q, key) {
-    if (!isCorrect(q, gradedValue(q), key)) return 0;
-    if (state.secondAnswers?.[q.id] !== undefined) return 0.5;
-    const first = state.firstAnswers?.[q.id];
-    // In older saved attempts corrections were made with the answer visible.
-    return first !== undefined && !isCorrect(q, first, key) ? 0 : 1;
+  function questionHint(q) {
+    return q.retryHint || 'Вернись к условию и проверь свой ответ.';
   }
 
-  function questionHint(q) {
-    const title = q.title.toLowerCase();
-    if (grade===7 && number===1 && q.id==='check2') return 'Сравни номера первых кадров у А и Б. У кого передний край корпуса достиг линии раньше?';
-    if (grade===8 && number===1 && q.id==='s1q1') return 'Найди дисплей прибора и проверь положение запятой. Нужны вольты.';
-    if (grade===8 && number===1 && q.id==='s1q2') return 'Посмотри на значок батареи телефона. Введи число рядом со знаком процента.';
-    if (q.id.startsWith('trial') && grade===5 && number===6) return 'На каком кадре кристаллов уже не видно? Если они видны даже в конце, укажи предел наблюдения.';
-    if (q.frameNumbers) return 'Сравни соседние кадры. Где передний край корпуса оказался относительно линии?';
-    if (q.pickCount) return 'Сверь каждый выбранный пример с правилом. Проверь, все ли признаки подходят.';
-    if (q.answerCountOf || q.answer === 'dynamic') return 'Сравни первые прогнозы с метками по одному. Считай только несовпадения.';
-    if (/давлен/.test(title)) return 'Проверь, к какому месту или площади относится каждое измерение. Сверь единицы.';
-    if (/кадр/.test(title)) return 'Проследи за одним и тем же объектом. Сравни его положение в начале и конце фрагмента.';
-    if (/врем|минут|секунд/.test(title)) return 'Найди начало и конец нужного промежутка. Проверь единицы времени.';
-    if (/скорост/.test(title)) return 'Убедись, что путь и время относятся к одному участку движения.';
-    if (/температур|нагрев/.test(title)) return 'Сверь место и время замера. Различай само показание и его изменение.';
-    if (/разниц|изменил|прирост|разност/.test(title)) return 'Выпиши оба значения для сравнения. Проверь порядок вычитания.';
-    if (/масса|массу|массы/.test(title)) return 'Проверь, что именно взвешивают или рассчитывают. Приведи массы к одним единицам.';
-    if (q.mode === 'short') return 'Сверь исходные числа с условием. Проверь, в каких единицах нужно дать ответ.';
-    if (/почему|обосн|довод|причин/.test(title)) return 'Найди факт, который подтверждает объяснение. Проверь, нет ли другой возможной причины.';
-    if (/вывод|верн|утвержден|ответ|подтверж/.test(title)) return 'Проверь каждую часть фразы. Не выходит ли вывод за пределы того, что показано в задании?';
-    return 'Сопоставь свой выбор с условием. Найди деталь, которая ему противоречит.';
+  function reminders(steps) {
+    const groups = steps.map((step,i) => {
+      const tasks = step.questions.filter(q => {
+        if (!isAnsweredQuestion(q) || !recorded(q.id).trim() || recorded(q.id)==='Устное обсуждение') return false;
+        const key = expectedAnswer(q);
+        return key != null && !isCorrect(q,latestValue(q),key);
+      });
+      if (!tasks.length) return '';
+      return '<h3>Этап '+(i+1)+' · '+escapeText(step.title)+'</h3><ul>'+
+        tasks.map(q=>'<li><strong>'+escapeText(q.title)+'</strong><br>'+escapeText(questionHint(q))+'</li>').join('')+'</ul>';
+    }).join('');
+    return groups ? '<section class="practice-record"><h2>Что стоит повторить</h2>'+groups+'</section>' : '';
   }
 
   function errorsFor(s, r) {
@@ -276,22 +264,17 @@ async function start() {
     return activeSteps().map(stage => {
       const choices = stage.questions.filter(q => isAnsweredQuestion(q) && recorded(q.id).trim() && (!q.optional || recorded(q.id).trim()));
       if (!choices.length) return '';
-      const checked = choices.filter(question => expectedAnswer(question) !== null);
-      const scores = checked.map(q => pointsFor(q,expectedAnswer(q)));
-      const count = v => scores.filter(x => x === v).length;
       const heading = stage.diagnostic ? 'С чего я начал · входная диагностика' : stage.title;
       return `<section class="result-section"><h2>${escapeText(heading)}</h2>
-        ${checked.length ? `<p class="result-count">Сразу · ${count(1)}　Со второй попытки · ${count(0.5)}　После разбора · ${count(0)}</p>` : ''}
         <div class="result-table-wrap"><table class="result-table">
           <thead><tr><th scope="col">Вопрос</th><th scope="col">Мой ответ</th><th scope="col">Проверка</th></tr></thead>
           <tbody>${choices.map(question => {
             const expected = expectedAnswer(question);
-            const value = gradedValue(question);
+            const value = latestValue(question);
             const first = state.firstAnswers?.[question.id];
             const matches = isCorrect(question, value, expected);
             const status = expected === null ? (isMissing(question, value) ? 'Пропуск сохранён' : ['write', 'date'].includes(question.mode) ? 'Запись сохранена' : 'Сохранённый выбор') :
-              pointsFor(question, expected) === 1 ? '✓ С первой попытки · 1 балл' :
-              pointsFor(question, expected) === 0.5 ? '✓ Со второй попытки · 0,5 балла' : 'Разбор · 0 баллов';
+              !matches ? 'Сверь с разбором' : state.secondAnswers?.[question.id] !== undefined ? '✓ Получилось после подсказки' : '✓ Верно';
             return `<tr><th scope="row">${escapeText(question.title)}</th>
               <td class="${question.mode === 'write' ? 'result-written' : ''}">${escapeText(label(question.id, value))}${first !== undefined && first !== value ? `<small class="initial-answer">Первая попытка — ${escapeText(label(question.id, first))}</small>` : ''}</td>
               <td class="${expected === null ? '' : matches ? 'result-right' : 'result-review'}">
@@ -341,7 +324,6 @@ async function start() {
 
   function reviewPanel(steps, final) {
     const items = [];
-    let total = 0, right = 0;
     steps.forEach((s,i) => {
       const r = state.records[i];
       if (!r) return;
@@ -352,11 +334,6 @@ async function start() {
         const value = r.answers[q.id];
         if (!isAnsweredQuestion(q) || !value?.trim() || value === 'Устное обсуждение') continue;
         if (q.mode === 'write') notes.push([q.title || 'Моя запись',value]);
-        if (!final && (s.diagnostic || s.deferFeedback || q.answerCountOf || q.answer === 'dynamic')) continue;
-        const key = expectedAnswer(q);
-        if (key == null || isMissing(q,value)) continue;
-        total++;
-        right += pointsFor(q,key);
       }
       if (notes.length && s.reviewPoints?.length === 3) {
         const points = s.reviewPoints;
@@ -371,23 +348,12 @@ async function start() {
     });
     const panel = document.createElement('section');
     panel.className = 'review-score';
-    panel.innerHTML = '<div role="status"></div><details><summary>Как считается результат?</summary><p>Верно с первого раза — 1 балл, со второго — 0,5 балла. После показа решения — 0 баллов. За уточнение своего текста баллы не снимаются. За самопроверку этапа — по трети балла за каждый отмеченный пункт. Делим набранные баллы на возможные и округляем до целого процента. Отложенные проверки добавим в конце.</p><p>Пропущенные самопроверки не учитываем. Смысл текста программа не оценивает. Это твоя оценка своей работы.</p></details>';
-    const heading = root.querySelector('h1');
-    heading.insertAdjacentElement('afterend',panel);
-    function refresh() {
-      let count=0, ticks=0;
-      for (const {i} of items) {
-        const marks=state.reviews?.[i]?.marks;
-        if (marks) { count++; ticks+=marks.length; }
-      }
-      const percent = total+count ? Math.round((3*right+ticks)*100/(3*(total+count)))+'%' : '—';
-      panel.firstElementChild.innerHTML = '<strong>Результат практикума · '+percent+'</strong><span>Баллы по ключу · '+String(right).replace('.',',')+' из '+total+'</span><span>Самопроверка · '+ticks+' из '+3*count+' пунктов</span>';
-      panel.dataset.result = percent;
-      panel.hidden = !total && !items.length;
-      if (!count) panel.firstElementChild.lastElementChild.textContent = items.length ? 'Самопроверка пока не пройдена' : '';
-      if (!total) panel.firstElementChild.children[1].textContent = 'Пока нет ответов с ключом';
-    }
-    refresh();
+    const completed = Math.min(state.records.length,steps.length);
+    const percent = Math.round(100*completed/steps.length)+'%';
+    panel.dataset.result = percent;
+    panel.innerHTML = '<div role="status"><strong>Пройдено '+percent+'</strong>'+
+      '<progress aria-label="Пройденные этапы" max="'+steps.length+'" value="'+completed+'" style="max-width:100%;accent-color:#7048e8"></progress></div>';
+    root.querySelector('h1').insertAdjacentElement('afterend',panel);
     const target = final ? root.querySelector('.practice-actions') : root.querySelector('#next').parentElement;
     if (final) {
       const print = document.createElement('button');
@@ -412,9 +378,8 @@ async function start() {
         const m=entry.marks;
         buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===3 ? m?.length===0 : !!m?.includes(j))));
         const missing=points.find((_,j)=>!m?.includes(j));
-        box.querySelector('[role=status]').textContent = !m ? (entry.previousMarks ? 'Пункты изменились. Проверь свой ответ ещё раз. Прежние отметки в результат не входят.' : 'Можно пропустить без потери баллов.') :
-          'Отмечено '+m.length+' из 3. '+(missing ? 'Найди в ответе подтверждение для пункта «'+missing+'»' : 'Найди в своём ответе подтверждение каждого пункта.');
-        if(m && !final) box.querySelector('[role=status]').textContent+=' Общий результат · '+panel.dataset.result;
+        box.querySelector('[role=status]').textContent = !m ? (entry.previousMarks ? 'Пункты изменились. Проверь свой ответ ещё раз.' : 'Самопроверку можно пропустить.') :
+          (missing ? 'Подумай, как дополнить ответ. Обрати внимание на пункт «'+missing+'»' : 'Покажи, какие слова в твоём ответе подтверждают каждый пункт.');
       }
       buttons.forEach((b,j)=>b.onclick=()=>{
         entry.rubric=points.join('|');
@@ -422,7 +387,7 @@ async function start() {
         const m=entry.marks || [];
         entry.marks=j===3 ? (entry.marks?.length===0 ? undefined : []) :
           m.includes(j) ? (m.length===1 ? undefined : m.filter(k=>k!==j)) : [...m,j];
-        persist();refresh();show();
+        persist();show();
       });
       text.value=entry.text || '';
       const copy=()=>box.lastElementChild.textContent=text.value.trim() ? 'После уточнения — '+text.value : '';
@@ -443,6 +408,7 @@ async function start() {
     if (!step) {
       root.innerHTML += `<section class="panel practice-content"><h1 tabindex="-1">Мои результаты</h1>
         <p>Посмотри, что получилось и к каким вопросам стоит вернуться.</p>
+        ${reminders(steps)}
         ${resultsHtml()}
         <p class="practice-info">Давайте обсудим вместе с классом, что получилось и какие вопросы остались.</p>
         <div class="practice-actions"><a class="primary" href="index.html#lesson-${grade}-${number}">К уроку</a>
@@ -485,7 +451,7 @@ async function start() {
           step.revealContent ? `${state.conclusions?.[state.index] ? `<p class="practice-record"><strong>Мой вывод</strong><br>${escapeText(state.conclusions[state.index])}</p>` : ''}${step.revealContent}` : ''}
         ${step.deferFeedback && !delayed && !(grade === 6 && record) ? `<p class="practice-info">${grade === 6 ? 'Сначала сохрани ответ. Сверим его позже.' : 'Сначала сохрани своё решение. Сверка будет на следующем этапе разбора.'}</p>` : ''}
         ${delayed ? '<p class="practice-info">Сверка предыдущего этапа. После проверки вернёмся к заданию.</p>' : ''}
-        ${retrying ? '<p class="practice-info">Вторая попытка. Проверь только отмеченные вопросы. За верный ответ можно получить 0,5 балла.</p>' : ''}
+        ${retrying ? '<p class="practice-info">Вторая попытка. Проверь только отмеченные вопросы.</p>' : ''}
         ${step.afterAttempt && record && !offer && checking ? step.afterAttempt : ''}
         ${frames ? framesHtml(frames, frameView, record && !retrying) : ''}
         ${reveal ? `<section class="model-reveal"><figure class="practice-figure"><img src="${revealed ? reveal.after : reveal.before}" alt="${escapeText(revealed ? reveal.alt : 'Учебная модель до открытия показаний')}"></figure>${revealed ? '<p>Модельное время · 5 минут</p>' : `<button class="primary" id="reveal-model" type="button">${escapeText(reveal.label)}</button>`}</section>` : ''}
@@ -515,8 +481,8 @@ async function start() {
         const status = root.querySelector('#feedback');
         status.textContent = 'Ответ сохранён.';
         if (!checking) return;
-        if (offer) status.textContent = retrying ? 'Измени ответы и нажми «Проверить ещё раз».' : 'Есть ошибки. За исправленный ответ можно получить 0,5 балла. Если открыть разбор сейчас, за этот вопрос будет 0 баллов.';
-        else if (record.attempt === 'shown') status.textContent = 'Разбор открыт. Баллы за верные ответы сохранены.';
+        if (offer) status.textContent = retrying ? 'Измени ответы и нажми «Проверить ещё раз».' : 'Посмотри подсказки. Можно попробовать ещё раз или сразу открыть разбор.';
+        else if (record.attempt === 'shown') status.textContent = 'Разбор открыт. Сравни свой ответ с объяснением.';
         else if (record.attempt === 2) status.textContent = 'Вторая попытка проверена.';
         for (const question of step.questions) {
           if (!isAnsweredQuestion(question)) continue;
@@ -546,7 +512,7 @@ async function start() {
             if (record.second?.[question.id] !== undefined) {
               const success = document.createElement('p');
               success.className='practice-info';
-              success.textContent='Верно со второй попытки · 0,5 балла';
+              success.textContent='Верно со второй попытки';
               field.append(success);
             }
             continue;

@@ -32,7 +32,8 @@
             "Изображение движется рывками",
             "Виноват интернет"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Найди то, что игрок мог увидеть без графиков."
         }
       ],
       "slide": "2"
@@ -51,7 +52,8 @@
             "Пинг",
             "FPS"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Проверь подпись оси с единицей «мс»."
         }
       ],
       "slide": "3"
@@ -118,7 +120,8 @@
             "29"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Вычти FPS во время рывков из исходного."
         },
         {
           "id": "s5q2",
@@ -130,7 +133,8 @@
             "Вырос на 29 мс",
             "Уменьшился на 1 мс"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сравни задержку до рывков и во время них."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какую запись открыть первой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-3-3.svg\" alt=\"Схема к заданию «Какую запись открыть первой?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Чем FPS отличается от пинга?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-2-2.svg\" alt=\"Схема к заданию «Чем FPS отличается от пинга?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что игрок назвал лагом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-1-1.svg\" alt=\"Схема к заданию «Что игрок назвал лагом?». Открыть крупнее\"></a></figure></details>",
@@ -151,7 +155,8 @@
             "Сеть точно исправна",
             "Нагрев стоит проверить"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Следует ли причина сбоя из одного графика нагрева?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какую запись открыть первой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-3-3.svg\" alt=\"Схема к заданию «Какую запись открыть первой?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Чем FPS отличается от пинга?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-2-2.svg\" alt=\"Схема к заданию «Чем FPS отличается от пинга?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что игрок назвал лагом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-1-1.svg\" alt=\"Схема к заданию «Что игрок назвал лагом?». Открыть крупнее\"></a></figure></details>",
@@ -172,7 +177,8 @@
             "А",
             "Оба"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Кто сверяет FPS, задержку и нагрев в одни моменты?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «Между 12-й и 15-й минутами FPS упал с 59 до 30, температура выросла с 79 до 86 °C. Пинг почти прежний. Проверю тепловую гипотезу по журналу ограничений GPU.»</blockquote><blockquote>Ответ ИИ Б. «На 15-й минуте пинг был 31 мс, а FPS упал до 30. Оба показателя относятся к моменту рывков. В первую очередь стоит искать сетевую причину и повторить запись с другим подключением.»</blockquote>",
@@ -199,7 +205,8 @@
             "Б",
             "В"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Как проверить повтор рывков при другой температуре?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Что изменилось одновременно с рывками?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Минута</th><th scope=\"col\">FPS, кадров/с</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">Температура GPU, °C</th></tr></thead><tbody><tr><td>0</td><td>60</td><td>31</td><td>54</td></tr><tr><td>3</td><td>60</td><td>32</td><td>62</td></tr><tr><td>6</td><td>59</td><td>31</td><td>69</td></tr><tr><td>9</td><td>60</td><td>33</td><td>74</td></tr><tr><td>12</td><td>59</td><td>32</td><td>79</td></tr><tr><td>15</td><td>30</td><td>31</td><td>86</td></tr><tr><td>18</td><td>28</td><td>33</td><td>88</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какую запись открыть первой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-3-3.svg\" alt=\"Схема к заданию «Какую запись открыть первой?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Чем FPS отличается от пинга?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-2-2.svg\" alt=\"Схема к заданию «Чем FPS отличается от пинга?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что игрок назвал лагом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/09/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/09/fig-1-1.svg\" alt=\"Схема к заданию «Что игрок назвал лагом?». Открыть крупнее\"></a></figure></details>",
@@ -221,7 +228,8 @@
             "34"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Найди строку внутри облака, между въездом и выездом."
         },
         {
           "id": "s9q2",
@@ -233,7 +241,8 @@
             "При тех же 72 °C FPS восстановился",
             "Температура после облака сразу упала"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сопоставь температуру и FPS после выезда."
         },
         {
           "id": "s9q3",
@@ -245,7 +254,8 @@
             "Сразу все настройки графики",
             "Участок трассы и погоду"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Как повторить тот же заезд с другим количеством пыли?"
         },
         {
           "id": "basis",

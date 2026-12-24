@@ -34,7 +34,8 @@
             "60"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Переведи срок из обещания в секунды."
         }
       ],
       "slide": "2"
@@ -54,7 +55,8 @@
             "Снижается",
             "Растёт"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Вспомни, почему смесь льда с солью может оставаться жидкой на морозе."
         }
       ],
       "slide": "3"
@@ -74,7 +76,8 @@
             "А и Г",
             "А и В"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сверь старт, объём и длительность до сравнения добавок."
         }
       ],
       "slide": "4"
@@ -110,7 +113,8 @@
             "2"
           ],
           "match": "quantity",
-          "unit": "°C"
+          "unit": "°C",
+          "retryHint": "В пробе А вычти конечное показание из начального."
         },
         {
           "id": "s5q2",
@@ -123,7 +127,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": "°C"
+          "unit": "°C",
+          "retryHint": "Найди разность замеров Г отдельно от А."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие две пробы покажут эффект добавления соли?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Почему солёная смесь может быть холоднее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-2-2.svg\" alt=\"Схема к заданию «Почему солёная смесь может быть холоднее?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что должно произойти за одну минуту?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-1-1.svg\" alt=\"Схема к заданию «Что должно произойти за одну минуту?». Открыть крупнее\"></a></figure></details>",
@@ -145,7 +150,8 @@
             "18"
           ],
           "match": "quantity",
-          "unit": "°C"
+          "unit": "°C",
+          "retryHint": "Считай значение Г в конце минуты вместо изменения за минуту."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. На сколько градусов остыл напиток?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">Через 60 с, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td><td>20</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td><td>9</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td><td>17</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td><td>18</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие две пробы покажут эффект добавления соли?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Почему солёная смесь может быть холоднее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-2-2.svg\" alt=\"Схема к заданию «Почему солёная смесь может быть холоднее?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что должно произойти за одну минуту?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-1-1.svg\" alt=\"Схема к заданию «Что должно произойти за одну минуту?». Открыть крупнее\"></a></figure></details>",
@@ -166,7 +172,8 @@
             "Разный объём",
             "Разная температура в начале"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сравни температуру напитка ещё до начала А и Б."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «В А и Б по 330 мл. Через минуту в А 20 °C, а в Б 9 °C. В этих пробах первая порога не достигла, вторая достигла. Разницу конечных температур можно отнести к соли.»</blockquote><blockquote>Ответ ИИ Б. «Сравню А и Г: по 330 мл и начальные 22 °C. За минуту снижение составило 2 и 4 °C. В Г с солью охлаждение сильнее, а конечные 18 °C выше заданных 10 °C.»</blockquote>",
@@ -193,7 +200,8 @@
             "Убрать соль",
             "Изменить время"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Как оставить единственным различием добавление соли?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. На сколько градусов остыл напиток?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">Через 60 с, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td><td>20</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td><td>9</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td><td>17</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td><td>18</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие две пробы покажут эффект добавления соли?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Смесь</th><th scope=\"col\">Объём, мл</th><th scope=\"col\">В начале, °C</th></tr></thead><tbody><tr><td>А</td><td>Без соли</td><td>330</td><td>22</td></tr><tr><td>Б</td><td>С солью</td><td>330</td><td>12</td></tr><tr><td>В</td><td>С солью</td><td>200</td><td>22</td></tr><tr><td>Г</td><td>С солью</td><td>330</td><td>22</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Почему солёная смесь может быть холоднее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-2-2.svg\" alt=\"Схема к заданию «Почему солёная смесь может быть холоднее?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что должно произойти за одну минуту?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/06/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/06/fig-1-1.svg\" alt=\"Схема к заданию «Что должно произойти за одну минуту?». Открыть крупнее\"></a></figure></details>",
@@ -214,7 +222,8 @@
             "Д и Е",
             "Д и Ж"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сначала исключи пробы с иным объёмом, затем сравни условия."
         },
         {
           "id": "s9q2",
@@ -227,7 +236,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": "°C"
+          "unit": "°C",
+          "retryHint": "Вычти температуру Ж через минуту из стартовой."
         },
         {
           "id": "s9q3",
@@ -238,7 +248,8 @@
             "Да",
             "Нет"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Проверь, включены ли 10 °C в обещанный предел."
         },
         {
           "id": "basis",

@@ -62,7 +62,8 @@
             "Отрицательный",
             "Положительный"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сложи заряды разных знаков, если их поровну."
         }
       ],
       "slide": "3"
@@ -83,7 +84,8 @@
             "13"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Считай только частицы на ткани, пропусти оставшиеся рядом."
         }
       ],
       "slide": "4"
@@ -118,7 +120,8 @@
             "Б и Г",
             "В и Г"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Проверь число движений у обеих тканей в паре."
         },
         {
           "id": "s5q2",
@@ -135,7 +138,8 @@
           "picks": [
             "4",
             "5"
-          ]
+          ],
+          "retryHint": "Найди самый маленький результат среди повторов для обработанного хлопка."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число запишем в журнал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему заряженная ткань притягивает нейтральную бумагу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure></details>",
@@ -156,7 +160,8 @@
             "Нет",
             "Да, только плюс"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Может ли нейтральная бумага притягиваться к зарядам разных знаков?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число запишем в журнал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему заряженная ткань притягивает нейтральную бумагу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure></details>",
@@ -176,7 +181,8 @@
             "Этими пробами при заданных условиях",
             "Всеми тканями при любой погоде"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Укажи в запросе, какими опытами ограничен вывод."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число запишем в журнал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему заряженная ткань притягивает нейтральную бумагу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure></details>",
@@ -219,7 +225,8 @@
             "К2 и К3",
             "К1 и К3"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сохрани расстояние и способ обработки при смене ткани."
         },
         {
           "id": "s9q2",
@@ -231,7 +238,8 @@
             "Нейлона",
             "Шерсти"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "На расстоянии 1 см сравни минимум одной ткани с максимумом другой."
         },
         {
           "id": "basis",

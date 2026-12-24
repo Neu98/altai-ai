@@ -33,7 +33,8 @@
             "Вес коробки",
             "Высоту полки"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какая запись различает подъёмы одной и той же работы?"
         }
       ],
       "slide": "2"
@@ -54,7 +55,8 @@
             "300"
           ],
           "match": "quantity",
-          "unit": "Дж"
+          "unit": "Дж",
+          "retryHint": "Перемножь вес и вертикальное перемещение."
         }
       ],
       "slide": "3"
@@ -75,7 +77,8 @@
             "5"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Вычти меньшее время подъёма из большего."
         }
       ],
       "slide": "4"
@@ -111,7 +114,8 @@
             "20"
           ],
           "match": "quantity",
-          "unit": "Вт"
+          "unit": "Вт",
+          "retryHint": "Раздели работу Б на секунды его подъёма."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Кто раньше достиг заданной высоты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-3-2.svg\" alt=\"Схема к заданию «Кто раньше достиг заданной высоты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какими должны быть условия испытания?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-1-1.svg\" alt=\"Схема к заданию «Какими должны быть условия испытания?». Открыть крупнее\"></a></figure></details>",
@@ -133,7 +137,8 @@
             "5"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Сравни длительности при одинаковой нагрузке."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Кто раньше достиг заданной высоты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-3-2.svg\" alt=\"Схема к заданию «Кто раньше достиг заданной высоты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какими должны быть условия испытания?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-1-1.svg\" alt=\"Схема к заданию «Какими должны быть условия испытания?». Открыть крупнее\"></a></figure></details>",
@@ -154,7 +159,8 @@
             "Поровну",
             "Б"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сопоставь работу за единицу времени у обоих механизмов."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «Оба выполнили по 300 Дж полезной работы. В А это заняло 10 с, в Б — 15 с. Средние полезные мощности равны 30 и 20 Вт соответственно».</blockquote>",
@@ -181,7 +187,8 @@
             "Разные единицы времени",
             "Разный вес"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сверь веса и высоты по двум роликам."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Что означают 30 Вт и 20 Вт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Работа, Дж</th><th scope=\"col\">Время, с</th><th scope=\"col\">Мощность, Вт</th></tr></thead><tbody><tr><td>А</td><td>300</td><td>10</td><td>300 ÷ 10 = 30</td></tr><tr><td>Б</td><td>300</td><td>15</td><td>300 ÷ 15 = 20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какова мощность подъёмника Б?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Вес, Н</th><th scope=\"col\">Высота, м</th><th scope=\"col\">Время, с</th></tr></thead><tbody><tr><td>А</td><td>200</td><td>1,5</td><td>10</td></tr><tr><td>Б</td><td>200</td><td>1,5</td><td>15</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Кто раньше достиг заданной высоты?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-3-2.svg\" alt=\"Схема к заданию «Кто раньше достиг заданной высоты?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какими должны быть условия испытания?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/27/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/27/fig-1-1.svg\" alt=\"Схема к заданию «Какими должны быть условия испытания?». Открыть крупнее\"></a></figure></details>",
@@ -203,7 +210,8 @@
             "20"
           ],
           "match": "quantity",
-          "unit": "Вт"
+          "unit": "Вт",
+          "retryHint": "Раздели работу груза 180 Н на время В."
         },
         {
           "id": "s9q2",
@@ -216,7 +224,8 @@
             "15"
           ],
           "match": "quantity",
-          "unit": "Вт"
+          "unit": "Вт",
+          "retryHint": "Используй высоту 1 м и длительность Г."
         },
         {
           "id": "s9q3",
@@ -228,7 +237,8 @@
             "Новое сравнение с грузом 360 Н",
             "Удвоение прежней мощности"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Есть ли сравнимые пробы при удвоенном весе?"
         },
         {
           "id": "basis",

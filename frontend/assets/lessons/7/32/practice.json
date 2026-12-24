@@ -32,7 +32,8 @@
             "Три запуска с 16 см на Б",
             "Только прежний журнал А"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сохранится ли результат прежнего старта на другой вставке?"
         }
       ],
       "slide": "2"
@@ -52,7 +53,8 @@
             "Шарик и вставку",
             "Высоту и вставку"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Что отличает серии при одной высоте старта?"
         }
       ],
       "slide": "3"
@@ -73,7 +75,8 @@
             "0"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "В строке Б для 16 см сравни остановки с флажком."
         }
       ],
       "slide": "4"
@@ -109,7 +112,8 @@
             "2"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Проверь каждый из запусков с 18 см."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Где останавливался шарик?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Сработает ли прежняя настройка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure></details>",
@@ -137,7 +141,8 @@
             "18",
             "20"
           ],
-          "pickSuffix": " см"
+          "pickSuffix": " см",
+          "retryHint": "Начни с низких стартов Б и ищи серию без промаха."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Где останавливался шарик?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Сработает ли прежняя настройка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure></details>",
@@ -158,7 +163,8 @@
             "Только результаты на А",
             "Результаты с меньших высот на Б"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Хватает ли проверки только выбранной высоты?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «На вставке Б при 20 см шарик трижды достиг флажка».</blockquote>",
@@ -208,7 +214,8 @@
             "2"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Учитывай и точное достижение флажка при 20 см."
         },
         {
           "id": "s9q2",
@@ -221,7 +228,8 @@
             "22 см",
             "Ни одна"
           ],
-          "answer": "3"
+          "answer": "3",
+          "retryHint": "Сопоставь число касаний с ограничением на высоту."
         },
         {
           "id": "basis",

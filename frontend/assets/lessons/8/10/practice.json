@@ -33,7 +33,8 @@
             "Поворот камеры",
             "Начало матча"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни движение картинки и момент реакции на команду."
         }
       ],
       "slide": "2"
@@ -52,7 +53,8 @@
             "Да",
             "Нет"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Зависит ли смена каждого кадра от ответа сервера?"
         }
       ],
       "slide": "3"
@@ -73,7 +75,8 @@
             "208"
           ],
           "match": "quantity",
-          "unit": "мс"
+          "unit": "мс",
+          "retryHint": "Найди пересечение 15 с и столбца пинга."
         },
         {
           "id": "s3q2",
@@ -86,7 +89,8 @@
             "60"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "На той же секунде прочти частоту кадров."
         }
       ],
       "slide": "4"
@@ -120,7 +124,8 @@
             "Нет",
             "Да"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сопоставь три показания в градусах у видеопроцессора."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что изменилось, когда игрок заметил задержку?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-3-3.svg\" alt=\"Схема к заданию «Что изменилось, когда игрок заметил задержку?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Из каких этапов складывается ожидание?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-2-2.svg\" alt=\"Схема к заданию «Из каких этапов складывается ожидание?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему ворота открылись с задержкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему ворота открылись с задержкой?». Открыть крупнее\"></a></figure></details>",
@@ -142,7 +147,8 @@
             "208"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Из прежнего ожидания вычти время в контрольной пробе."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Подходит ли прежняя версия о нагреве?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, с</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">GPU, °C</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>10</td><td>59</td><td>34</td><td>71</td><td>54</td></tr><tr><td>15</td><td>60</td><td>208</td><td>71</td><td>269</td></tr><tr><td>20</td><td>60</td><td>194</td><td>71</td><td>250</td></tr><tr><td>25</td><td>59</td><td>36</td><td>71</td><td>56</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось, когда игрок заметил задержку?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-3-3.svg\" alt=\"Схема к заданию «Что изменилось, когда игрок заметил задержку?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Из каких этапов складывается ожидание?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-2-2.svg\" alt=\"Схема к заданию «Из каких этапов складывается ожидание?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему ворота открылись с задержкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему ворота открылись с задержкой?». Открыть крупнее\"></a></figure></details>",
@@ -163,7 +169,8 @@
             "А",
             "Оба"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Кто сравнил матч и пробу с другим подключением?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «Температура GPU до жалобы и при ней держится около 71 °C, FPS почти прежний. По этим двум столбцам сбой отрисовки не подтверждается. Для проверки задержки команды нужно открыть сетевой журнал.»</blockquote><blockquote>Ответ ИИ Б. «При жалобе пинг вырос с 34 до 208 мс. При смене подключения уменьшилось время подтверждения. Эти наблюдения поддерживают версию о сетевом обмене в этом матче.»</blockquote>",
@@ -190,7 +197,8 @@
             "Б",
             "В"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Как отделить задержку до роутера от остальной сети?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Подходит ли прежняя версия о нагреве?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время, с</th><th scope=\"col\">FPS</th><th scope=\"col\">Пинг, мс</th><th scope=\"col\">GPU, °C</th><th scope=\"col\">До подтверждения, мс</th></tr></thead><tbody><tr><td>10</td><td>59</td><td>34</td><td>71</td><td>54</td></tr><tr><td>15</td><td>60</td><td>208</td><td>71</td><td>269</td></tr><tr><td>20</td><td>60</td><td>194</td><td>71</td><td>250</td></tr><tr><td>25</td><td>59</td><td>36</td><td>71</td><td>56</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось, когда игрок заметил задержку?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-3-3.svg\" alt=\"Схема к заданию «Что изменилось, когда игрок заметил задержку?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Из каких этапов складывается ожидание?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-2-2.svg\" alt=\"Схема к заданию «Из каких этапов складывается ожидание?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему ворота открылись с задержкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему ворота открылись с задержкой?». Открыть крупнее\"></a></figure></details>",
@@ -212,7 +220,8 @@
             "64"
           ],
           "match": "quantity",
-          "unit": "мс"
+          "unit": "мс",
+          "retryHint": "Сложи оба интервала обычной команды."
         },
         {
           "id": "s9q2",
@@ -225,7 +234,8 @@
             "224"
           ],
           "match": "quantity",
-          "unit": "мс"
+          "unit": "мс",
+          "retryHint": "Сложи время до отправки и после неё в медленной записи."
         },
         {
           "id": "s9q3",
@@ -237,7 +247,8 @@
             "После отправки",
             "До отправки"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Вычисли прибавку отдельно для каждого этапа."
         },
         {
           "id": "basis",

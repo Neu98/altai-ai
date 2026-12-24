@@ -63,7 +63,8 @@
             "12"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "На одном квадратном метре слой 1 мм даёт 1 литр воды."
         }
       ],
       "slide": "3"
@@ -83,7 +84,8 @@
             "В",
             "Д"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сравни показания дождемеров, не высоты точек."
         }
       ],
       "slide": "4"
@@ -119,7 +121,8 @@
             "8"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Вычти высоту В из высоты А."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Где за один интервал зарегистрировано больше осадков?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Место установки</th><th scope=\"col\">Осадки за 14:00–14:20, мм</th></tr></thead><tbody><tr><td>А</td><td>Верхний двор</td><td>12</td></tr><tr><td>В</td><td>У школы</td><td>12</td></tr><tr><td>Д</td><td>Соседний проезд</td><td>16</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что доказывает поток в кадре?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/21/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/21/fig-1-1.svg\" alt=\"Схема к заданию «Что доказывает поток в кадре?». Открыть крупнее\"></a></figure></details>",
@@ -140,7 +143,8 @@
             "Обе точки на одной высоте",
             "Путь идёт вверх"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сопоставь высоты Д и Б и направление спуска."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Где за один интервал зарегистрировано больше осадков?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Место установки</th><th scope=\"col\">Осадки за 14:00–14:20, мм</th></tr></thead><tbody><tr><td>А</td><td>Верхний двор</td><td>12</td></tr><tr><td>В</td><td>У школы</td><td>12</td></tr><tr><td>Д</td><td>Соседний проезд</td><td>16</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что доказывает поток в кадре?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/21/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/21/fig-1-1.svg\" alt=\"Схема к заданию «Что доказывает поток в кадре?». Открыть крупнее\"></a></figure></details>",
@@ -161,7 +165,8 @@
             "С дождемера Д после дождя",
             "С проезда Б–В во время дождя"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Ищи наблюдение за направлением потока между Б и школой."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ 1. «Дождемеры А и В зарегистрировали по 12 мм, а в Д выпало 16 мм. Показания у школы и во дворе равны. По одному журналу осадков источник потока на видео определить нельзя.»</blockquote><blockquote>Ответ ИИ 2. «По высотам возможен путь А–Б–В. Путь Д–Б–В потребовал бы подъёма на отрезке Д–Б. Это проверка по карте. Для подтверждения стока к школе нужно наблюдение на проезде Б–В во время дождя.»</blockquote>",
@@ -187,7 +192,8 @@
             "Нет",
             "Да"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Видно ли на участке Б–В, откуда пришла каждая часть воды?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Куда может потечь вода с верхнего двора?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/21/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/21/fig-5-2.svg\" alt=\"Схема к заданию «Куда может потечь вода с верхнего двора?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Где за один интервал зарегистрировано больше осадков?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Место установки</th><th scope=\"col\">Осадки за 14:00–14:20, мм</th></tr></thead><tbody><tr><td>А</td><td>Верхний двор</td><td>12</td></tr><tr><td>В</td><td>У школы</td><td>12</td></tr><tr><td>Д</td><td>Соседний проезд</td><td>16</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что доказывает поток в кадре?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/21/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/21/fig-1-1.svg\" alt=\"Схема к заданию «Что доказывает поток в кадре?». Открыть крупнее\"></a></figure></details>",
@@ -209,7 +215,8 @@
             "0"
           ],
           "match": "quantity",
-          "unit": "мм"
+          "unit": "мм",
+          "retryHint": "Возьми показания дождемеров М и К в миллиметрах и найди разницу."
         },
         {
           "id": "s9q2",
@@ -221,7 +228,8 @@
             "К–Л–М",
             "От Н через бордюр к М"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Проверь каждый переход пути от более высокой точки к более низкой."
         },
         {
           "id": "basis",

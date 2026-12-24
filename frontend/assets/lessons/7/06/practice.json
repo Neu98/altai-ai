@@ -54,7 +54,8 @@
             "Смещение середины вниз",
             "Расстояние между опорами"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сравни положение середины полки до нагрузки и под ней."
         }
       ],
       "slide": "3"
@@ -75,7 +76,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": "мм"
+          "unit": "мм",
+          "retryHint": "Возьми разность отсчётов по шкале."
         }
       ],
       "slide": "4"
@@ -96,7 +98,8 @@
             "32"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Вычти оба отступа от краёв полки."
         }
       ],
       "slide": "5"
@@ -116,7 +119,8 @@
             "2",
             "3"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сверь положение груза, опор и время ожидания."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Два отсчёта по шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Полка до и после установки груза</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure></details>",
@@ -160,7 +164,8 @@
             "5"
           ],
           "match": "quantity",
-          "unit": "мм"
+          "unit": "мм",
+          "retryHint": "В строке А найди изменение высоты середины."
         },
         {
           "id": "s7q2",
@@ -172,7 +177,8 @@
             "Б",
             "В"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Оставь полки, проходящие одновременно по массе и прогибу."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Расстояние между опорами</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-4-3.svg\" alt=\"Схема к заданию «Расстояние между опорами». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Два отсчёта по шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Полка до и после установки груза</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure></details>",
@@ -215,7 +221,8 @@
             "Выполнение обоих требований при 3 кг",
             "Прогиб при 3 кг"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какая характеристика Б не зависит от новой коробки?"
         },
         {
           "id": "s9q2",
@@ -228,7 +235,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": "кг"
+          "unit": "кг",
+          "retryHint": "Найди массу коробки после добавления книг."
         },
         {
           "id": "s9q3",
@@ -241,7 +249,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": "мм"
+          "unit": "мм",
+          "retryHint": "Прочти ограничение на прогиб для нового испытания."
         },
         {
           "id": "basis",

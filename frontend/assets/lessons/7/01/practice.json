@@ -60,7 +60,8 @@
             "6",
             "7",
             "8"
-          ]
+          ],
+          "retryHint": "Найди первый кадр, где правый край А уже не перед чертой."
         },
         {
           "id": "s2q2",
@@ -78,7 +79,8 @@
             "6",
             "7",
             "8"
-          ]
+          ],
+          "retryHint": "Проверь, остался ли зазор между Б и чертой на предыдущем кадре."
         },
         {
           "id": "check2",
@@ -89,7 +91,8 @@
             "Определить нельзя"
           ],
           "answer": "0",
-          "explanation": "В кадре 7 корпус А уже за линией, а корпус Б ещё до неё."
+          "explanation": "В кадре 7 корпус А уже за линией, а корпус Б ещё до неё.",
+          "retryHint": "Сопоставь номера первых пересечений А и Б."
         }
       ],
       "slide": "3"
@@ -109,7 +112,8 @@
             "Предположение",
             "Наблюдение"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Можно ли показать сказанное прямо на одном кадре?"
         },
         {
           "id": "s3q2",
@@ -121,7 +125,8 @@
             "Предположение",
             "Наблюдение"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Нужно ли сравнить моменты, чтобы установить порядок?"
         },
         {
           "id": "s3q3",
@@ -133,7 +138,8 @@
             "Вывод",
             "Наблюдение"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сколько участков забега показывает одна линия?"
         }
       ],
       "slide": "4"
@@ -153,7 +159,8 @@
             "2",
             "3"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Известно ли, что происходило между кадрами 17 и 18?"
         },
         {
           "id": "note4",
@@ -187,7 +194,8 @@
             "1"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "В столбце К1 вычти меньший номер из большего."
         },
         {
           "id": "s5q2",
@@ -200,7 +208,8 @@
             "1"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Сравни две отметки К2 по вертикали."
         },
         {
           "id": "s5q3",
@@ -212,7 +221,8 @@
             "Б на К3",
             "А на К3"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Найди незаполненную ячейку на пересечении команды и линии."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",
@@ -233,7 +243,8 @@
             "2",
             "3"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Что позволит найти первый кадр и проверить соседний?"
         },
         {
           "id": "note6",
@@ -275,7 +286,8 @@
             "37",
             "38"
           ],
-          "pickPrefix": "Кадр "
+          "pickPrefix": "Кадр ",
+          "retryHint": "Следи только за передним краем корпуса Б у К3."
         },
         {
           "id": "check7a",
@@ -286,7 +298,8 @@
             "И корпус Б, и палочка"
           ],
           "answer": "1",
-          "explanation": "Смотри на передний край корпуса. За линией пока только палочка."
+          "explanation": "Смотри на передний край корпуса. За линией пока только палочка.",
+          "retryHint": "Различи палочку и корпус на кадре 36."
         },
         {
           "id": "check7b",
@@ -297,7 +310,8 @@
             "37"
           ],
           "answer": "2",
-          "explanation": "Непосредственно перед кадром 38 идёт кадр 37."
+          "explanation": "Непосредственно перед кадром 38 идёт кадр 37.",
+          "retryHint": "Отступи на один кадр назад от первого пересечения Б."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Запись тренера</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>Уточняем</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",
@@ -318,7 +332,8 @@
             "К1–К2",
             "К2–К3"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Между какими соседними линиями разность увеличилась?"
         },
         {
           "id": "check8",
@@ -329,7 +344,8 @@
             "С 1 шага до 4"
           ],
           "answer": "2",
-          "explanation": "Сравниваем разницу на К2 и К3. На К2 это 1 шаг, на К3 — 4."
+          "explanation": "Сравниваем разницу на К2 и К3. На К2 это 1 шаг, на К3 — 4.",
+          "retryHint": "Прочти разрывы в порядке движения от К2 к К3."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Кадр К3</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-7-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-7-4.svg\" alt=\"Схема к заданию «Кадр К3». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 5. Запись тренера</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>Уточняем</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",
@@ -350,7 +366,8 @@
             "Первой была А",
             "Порядок неизвестен"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Позволяет ли положение в кадре 17 восстановить порядок пересечения?"
         },
         {
           "id": "s9q2",
@@ -362,7 +379,8 @@
             "18 и 19",
             "12 и 13"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Ищи номера строго между двумя сохранившимися кадрами."
         },
         {
           "id": "basis",

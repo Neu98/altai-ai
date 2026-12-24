@@ -33,7 +33,8 @@
             "Б",
             "В обоих"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Проследи, продолжается ли полоса за краем плаката."
         }
       ],
       "slide": "2"
@@ -53,7 +54,8 @@
             "Будет одинаковым",
             "2"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни, сколько света попадёт за одно и то же время."
         }
       ],
       "slide": "3"
@@ -73,7 +75,8 @@
             "5 и 6",
             "3 и 4"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сверь шаг начала каждой группы с минимумом освещения."
         }
       ],
       "slide": "4"
@@ -108,7 +111,8 @@
             "Б и В",
             "А и Б"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сохрани источник света и измени начало выдержки."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. В каком порядке камера собирает кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-3-2.svg\" alt=\"Схема к заданию «В каком порядке камера собирает кадр?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th><th scope=\"col\">7</th><th scope=\"col\">8</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему полосы попали в кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-1-1.svg\" alt=\"Схема к заданию «Почему полосы попали в кадр?». Открыть крупнее\"></a></figure></details>",
@@ -134,7 +138,8 @@
           "picks": [
             "2",
             "8"
-          ]
+          ],
+          "retryHint": "Найди шаг, в который снимали нижние строки."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. В каком порядке камера собирает кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-3-2.svg\" alt=\"Схема к заданию «В каком порядке камера собирает кадр?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th><th scope=\"col\">7</th><th scope=\"col\">8</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему полосы попали в кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-1-1.svg\" alt=\"Схема к заданию «Почему полосы попали в кадр?». Открыть крупнее\"></a></figure></details>",
@@ -155,7 +160,8 @@
             "Смена уровня с 2 на 8",
             "Ровный кадр"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сравни запись о лампе в В с видом кадра."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «В записи В кадр ровный. Все группы строк начали выдержку в один момент и получили одинаковый уровень света. По журналу лампа продолжала пульсировать».</blockquote><blockquote>Ответ ИИ Б. «В записи Б появилась полоса. В записи В она исчезла. Кадр В выглядит ровным, поэтому в этой записи лампа светила постоянно».</blockquote>",
@@ -182,7 +188,8 @@
             "1, 2, 5 и 6",
             "Все шесть"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Учти сдвиг начала второй пробы относительно цикла."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие две записи помогут проверить причину?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Свет</th><th scope=\"col\">Начало выдержки</th><th scope=\"col\">Вид кадра</th></tr></thead><tbody><tr><td>А</td><td>Дневной, постоянный</td><td>По очереди</td><td>Ровный</td></tr><tr><td>Б</td><td>Лампа, уровень меняется</td><td>По очереди</td><td>С полосой</td></tr><tr><td>В</td><td>Та же лампа, свет меняется</td><td>Одновременно</td><td>Ровный в каждом кадре</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. В каком порядке камера собирает кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-3-2.svg\" alt=\"Схема к заданию «В каком порядке камера собирает кадр?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Шаг времени</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th><th scope=\"col\">5</th><th scope=\"col\">6</th><th scope=\"col\">7</th><th scope=\"col\">8</th></tr></thead><tbody><tr><td>Уровень света</td><td>8</td><td>8</td><td>2</td><td>2</td><td>8</td><td>8</td><td>2</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему полосы попали в кадр?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/03/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/03/fig-1-1.svg\" alt=\"Схема к заданию «Почему полосы попали в кадр?». Открыть крупнее\"></a></figure></details>",
@@ -203,7 +210,8 @@
             "1, 3 и 5",
             "2, 4 и 6"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "На какие строки попали шаги с меньшим светом?"
         },
         {
           "id": "s9q2",
@@ -220,7 +228,8 @@
           "picks": [
             "3",
             "7"
-          ]
+          ],
+          "retryHint": "Прочти значение шага 4 для общего старта всех строк."
         },
         {
           "id": "basis",

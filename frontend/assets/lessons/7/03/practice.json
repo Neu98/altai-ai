@@ -54,7 +54,8 @@
             "2",
             "3"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Ищи то, что видно без ожидания."
         },
         {
           "id": "s2q2",
@@ -66,7 +67,8 @@
             "2",
             "3"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Найди предположение о будущем оттенке."
         }
       ],
       "slide": "3"
@@ -86,7 +88,8 @@
             "Осталась прежней",
             "Уменьшилась"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни границы цвета в начале и конце."
         }
       ],
       "slide": "4"
@@ -107,7 +110,8 @@
             "6"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Считай точки за разделителем на последнем рисунке."
         }
       ],
       "slide": "5"
@@ -127,7 +131,8 @@
             "Объём воды",
             "Время наблюдения"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сопоставь действия с двумя порциями."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Три кадра одного образца</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/03/fig-3-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/03/fig-3-1.svg\" alt=\"Схема к заданию «Три кадра одного образца». Открыть крупнее\"></a></figure></details>",
@@ -148,7 +153,8 @@
             "2",
             "3"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Ищи запрос с указанием места и времени сравнения окраски."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Три кадра одного образца</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/03/fig-3-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/03/fig-3-1.svg\" alt=\"Схема к заданию «Три кадра одного образца». Открыть крупнее\"></a></figure></details>",
@@ -169,7 +175,8 @@
             "В первом",
             "Во втором"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сравни верх и низ внутри каждого стакана."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Как движутся частицы</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/03/fig-4-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/03/fig-4-2.svg\" alt=\"Схема к заданию «Как движутся частицы». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Три кадра одного образца</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/03/fig-3-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/03/fig-3-1.svg\" alt=\"Схема к заданию «Три кадра одного образца». Открыть крупнее\"></a></figure></details>",
@@ -212,7 +219,8 @@
             "Б",
             "А"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Какой кувшин выглядит одинаково по всей высоте?"
         },
         {
           "id": "s9q2",
@@ -224,7 +232,8 @@
             "Сравнить верх и низ при прежнем освещении",
             "Посмотреть только на дно"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Повтори сравнение оттенков в двух частях кувшина."
         },
         {
           "id": "basis",

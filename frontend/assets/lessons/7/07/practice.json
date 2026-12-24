@@ -55,7 +55,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": "км"
+          "unit": "км",
+          "retryHint": "Поднимись от шестой минуты до линии графика."
         }
       ],
       "slide": "3"
@@ -76,7 +77,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": "мин"
+          "unit": "мин",
+          "retryHint": "Найди длительность горизонтального участка."
         },
         {
           "id": "s3q2",
@@ -89,7 +91,8 @@
             "12"
           ],
           "match": "quantity",
-          "unit": "мин"
+          "unit": "мин",
+          "retryHint": "Исключи остановки из общей длительности."
         }
       ],
       "slide": "4"
@@ -110,7 +113,8 @@
             "16"
           ],
           "match": "quantity",
-          "unit": "мин"
+          "unit": "мин",
+          "retryHint": "У маршрута А вычти начало ожидания из его конца."
         }
       ],
       "slide": "5"
@@ -131,7 +135,8 @@
             "24"
           ],
           "match": "quantity",
-          "unit": "мин"
+          "unit": "мин",
+          "retryHint": "Сложи длительности наклонных участков графика Б."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
@@ -152,7 +157,8 @@
             "С наклоном вверх",
             "Вертикально"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Меняется ли пройденный путь при ожидании?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
@@ -173,7 +179,8 @@
             "Только Б",
             "Оба"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сопоставь конец каждого графика со сроком встречи."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Маршрут Б</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-5-4.svg\" alt=\"Схема к заданию «Маршрут Б». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
@@ -201,7 +208,8 @@
             "2"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Вычти прибытие Б из времени встречи."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Кто приедет раньше</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Маршрут</th><th scope=\"col\">Движение в автобусах</th><th scope=\"col\">Ожидание пересадки</th></tr></thead><tbody><tr><td>А</td><td>18 мин</td><td>16 мин</td></tr><tr><td>Б</td><td>24 мин</td><td>4 мин</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Маршрут Б</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-5-4.svg\" alt=\"Схема к заданию «Маршрут Б». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
@@ -223,7 +231,8 @@
             "7"
           ],
           "match": "quantity",
-          "unit": "мин"
+          "unit": "мин",
+          "retryHint": "Отсчитай минуты между прибытием и новым отправлением."
         },
         {
           "id": "s9q2",
@@ -235,7 +244,8 @@
             "08:28",
             "08:34"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Прибавь к новому отправлению Б оставшиеся минуты движения."
         },
         {
           "id": "s9q3",
@@ -247,7 +257,8 @@
             "Только Б",
             "Только А"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Снова проверь оба маршрута по сроку 08:30."
         },
         {
           "id": "basis",

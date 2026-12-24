@@ -33,7 +33,8 @@
             "Влага есть у пальцев",
             "Протекает шов"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Что известно о месте пятна до поиска причины?"
         }
       ],
       "slide": "2"
@@ -53,7 +54,8 @@
             "Не меняется",
             "Уменьшается"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Как меняется высота воды над швом?"
         }
       ],
       "slide": "3"
@@ -73,7 +75,8 @@
             "А и В",
             "А и Б"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Ищи различие только в защите шва."
         },
         {
           "id": "s3q2",
@@ -85,7 +88,8 @@
             "А и В",
             "А и Б"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "В какой паре меняли только защиту ткани?"
         }
       ],
       "slide": "4–5"
@@ -120,7 +124,8 @@
             "Обе",
             "Шва"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Сверь состояние салфетки с накладкой и без неё."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какая пара подходит для проверки шва?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td></tr><tr><td>Б</td><td>Закрыт только шов</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-3-3.svg\" alt=\"Схема к заданию «Какая пара подходит для проверки шва?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что нужно изменить, чтобы проверить один путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-2-2.svg\" alt=\"Схема к заданию «Что нужно изменить, чтобы проверить один путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли мокрое пятно, откуда пришла вода?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли мокрое пятно, откуда пришла вода?». Открыть крупнее\"></a></figure></details>",
@@ -141,7 +146,8 @@
             "Через ткань",
             "Сверху через отверстие"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Какая зона открыта в одной из проб Г и Д?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Какая накладка изменила результат в нижней пробе?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th><th scope=\"col\">Салфетка после</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td><td>Влажная</td></tr><tr><td>Б</td><td>Закрыт только шов</td><td>Сухая</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td><td>Влажная</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какая пара подходит для проверки шва?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Что защищено от воды</th></tr></thead><tbody><tr><td>А</td><td>Шов и ткань открыты</td></tr><tr><td>Б</td><td>Закрыт только шов</td></tr><tr><td>В</td><td>Закрыт только участок ткани</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-3-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-3-3.svg\" alt=\"Схема к заданию «Какая пара подходит для проверки шва?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что нужно изменить, чтобы проверить один путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-2-2.svg\" alt=\"Схема к заданию «Что нужно изменить, чтобы проверить один путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Показывает ли мокрое пятно, откуда пришла вода?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/12/fig-1-1.svg\" alt=\"Схема к заданию «Показывает ли мокрое пятно, откуда пришла вода?». Открыть крупнее\"></a></figure></details>",
@@ -162,7 +168,8 @@
             "Б",
             "А"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Проверь, где разделяют учебные испытания и случай из ролика."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «Сравнение А и Б поддерживает версию о шве при погружении на 2 см. Г и Д показывают возможность попадания воды сверху при брызгах. В исходной ситуации действовали оба условия.»</blockquote><blockquote>Ответ ИИ Б. «В Б после защиты шва салфетка осталась сухой. Это указывает на роль шва в пробе погружения. Сухая салфетка даёт основание считать шов главным путём и в исходной ситуации с брызгами.»</blockquote>",
@@ -211,7 +218,8 @@
             "Е и Ж",
             "Ж и К"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сначала оставь одинаковое погружение, затем проверь защиту ткани."
         },
         {
           "id": "s9q2",
@@ -223,7 +231,8 @@
             "Глубину",
             "Время"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сравни отметки воды у К и Е."
         },
         {
           "id": "s9q3",
@@ -241,7 +250,8 @@
             "1",
             "2"
           ],
-          "pickSuffix": " см"
+          "pickSuffix": " см",
+          "retryHint": "Восстанови уровень воды из Е при сохранении накладки К."
         },
         {
           "id": "basis",

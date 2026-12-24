@@ -33,7 +33,8 @@
             "Жёлтый оттенок",
             "Оба признака"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сопоставь видимые следы до чистки и после неё."
         }
       ],
       "slide": "2"
@@ -82,7 +83,8 @@
             "Чтобы сменить свет",
             "Влага меняет вид поверхности"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Может ли влажный участок выглядеть иначе, чем сухой?"
         }
       ],
       "slide": "4"
@@ -117,7 +119,8 @@
             "Б",
             "Оба"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сравни остаточный оттенок участков после высыхания."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что чистка изменила в открытой зоне?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Когда сняли участок А</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Оттенок</th></tr></thead><tbody><tr><td>До чистки</td><td>Серые точки</td><td>Желтоватый</td></tr><tr><td>После чистки и высыхания</td><td>Точки не видны</td><td>Желтоватый</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Исчезнет ли желтизна после чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-1-1.svg\" alt=\"Схема к заданию «Исчезнет ли желтизна после чистки?». Открыть крупнее\"></a></figure></details>",
@@ -138,7 +141,8 @@
             "Только налёт",
             "Только изменение пластика"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Можно ли по цвету после чистки понять, где осталась желтизна — на поверхности или в самом пластике?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 5. Чем участок под накладкой отличается от открытого?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-5-2.svg\" alt=\"Схема к заданию «Чем участок под накладкой отличается от открытого?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что чистка изменила в открытой зоне?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Когда сняли участок А</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Оттенок</th></tr></thead><tbody><tr><td>До чистки</td><td>Серые точки</td><td>Желтоватый</td></tr><tr><td>После чистки и высыхания</td><td>Точки не видны</td><td>Желтоватый</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Исчезнет ли желтизна после чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-1-1.svg\" alt=\"Схема к заданию «Исчезнет ли желтизна после чистки?». Открыть крупнее\"></a></figure></details>",
@@ -159,7 +163,8 @@
             "Цвет фотографии",
             "Загрязнения"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Подумай, что ещё не попадало на поверхность под накладкой."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ 1. «После чистки в А исчезли серые точки, а желтоватый фон остался. Б почти бесцветный. По этой разнице можно считать установленным, что пожелтение шло внутри пластика.»</blockquote><blockquote>Ответ ИИ 2. «Накладка могла экранировать свет. Различие между А и Б согласуется с влиянием света. При этом свет важнее загрязнений, потому что после чистки оттенок открытого участка сохранился.»</blockquote>",
@@ -185,7 +190,8 @@
             "Цвет в толще пластика",
             "Цвет лишь у поверхности"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Как выглядел бы материал после снятия всего наружного слоя налёта?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 6. Объясняет ли накладка причину желтизны?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">До чистки</th><th scope=\"col\">После чистки и высыхания</th></tr></thead><tbody><tr><td>А. Открытый</td><td>Серые точки, желтоватый фон</td><td>Точек нет, желтоватый фон</td></tr><tr><td>Б. Был под накладкой</td><td>Почти бесцветный</td><td>Почти бесцветный</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Чем участок под накладкой отличается от открытого?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-5-2.svg\" alt=\"Схема к заданию «Чем участок под накладкой отличается от открытого?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что чистка изменила в открытой зоне?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Когда сняли участок А</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Оттенок</th></tr></thead><tbody><tr><td>До чистки</td><td>Серые точки</td><td>Желтоватый</td></tr><tr><td>После чистки и высыхания</td><td>Точки не видны</td><td>Желтоватый</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Исчезнет ли желтизна после чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-1-1.svg\" alt=\"Схема к заданию «Исчезнет ли желтизна после чистки?». Открыть крупнее\"></a></figure></details>",
@@ -206,7 +212,8 @@
             "Л",
             "М"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Сравни границы полоски на каждом участке до и после."
         },
         {
           "id": "s9q2",
@@ -218,7 +225,8 @@
             "М пожелтел",
             "Фон Л сохранился"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Проверь, остались ли следы хотя бы на одном участке."
         },
         {
           "id": "basis",

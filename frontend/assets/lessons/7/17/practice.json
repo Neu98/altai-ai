@@ -55,7 +55,8 @@
             "1,5"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Вычти отметку А из отметки воды."
         }
       ],
       "slide": "3"
@@ -75,7 +76,8 @@
             "Выхода А",
             "Поверхности воды"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какая отметка не входит ни в один перепад?"
         }
       ],
       "slide": "4"
@@ -95,7 +97,8 @@
             "А",
             "Одинаково"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Сравни высоты воды над кранами."
         }
       ],
       "slide": "5"
@@ -116,7 +119,8 @@
             "15000"
           ],
           "match": "quantity",
-          "unit": "Па"
+          "unit": "Па",
+          "retryHint": "Умножь перепад до А на коэффициент для воды."
         },
         {
           "id": "s5q2",
@@ -129,7 +133,8 @@
             "6000"
           ],
           "match": "quantity",
-          "unit": "Па"
+          "unit": "Па",
+          "retryHint": "Для Б сначала отсчитай высоту от его выхода."
         }
       ],
       "deferFeedback": true,
@@ -150,7 +155,8 @@
             "А",
             "Б"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Найди запрос, который учитывает обе высоты грядок."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Что считаем на схеме</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-3-2.svg\" alt=\"Схема к заданию «Что считаем на схеме». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему вода идёт по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-1-1.svg\" alt=\"Схема к заданию «Почему вода идёт по-разному?». Открыть крупнее\"></a></figure></details>",
@@ -172,7 +178,8 @@
             "0,6"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "От какой точки начинается столб воды над Б?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «Высота столба у выхода А равна 1,50 м, у Б — 0,60 м. При принятом в модели значении ρg = 10 000 Н/м³ давления равны 15 000 и 6 000 Па соответственно».</blockquote>",
@@ -204,7 +211,8 @@
             "У обоих",
             "Только у Б"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Для каких выходов поверхность воды всё ещё выше крана?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Что показывает высота до дна</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что обозначено на схеме</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>Поверхность воды</td><td>1,80</td></tr><tr><td>Выход А у нижней грядки</td><td>0,30</td></tr><tr><td>Выход Б у верхней грядки</td><td>1,20</td></tr><tr><td>Дно бака</td><td>0,60</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Два выхода и два расчёта</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что обозначено на схеме</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>Поверхность воды</td><td>1,80</td></tr><tr><td>Выход А у нижней грядки</td><td>0,30</td></tr><tr><td>Выход Б у верхней грядки</td><td>1,20</td></tr><tr><td>Дно бака</td><td>0,60</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что считаем на схеме</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-3-2.svg\" alt=\"Схема к заданию «Что считаем на схеме». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему вода идёт по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-1-1.svg\" alt=\"Схема к заданию «Почему вода идёт по-разному?». Открыть крупнее\"></a></figure></details>",
@@ -226,7 +234,8 @@
             "14000"
           ],
           "match": "quantity",
-          "unit": "Па"
+          "unit": "Па",
+          "retryHint": "Вычти отметку А из 2 м до расчёта давления."
         },
         {
           "id": "s9q2",
@@ -239,7 +248,8 @@
             "0,3"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Сравни высоту воды с новым положением Б."
         },
         {
           "id": "s9q3",
@@ -252,7 +262,8 @@
             "3000"
           ],
           "match": "quantity",
-          "unit": "Па"
+          "unit": "Па",
+          "retryHint": "Используй перепад до Б вместо высоты выхода от земли."
         },
         {
           "id": "basis",

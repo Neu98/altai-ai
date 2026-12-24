@@ -54,7 +54,8 @@
             "Высоту борта над водой",
             "Осадку после загрузки"
           ],
-          "answer": "2"
+          "answer": "2",
+          "retryHint": "Найди начало и конец отрезка у деления 7."
         }
       ],
       "slide": "3"
@@ -75,7 +76,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Прочти шкалу до установки ящика."
         }
       ],
       "slide": "4"
@@ -118,7 +120,8 @@
             "3"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Из осадки с грузом вычти первоначальную."
         },
         {
           "id": "s5q2",
@@ -131,7 +134,8 @@
             "5"
           ],
           "match": "quantity",
-          "unit": "см"
+          "unit": "см",
+          "retryHint": "Из всей высоты корпуса вычти погружённую часть."
         }
       ],
       "deferFeedback": true,
@@ -153,7 +157,8 @@
             "А",
             "Для обоих"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какой вопрос требует сравнить лодку до и после?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Читаем два кадра по одной шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-3-2.svg\" alt=\"Схема к заданию «Читаем два кадра по одной шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось после загрузки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось после загрузки?». Открыть крупнее\"></a></figure></details>",
@@ -174,7 +179,8 @@
             "Объём груза",
             "Изменение осадки"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Отметь на шкале участок между водой и верхом борта."
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ для проверки. «До загрузки осадка 4 см, после — 7 см. Она увеличилась на 3 см. После загрузки над водой осталось 12 − 7 = 5 см борта».</blockquote>",
@@ -206,7 +212,8 @@
             "Один",
             "Два"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Проверяй оставшийся борт после каждого ящика."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 7. Что означает отметка 7 см</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние лодки</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>4</td><td>12</td></tr><tr><td>С ящиком</td><td>7</td><td>12</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Одна шкала и две разности</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние лодки</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>4</td><td>12</td></tr><tr><td>С ящиком</td><td>7</td><td>12</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Читаем два кадра по одной шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-3-2.svg\" alt=\"Схема к заданию «Читаем два кадра по одной шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось после загрузки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось после загрузки?». Открыть крупнее\"></a></figure></details>",
@@ -228,7 +235,8 @@
             "4"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Сравни погружение макета при двух загрузках."
         },
         {
           "id": "s9q2",
@@ -241,7 +249,8 @@
             "6"
           ],
           "match": "quantity",
-          "unit": ""
+          "unit": "",
+          "retryHint": "Вычти новую осадку из высоты 15 см."
         },
         {
           "id": "s9q3",
@@ -253,7 +262,8 @@
             "Да, ровно на границе",
             "Да, с запасом"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Дотягивает ли свободный борт до минимума?"
         },
         {
           "id": "basis",

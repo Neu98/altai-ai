@@ -62,7 +62,8 @@
             "Приложение",
             "Спутники"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Различи запись точек и построение линии на карте."
         }
       ],
       "slide": "3"
@@ -92,7 +93,8 @@
             "5",
             "6"
           ],
-          "pickPrefix": "Точка "
+          "pickPrefix": "Точка ",
+          "retryHint": "Проследи, какой номер окружён стенами дома."
         },
         {
           "id": "s3q2",
@@ -114,7 +116,8 @@
             "40",
             "50"
           ],
-          "pickSuffix": " с"
+          "pickSuffix": " с",
+          "retryHint": "Найди в журнале время номера внутри контура."
         }
       ],
       "slide": "4"
@@ -150,7 +153,8 @@
             "40"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Сравни только вторые координаты точек."
         },
         {
           "id": "s5q2",
@@ -163,7 +167,8 @@
             "30"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Умножь предельную скорость на десять секунд."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 2. Откуда на карте берутся точки и линия?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что удивило бегуна на карте?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure></details>",
@@ -185,7 +190,8 @@
             "20"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Проверь, какая координата меняется от 2 до 4."
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какая запись оказалась внутри дома?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>10</td><td>20</td></tr><tr><td>2</td><td>10</td><td>30</td><td>20</td></tr><tr><td>3</td><td>20</td><td>60</td><td>60</td></tr><tr><td>4</td><td>30</td><td>50</td><td>20</td></tr><tr><td>5</td><td>40</td><td>70</td><td>20</td></tr><tr><td>6</td><td>50</td><td>90</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Откуда на карте берутся точки и линия?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что удивило бегуна на карте?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure></details>",
@@ -205,7 +211,8 @@
             "Да, это отражение сигнала",
             "Нет"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Доказывает ли странная координата причину сбоя?"
         }
       ],
       "revealContent": "<blockquote>Ответ ИИ А. «За 10 секунд смещение по y от соседней отметки до точки 3 составило 40 м при пределе пути 30 м. Точку 3 исключаю, а линия между соседними точками теперь точно показывает маршрут.»</blockquote><blockquote>Ответ ИИ Б. «Точка 3 попала внутрь контура дома, хотя маршрут описан как уличный. Отметку стоит проверить. По её положению можно установить, что причиной ошибки был сигнал, отражённый от стены.»</blockquote>",
@@ -232,7 +239,8 @@
             "Координаты только Г и Д",
             "Более толстая линия"
           ],
-          "answer": "0"
+          "answer": "0",
+          "retryHint": "Какая независимая запись покажет поворот между Г и Д?"
         }
       ],
       "reference": "<details class=\"case-reference\"><summary>Экран 3. Какая запись оказалась внутри дома?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>10</td><td>20</td></tr><tr><td>2</td><td>10</td><td>30</td><td>20</td></tr><tr><td>3</td><td>20</td><td>60</td><td>60</td></tr><tr><td>4</td><td>30</td><td>50</td><td>20</td></tr><tr><td>5</td><td>40</td><td>70</td><td>20</td></tr><tr><td>6</td><td>50</td><td>90</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Откуда на карте берутся точки и линия?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что удивило бегуна на карте?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure></details>",
@@ -254,7 +262,8 @@
             "15"
           ],
           "match": "quantity",
-          "unit": "м"
+          "unit": "м",
+          "retryHint": "Умножь допустимую скорость на интервал К–Л."
         },
         {
           "id": "s9q2",
@@ -266,7 +275,8 @@
             "Л",
             "М"
           ],
-          "answer": "1"
+          "answer": "1",
+          "retryHint": "Проверь оба соседних смещения для каждой подозрительной отметки."
         },
         {
           "id": "basis",
