@@ -1,0 +1,274 @@
+{
+  "grade": 8,
+  "lesson": 2,
+  "title": "Пауэрбанк на 20 000 мА·ч зарядит телефон на 5 000 мА·ч четыре раза?",
+  "theme": "Ёмкость, запас энергии и потери",
+  "summary": "Достаточно ли разделить два числа?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_02_8_klass.docx",
+    "sha256": "1bc54db442a04dd29b9a5a50ae9169d62b438001b8bb72a385cb2ea9da6617e2",
+    "materials": {
+      "handout-1.pdf": "9e77872e8fc3db4eb370489e499b79ab21b6b59f99bf02b66ca5b5fb627b1a47",
+      "scenario.pdf": "aad409554dfd96d6098ba1ab45b7725d61cf35c6b402591d8598c9fc314740c6",
+      "presentation.pdf": "01889d26c2364841dee1bbc508656f6add98f8b72e71cb8d9793323bc1a7723b",
+      "handout-1.docx": "f2b7e37642634346675f3f16bec32900834ffd1ad2e9d5014ff9fb7e4b8ad7a1",
+      "presentation.pptx": "08ddb7fd6d8dc67ecb73885bfdc9aa5b86d1e9f9b822c3c7e246804bf1c11b67",
+      "scenario.docx": "1bc54db442a04dd29b9a5a50ae9169d62b438001b8bb72a385cb2ea9da6617e2"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Достаточно ли разделить два числа?",
+      "body": "<p>Перед поездкой в чате написали «20 000 делим на 5 000. Значит, пауэрбанка хватит ровно на четыре полные зарядки». Рассмотрите две надписи и скажите, что уже известно.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли разделить два числа?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "check1",
+          "title": "Чему равно 20 000 ÷ 5 000?",
+          "options": [
+            "0,25",
+            "4",
+            "15 000"
+          ],
+          "answer": "1",
+          "explanation": "5 000 × 4 = 20 000. Само деление ещё не доказывает обещание из чата."
+        },
+        {
+          "id": "note1x1",
+          "title": "Какое число ещё понадобится?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Как перейти от мА·ч к Вт·ч?",
+      "body": "<p>Тысяча миллиампер-часов равна одному ампер-часу. Для оценки энергии батареи нужно ёмкость в А·ч умножить на её номинальное напряжение в В. Результат выражают в Вт·ч.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Ёмкость 5 000 мА·ч в А·ч",
+          "explanation": "Раздели число миллиампер-часов на тысячу.",
+          "reviewLabel": "Ёмкость 5 000 мА·ч в А·ч",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что указано в паспорте пауэрбанка?",
+      "body": "<p>В паспорте модели PB200LZM есть данные о батарее и выходе USB. Найдите напряжение для каждой строки и переведите обе ёмкости в А·ч.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-3-2.svg\" alt=\"Схема к заданию «Что указано в паспорте пауэрбанка?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Ёмкость, мА·ч</th><th scope=\"col\">Напряжение, В</th></tr></thead><tbody><tr><td>Внутренняя батарея</td><td>20 000</td><td>3,7</td></tr><tr><td>Выход USB</td><td>12 000</td><td>5,1</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Ёмкость на выходе USB в А·ч",
+          "explanation": "Используй строку для 5,1 В и раздели 12 000 на тысячу.",
+          "reviewLabel": "Ёмкость на выходе USB в А·ч",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Что получим в ватт-часах?",
+      "body": "<p>Вычислите энергию для двух строк паспорта. Назовите, какая оценка относится к батарее, а какая — к выходу при указанных условиях.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "На что хватит 60 Вт·ч?",
+      "body": "<p>В учебном журнале на выходе USB измерили две величины. Это доступный запас и расход на одну зарядку телефона от 0 до 100 %. Сначала рассчитайте для телефона с выключенным экраном.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Режим телефона</th><th scope=\"col\">Доступно на выходе, Вт·ч</th><th scope=\"col\">Нужно на зарядку, Вт·ч</th></tr></thead><tbody><tr><td>Экран выключен</td><td>60</td><td>22</td></tr><tr><td>Игра запущена</td><td>60</td><td>32</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Полных зарядок с выключенным экраном",
+          "explanation": "Две требуют 44 Вт·ч, а три — уже 66 Вт·ч.",
+          "reviewLabel": "Полных зарядок с выключенным экраном",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s5q2",
+          "title": "Остаток после этих полных зарядок, Вт·ч",
+          "explanation": "Из запаса 60 Вт·ч вычти дважды по 22 Вт·ч.",
+          "reviewLabel": "Остаток после этих полных зарядок, Вт·ч",
+          "mode": "short",
+          "answer": "16",
+          "accepted": [
+            "16"
+          ],
+          "match": "quantity",
+          "unit": "Вт·ч"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что указано в паспорте пауэрбанка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-3-2.svg\" alt=\"Схема к заданию «Что указано в паспорте пауэрбанка?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Ёмкость, мА·ч</th><th scope=\"col\">Напряжение, В</th></tr></thead><tbody><tr><td>Внутренняя батарея</td><td>20 000</td><td>3,7</td></tr><tr><td>Выход USB</td><td>12 000</td><td>5,1</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли разделить два числа?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли разделить два числа?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что изменится, если играть во время зарядки?",
+      "body": "<p>Сравните строку «Игра запущена» с предыдущей. Укажите число полных зарядок и посчитайте, сколько энергии останется.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Режим телефона</th><th scope=\"col\">Доступно на выходе, Вт·ч</th><th scope=\"col\">Нужно на зарядку, Вт·ч</th></tr></thead><tbody><tr><td>Экран выключен</td><td>60</td><td>22</td></tr><tr><td>Игра запущена</td><td>60</td><td>32</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Полных зарядок во время игры",
+          "explanation": "Для двух нужно 64 Вт·ч при доступных 60 Вт·ч.",
+          "reviewLabel": "Полных зарядок во время игры",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s6q2",
+          "title": "Остаток в игровом режиме, Вт·ч",
+          "explanation": "Вычти 32 Вт·ч из 60 Вт·ч.",
+          "reviewLabel": "Остаток в игровом режиме, Вт·ч",
+          "mode": "short",
+          "answer": "28",
+          "accepted": [
+            "28"
+          ],
+          "match": "quantity",
+          "unit": "Вт·ч"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что указано в паспорте пауэрбанка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-3-2.svg\" alt=\"Схема к заданию «Что указано в паспорте пауэрбанка?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Ёмкость, мА·ч</th><th scope=\"col\">Напряжение, В</th></tr></thead><tbody><tr><td>Внутренняя батарея</td><td>20 000</td><td>3,7</td></tr><tr><td>Выход USB</td><td>12 000</td><td>5,1</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли разделить два числа?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли разделить два числа?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какой вывод поддерживает журнал?",
+      "body": "<p>Сначала запишите свой вывод для двух режимов. Затем прочитайте два ответа ИИ. Укажите, что подтверждает каждый расчёт и для какого режима он годится.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Режим телефона</th><th scope=\"col\">Доступно на выходе, Вт·ч</th><th scope=\"col\">Нужно на зарядку, Вт·ч</th></tr></thead><tbody><tr><td>Экран выключен</td><td>60</td><td>22</td></tr><tr><td>Игра запущена</td><td>60</td><td>32</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Условие, которого не хватает в ответе А",
+          "explanation": "22 Вт·ч на зарядку относится к выключенному экрану.",
+          "reviewLabel": "Условие, которого не хватает в ответе А",
+          "options": [
+            "Игра запущена",
+            "Экран выключен"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «Пауэрбанк даст две полные зарядки. Доступно 60 Вт·ч, две потребуют 44 Вт·ч, три — 66 Вт·ч».</blockquote><blockquote>Ответ ИИ Б. «При запущенной игре получится одна полная зарядка. На одну нужно 32 Вт·ч, на две — 64 Вт·ч. В запасе 60 Вт·ч».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что указано в паспорте пауэрбанка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-3-2.svg\" alt=\"Схема к заданию «Что указано в паспорте пауэрбанка?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Ёмкость, мА·ч</th><th scope=\"col\">Напряжение, В</th></tr></thead><tbody><tr><td>Внутренняя батарея</td><td>20 000</td><td>3,7</td></tr><tr><td>Выход USB</td><td>12 000</td><td>5,1</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли разделить два числа?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли разделить два числа?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Хватит ли энергии на две разные зарядки?",
+      "body": "<p>До возвращения домой нужно дважды зарядить телефон полностью. Во время первой зарядки игра запущена. Во время второй можно выключить экран. Посчитайте общий расход и напишите, какой вариант подходит.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-8-3.svg\" alt=\"Схема к заданию «Хватит ли энергии на две разные зарядки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Общий расход для двух разных режимов, Вт·ч",
+          "explanation": "Сложи 32 и 22 Вт·ч.",
+          "reviewLabel": "Общий расход для двух разных режимов, Вт·ч",
+          "mode": "short",
+          "answer": "54",
+          "accepted": [
+            "54"
+          ],
+          "match": "quantity",
+          "unit": "Вт·ч"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. На что хватит 60 Вт·ч?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Режим телефона</th><th scope=\"col\">Доступно на выходе, Вт·ч</th><th scope=\"col\">Нужно на зарядку, Вт·ч</th></tr></thead><tbody><tr><td>Экран выключен</td><td>60</td><td>22</td></tr><tr><td>Игра запущена</td><td>60</td><td>32</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что указано в паспорте пауэрбанка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-3-2.svg\" alt=\"Схема к заданию «Что указано в паспорте пауэрбанка?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Ёмкость, мА·ч</th><th scope=\"col\">Напряжение, В</th></tr></thead><tbody><tr><td>Внутренняя батарея</td><td>20 000</td><td>3,7</td></tr><tr><td>Выход USB</td><td>12 000</td><td>5,1</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Достаточно ли разделить два числа?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/02/fig-1-1.svg\" alt=\"Схема к заданию «Достаточно ли разделить два числа?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Как проверить совет о трёх зарядках?",
+      "body": "<p>Для другого комплекта телефон заряжается с выключенным экраном. В журнале указаны доступная энергия и расход на одну полную зарядку, измеренные на выходе USB.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Устройство</th><th scope=\"col\">Ёмкость батареи, мА·ч</th><th scope=\"col\">Доступно, Вт·ч</th><th scope=\"col\">Нужно на одну зарядку, Вт·ч</th></tr></thead><tbody><tr><td>Пауэрбанк</td><td>15 000</td><td>51</td><td>—</td></tr><tr><td>Смартфон</td><td>4 000</td><td>—</td><td>17</td></tr></tbody></table></div><blockquote>Ответ ИИ для проверки. «Трёх полных зарядок хватит, потому что 15 000 ÷ 4 000 = 3,75».</blockquote><p>1. Какие две величины из журнала нужны для проверки?</p><p>2. Сколько полных зарядок получится? Покажите расчёт.</p><p>3. Что из ответа ИИ можно оставить и какое основание привести?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Число полных зарядок нового комплекта",
+          "explanation": "Раздели запас 51 Вт·ч на 17 Вт·ч.",
+          "reviewLabel": "Число полных зарядок нового комплекта",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q2",
+          "title": "Чем подтверждается число зарядок?",
+          "explanation": "Деление ёмкостей не учитывает напряжение и потери.",
+          "reviewLabel": "Чем подтверждается число зарядок?",
+          "options": [
+            "Только делением ёмкостей батарей",
+            "Измерениями энергии на выходе и на одну зарядку"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Чтобы проверить обещанное число зарядок, я узнаю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "12"
+    }
+  ]
+}

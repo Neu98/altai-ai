@@ -1,0 +1,368 @@
+{
+  "lesson": 7,
+  "version": "20261124-scenario-audit-v1",
+  "steps": [
+    {
+      "title": "Признак, метка и прогноз",
+      "slide": 3,
+      "body": "<p>По карточкам с открытыми метками подбирают правило. Потом применяют его к новым карточкам и сверяют прогнозы с метками.</p>",
+      "questions": [
+        {
+          "id": "feature",
+          "title": "Что описывает признак семени на карточке?",
+          "options": [
+            "«Корешок есть»",
+            "«Проросшее»",
+            "«Карточка 5»"
+          ],
+          "answer": "0",
+          "explanation": "Признак описывает объект. «Проросшее» — название класса."
+        }
+      ]
+    },
+    {
+      "title": "Изучи примеры и выбери правило",
+      "slide": 7,
+      "body": "<p>По учебному критерию видимый корешок означает «проросшее». Если корешка не видно, семя относят к классу «непроросшее».</p><div class=\"seed-cards\"><figure class=\"seed-card\"><figcaption>Карточка 1</figcaption><img src=\"assets/lessons/5/07/seed-card-7.png\" alt=\"\"><span>Корешок: есть<br>Фон: светлый</span><strong>Метка: проросшее</strong></figure><figure class=\"seed-card\"><figcaption>Карточка 2</figcaption><img src=\"assets/lessons/5/07/seed-card-7.png\" alt=\"\"><span>Корешок: есть<br>Фон: светлый</span><strong>Метка: проросшее</strong></figure><figure class=\"seed-card\"><figcaption>Карточка 3</figcaption><img src=\"assets/lessons/5/07/seed-card-8.png\" alt=\"\"><span>Корешок: нет<br>Фон: тёмный</span><strong>Метка: непроросшее</strong></figure><figure class=\"seed-card\"><figcaption>Карточка 4</figcaption><img src=\"assets/lessons/5/07/seed-card-8.png\" alt=\"\"><span>Корешок: нет<br>Фон: тёмный</span><strong>Метка: непроросшее</strong></figure></div><div class=\"procedure\"><span><strong>Корешок</strong><br>Есть → проросшее<br>Нет → непроросшее</span><span><strong>Фон</strong><br>Светлый → проросшее<br>Тёмный → непроросшее</span></div>",
+      "questions": [
+        {
+          "id": "fit-training",
+          "title": "Какие правила совпадают со всеми четырьмя метками?",
+          "options": [
+            "Только «Корешок»",
+            "Оба правила",
+            "Только «Фон»"
+          ],
+          "answer": "1",
+          "explanation": "В этих примерах все семена с корешком на светлом фоне, а без корешка — на тёмном."
+        },
+        {
+          "id": "first-rule",
+          "title": "Какое правило возьмёшь на проверку?",
+          "options": [
+            "Корешок",
+            "Фон"
+          ],
+          "answer": null,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "title": "Запиши четыре прогноза",
+      "slide": 9,
+      "body": "<p>Примени сохранённое правило ко всем четырём карточкам. Метки откроются после записи прогнозов.</p><div class=\"seed-cards\"><figure class=\"seed-card\"><figcaption>Карточка 5</figcaption><img src=\"assets/lessons/5/07/seed-card-5.png\" alt=\"\"><span>Корешок: есть<br>Фон: тёмный</span></figure><figure class=\"seed-card\"><figcaption>Карточка 6</figcaption><img src=\"assets/lessons/5/07/seed-card-6.png\" alt=\"\"><span>Корешок: нет<br>Фон: светлый</span></figure><figure class=\"seed-card\"><figcaption>Карточка 7</figcaption><img src=\"assets/lessons/5/07/seed-card-7.png\" alt=\"\"><span>Корешок: есть<br>Фон: светлый</span></figure><figure class=\"seed-card\"><figcaption>Карточка 8</figcaption><img src=\"assets/lessons/5/07/seed-card-8.png\" alt=\"\"><span>Корешок: нет<br>Фон: тёмный</span></figure></div>",
+      "questions": [
+        {
+          "id": "prediction5",
+          "title": "Карточка 5. Какой твой прогноз?",
+          "options": [
+            "Проросшее",
+            "Непроросшее"
+          ],
+          "answer": "0",
+          "explanation": "По критерию видимый корешок означает, что семя проросло.",
+          "reviewLabel": "Карточка 5"
+        },
+        {
+          "id": "prediction6",
+          "title": "Карточка 6. Какой твой прогноз?",
+          "options": [
+            "Проросшее",
+            "Непроросшее"
+          ],
+          "answer": "1",
+          "explanation": "По критерию отсутствие видимого корешка означает, что семя непроросшее.",
+          "reviewLabel": "Карточка 6"
+        },
+        {
+          "id": "prediction7",
+          "title": "Карточка 7. Какой твой прогноз?",
+          "options": [
+            "Проросшее",
+            "Непроросшее"
+          ],
+          "answer": "0",
+          "explanation": "По критерию видимый корешок означает, что семя проросло.",
+          "reviewLabel": "Карточка 7"
+        },
+        {
+          "id": "prediction8",
+          "title": "Карточка 8. Какой твой прогноз?",
+          "options": [
+            "Проросшее",
+            "Непроросшее"
+          ],
+          "answer": "1",
+          "explanation": "По критерию отсутствие видимого корешка означает, что семя непроросшее.",
+          "reviewLabel": "Карточка 8"
+        }
+      ],
+      "showPrevious": [
+        "first-rule"
+      ],
+      "deferFeedback": true,
+      "forecastRule": {
+        "id": "first-rule",
+        "values": {
+          "0": {
+            "prediction5": "0",
+            "prediction6": "1",
+            "prediction7": "0",
+            "prediction8": "1"
+          },
+          "1": {
+            "prediction5": "1",
+            "prediction6": "0",
+            "prediction7": "0",
+            "prediction8": "1"
+          }
+        }
+      }
+    },
+    {
+      "title": "Сверь прогнозы на карточках 5–8",
+      "slide": 10,
+      "body": "<p>Посчитай, сколько твоих прогнозов не совпало с метками. В этой проверке 4 карточки.</p>",
+      "questions": [
+        {
+          "id": "errors4",
+          "title": "Сколько ошибок из 4?",
+          "mode": "short",
+          "options": null,
+          "answer": "dynamic",
+          "accepted": [],
+          "explanation": "Считай только те прогнозы, которые отличаются от метки.",
+          "answerCountOf": [
+            "prediction5",
+            "prediction6",
+            "prediction7",
+            "prediction8"
+          ]
+        }
+      ],
+      "reviewPrevious": [
+        "prediction5",
+        "prediction6",
+        "prediction7",
+        "prediction8"
+      ],
+      "reviewTitle": "Твои сохранённые прогнозы"
+    },
+    {
+      "title": "Давайте обсудим вместе",
+      "slide": 11,
+      "body": "<div class=\"seed-cards\"><figure class=\"seed-card\"><figcaption>Карточка 5</figcaption><img src=\"assets/lessons/5/07/seed-card-5.png\" alt=\"\"><span>Корешок: есть<br>Фон: тёмный</span></figure><figure class=\"seed-card\"><figcaption>Карточка 6</figcaption><img src=\"assets/lessons/5/07/seed-card-6.png\" alt=\"\"><span>Корешок: нет<br>Фон: светлый</span></figure></div>",
+      "questions": [
+        {
+          "id": "background-errors",
+          "title": "Каких сочетаний не хватало в примерах 1–4? Почему фон перестал совпадать с меткой? Что сохраним после ошибки?",
+          "options": null,
+          "answer": null,
+          "oral": true
+        }
+      ]
+    },
+    {
+      "title": "Проверь метку карточки 9",
+      "slide": 12,
+      "body": "<div class=\"seed-cards\"><figure class=\"seed-card\"><figcaption>Карточка 9</figcaption><img src=\"assets/lessons/5/07/seed-card-5.png\" alt=\"\"><span>Корешок: есть<br>Фон: тёмный</span><strong>Метка: непроросшее</strong></figure></div>",
+      "questions": [
+        {
+          "id": "original-label",
+          "title": "Какая метка была записана?",
+          "options": [
+            "Проросшее",
+            "Непроросшее"
+          ],
+          "answer": "1",
+          "explanation": "В карточке указано «непроросшее»."
+        },
+        {
+          "id": "fixed-label",
+          "title": "Какую метку нужно поставить?",
+          "options": [
+            "Проросшее",
+            "Непроросшее"
+          ],
+          "answer": "0",
+          "explanation": "На рисунке и в описании есть видимый корешок."
+        },
+        {
+          "id": "label-evidence",
+          "title": "На что ты опирался?",
+          "options": [
+            "На тёмный фон",
+            "На видимый корешок и учебный критерий",
+            "На номер карточки"
+          ],
+          "answer": "1",
+          "explanation": "Метка определяется по описанию корешка и учебному критерию."
+        }
+      ]
+    },
+    {
+      "title": "Дополни набор и сохрани правило",
+      "slide": 14,
+      "body": "<div class=\"seed-cards\"><figure class=\"seed-card\"><figcaption>Карточка 9</figcaption><img src=\"assets/lessons/5/07/seed-card-5.png\" alt=\"\"><span>Корешок: есть<br>Фон: тёмный</span><strong>Метка: проросшее</strong></figure><figure class=\"seed-card\"><figcaption>Карточка 10</figcaption><img src=\"assets/lessons/5/07/seed-card-6.png\" alt=\"\"><span>Корешок: нет<br>Фон: светлый</span><strong>Метка: непроросшее</strong></figure></div>",
+      "questions": [
+        {
+          "id": "new-combinations",
+          "title": "Каких сочетаний не было в карточках 1–4?",
+          "options": [
+            "Корешок на светлом фоне и семя без корешка на тёмном фоне",
+            "Корешок на тёмном фоне и семя без корешка на светлом фоне",
+            "Оба новых примера на сером фоне"
+          ],
+          "answer": "1",
+          "explanation": "На карточке 9 корешок есть на тёмном фоне. На карточке 10 на светлом фоне корешка нет."
+        },
+        {
+          "id": "updated-rule",
+          "title": "Какое правило сохранишь для новой проверки?",
+          "options": [
+            "Виден корешок — проросшее. Корешка не видно — непроросшее.",
+            "Светлый фон — проросшее. Тёмный фон — непроросшее."
+          ],
+          "answer": "0",
+          "explanation": "Добавленные примеры показали, что один и тот же фон может быть у разных классов."
+        }
+      ],
+      "showPrevious": [
+        "first-rule"
+      ]
+    },
+    {
+      "title": "Проверь правило на новых карточках",
+      "slide": 15,
+      "body": "<p>Сохрани два прогноза. Эти карточки ещё не использовались, их метки закрыты.</p><div class=\"seed-cards\"><figure class=\"seed-card\"><figcaption>Карточка 11</figcaption><img src=\"assets/lessons/5/07/seed-card-11.png\" alt=\"\"><span>Корешок: есть<br>Фон: серый</span></figure><figure class=\"seed-card\"><figcaption>Карточка 12</figcaption><img src=\"assets/lessons/5/07/seed-card-12.png\" alt=\"\"><span>Корешок: нет<br>Фон: серый</span></figure></div>",
+      "questions": [
+        {
+          "id": "prediction11",
+          "title": "Карточка 11. Какой твой прогноз?",
+          "options": [
+            "Проросшее",
+            "Непроросшее"
+          ],
+          "answer": "0",
+          "explanation": "По критерию видимый корешок означает, что семя проросло.",
+          "reviewLabel": "Карточка 11"
+        },
+        {
+          "id": "prediction12",
+          "title": "Карточка 12. Какой твой прогноз?",
+          "options": [
+            "Проросшее",
+            "Непроросшее"
+          ],
+          "answer": "1",
+          "explanation": "По критерию отсутствие видимого корешка означает, что семя непроросшее.",
+          "reviewLabel": "Карточка 12"
+        }
+      ],
+      "showPrevious": [
+        "updated-rule"
+      ],
+      "deferFeedback": true
+    },
+    {
+      "title": "Сверь прогнозы на карточках 11–12",
+      "slide": 16,
+      "body": "<p>Посчитай, сколько твоих прогнозов не совпало с метками. В этой проверке 2 карточки.</p>",
+      "questions": [
+        {
+          "id": "errors2",
+          "title": "Сколько ошибок из 2?",
+          "mode": "short",
+          "options": null,
+          "answer": "dynamic",
+          "accepted": [],
+          "explanation": "Считай только те прогнозы, которые отличаются от метки.",
+          "answerCountOf": [
+            "prediction11",
+            "prediction12"
+          ]
+        }
+      ],
+      "reviewPrevious": [
+        "prediction11",
+        "prediction12"
+      ],
+      "reviewTitle": "Твои сохранённые прогнозы"
+    },
+    {
+      "title": "Итоговая проверка",
+      "slide": 17,
+      "body": "",
+      "questions": [
+        {
+          "id": "final-basis",
+          "title": "По чему проверяют метку карточки 9?",
+          "options": [
+            "По фону",
+            "По описанию корешка и учебному критерию",
+            "По желаемому прогнозу"
+          ],
+          "answer": "1",
+          "explanation": "Для метки нужно проверить описание объекта по критерию класса."
+        },
+        {
+          "id": "final-label",
+          "title": "Изменили класс одной карточки. Что исправили?",
+          "mode": "short",
+          "options": null,
+          "answer": "метку",
+          "accepted": [
+            "метка",
+            "метку"
+          ],
+          "explanation": "Метка показывает класс отдельной карточки.",
+          "picks": [
+            "метку",
+            "правило"
+          ]
+        },
+        {
+          "id": "final-rule",
+          "title": "Изменили способ получать прогнозы. Что уточнили?",
+          "mode": "short",
+          "options": null,
+          "answer": "правило",
+          "accepted": [
+            "правило"
+          ],
+          "explanation": "Правило задаёт способ получать прогнозы.",
+          "picks": [
+            "метку",
+            "правило"
+          ]
+        },
+        {
+          "id": "final-independent",
+          "title": "Какие карточки взять для новой проверки?",
+          "options": [
+            "Карточки 5–8 с уже известными метками",
+            "Новые карточки 11–12 с закрытыми метками"
+          ],
+          "answer": "1",
+          "explanation": "Проверяем на примерах, ответы которых ещё не использовали."
+        }
+      ]
+    },
+    {
+      "title": "Давайте обсудим вместе",
+      "slide": 19,
+      "body": "<div class=\"reflection-prompts\"><p>Для честной проверки я сохраняю…</p></div>",
+      "questions": [
+        {
+          "id": "noteFinal",
+          "title": "Мой вывод. Что я могу объяснить на примере из этого урока?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ]
+    }
+  ]
+}

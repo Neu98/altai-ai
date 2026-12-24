@@ -1,0 +1,269 @@
+{
+  "grade": 7,
+  "lesson": 7,
+  "title": "Где в пути теряется время?",
+  "theme": "Чтение графика пути и поиск остановок",
+  "summary": "Школьная команда должна быть у входа в спорткомплекс не позднее 08:30.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_07_7_klass.docx",
+    "sha256": "0b85f0e9834553beca6613837dd31ba553ddd33fda5cec47ac9858c74d25f63a",
+    "materials": {
+      "handout-1.pdf": "4d7cda6d995c6215c137243e05afa00b9a594ea698aa0cb50a619639ad13eada",
+      "scenario.pdf": "c8d25ad6f23a6380dab8a048e995ea12c81e6fa57517762e56c1b95bf8a686d5",
+      "presentation.pdf": "c353e06a9cec1b5e936f0884967950e9858f84a2acf268b8c5a61a6e12b262e1",
+      "handout-1.docx": "3b4a7f0c0d94f32d364cc0696fc8adc0b6ce87b2e1f97343e070b119d4483749",
+      "presentation.pptx": "009ea68e7547a29f68d735c8cf11ddf8d9844c6be6222b22c375831eb062e4db",
+      "scenario.docx": "0b85f0e9834553beca6613837dd31ba553ddd33fda5cec47ac9858c74d25f63a"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Как успеть на соревнования",
+      "body": "<p>Школьная команда должна быть у входа в спорткомплекс не позднее 08:30. Оба варианта поездки начинаются у школы в 08:00. В каждом есть пересадка. По каким данным вы выберете вариант, чтобы команда успела?</p>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что проверю перед выбором?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что показывают две оси",
+      "body": "<p>На тренировочном графике показана короткая поездка с пересадкой. Прочитайте названия осей. Сколько километров проехали к 6-й минуте? Сколько было пройдено к 10-й минуте? Как менялся путь между этими отметками?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какой путь пройден к шестой минуте, км?",
+          "explanation": "Найди шестую минуту по горизонтали и прочти высоту начала ровного участка.",
+          "reviewLabel": "Какой путь пройден к шестой минуте, км?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "км"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Из чего складываются 16 минут",
+      "body": "<p>На схеме тот же тренировочный маршрут. Ехали с 0-й до 6-й минуты, ждали с 6-й до 10-й, затем ехали до 16-й минуты. Рассчитайте, сколько минут ехали, ждали и сколько заняла вся поездка.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Ожидание, мин",
+          "explanation": "От десятой минуты отними шестую.",
+          "reviewLabel": "Ожидание, мин",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "мин"
+        },
+        {
+          "id": "s3q2",
+          "title": "Время движения, мин",
+          "explanation": "Первый и второй переезды заняли по 6 минут.",
+          "reviewLabel": "Время движения, мин",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": "мин"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Маршрут А",
+      "body": "<p>Маршрут А начинается в 08:00. По графику найдите начало и конец ожидания и его длительность. Во сколько команда прибудет к спорткомплексу?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Ожидание на маршруте А, мин",
+          "explanation": "Горизонтальный отрезок идёт от восьмой до двадцать четвёртой минуты.",
+          "reviewLabel": "Ожидание на маршруте А, мин",
+          "mode": "short",
+          "answer": "16",
+          "accepted": [
+            "16"
+          ],
+          "match": "quantity",
+          "unit": "мин"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Маршрут Б",
+      "body": "<p>Маршрут Б тоже начинается в 08:00. По графику найдите время ожидания, время движения и время прибытия. Успеет ли команда к 08:30?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-5-4.svg\" alt=\"Схема к заданию «Маршрут Б». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Время в движении на маршруте Б, мин",
+          "explanation": "Из 28 минут вычти 4 минуты пересадки.",
+          "reviewLabel": "Время в движении на маршруте Б, мин",
+          "mode": "short",
+          "answer": "24",
+          "accepted": [
+            "24"
+          ],
+          "match": "quantity",
+          "unit": "мин"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Постройте график ожидания",
+      "body": "<p>Для маршрута Б постройте участок графика от прибытия на пересадку до отправления. Время после старта — 12 и 16 мин, пройденный путь в обеих точках — 4 км. Запишите координаты двух точек и объясните, как по ним проверить расчёт ИИ.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-5-4.svg\" alt=\"Схема к заданию «Маршрут Б». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Как соединить точки ожидания?",
+          "explanation": "Время идёт, а путь остаётся равным 4 км.",
+          "reviewLabel": "Как соединить точки ожидания?",
+          "options": [
+            "Горизонтально",
+            "С наклоном вверх",
+            "Вертикально"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Кто приедет раньше",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Маршрут</th><th scope=\"col\">Движение в автобусах</th><th scope=\"col\">Ожидание пересадки</th></tr></thead><tbody><tr><td>А</td><td>18 мин</td><td>16 мин</td></tr><tr><td>Б</td><td>24 мин</td><td>4 мин</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой маршрут позволяет успеть к 08:30?",
+          "explanation": "Прибавь к времени движения ещё и ожидание. У А это 16 минут, у Б всего 4.",
+          "reviewLabel": "Какой маршрут позволяет успеть к 08:30?",
+          "options": [
+            "Только А",
+            "Только Б",
+            "Оба"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Маршрут Б</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-5-4.svg\" alt=\"Схема к заданию «Маршрут Б». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «Выбирайте Б. От 08:00 поездка А длится 18 + 16 = 34 мин и заканчивается в 08:34. Поездка Б длится 24 + 4 = 28 мин и заканчивается в 08:28».</blockquote>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Сообщение капитану команды",
+      "body": "<p>К месту встречи нужно приехать не позднее 08:30. Напишите капитану, какой маршрут подходит и сколько минут останется до встречи после прибытия.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Маршрут</th><th scope=\"col\">Вся поездка</th><th scope=\"col\">Прибытие</th></tr></thead><tbody><tr><td>А</td><td>34 мин</td><td>08:34</td></tr><tr><td>Б</td><td>28 мин</td><td>08:28</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Сколько минут останется до встречи при выборе Б?",
+          "explanation": "От прибытия в 08:28 до встречи в 08:30 остаётся две минуты.",
+          "reviewLabel": "Сколько минут останется до встречи при выборе Б?",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Кто приедет раньше</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Маршрут</th><th scope=\"col\">Движение в автобусах</th><th scope=\"col\">Ожидание пересадки</th></tr></thead><tbody><tr><td>А</td><td>18 мин</td><td>16 мин</td></tr><tr><td>Б</td><td>24 мин</td><td>4 мин</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Маршрут Б</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-5-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-5-4.svg\" alt=\"Схема к заданию «Маршрут Б». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 4. Маршрут А</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-4-3.svg\" alt=\"Схема к заданию «Маршрут А». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Из чего складываются 16 минут</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-3-2.svg\" alt=\"Схема к заданию «Из чего складываются 16 минут». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что показывают две оси</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/07/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/07/fig-2-1.svg\" alt=\"Схема к заданию «Что показывают две оси». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Время отправления изменилось",
+      "body": "<p>Появилось обновление расписания. По маршруту Б команда, как и раньше, приезжает на пересадку в 08:12. Второй автобус теперь отправится в 08:19. От пересадки до спорткомплекса ехать 12 минут. Маршрут А по-прежнему прибывает в 08:34. Срок встречи — не позднее 08:30.</p><blockquote>Ответ ИИ. «Выбирайте Б, он по-прежнему прибывает в 08:28, за две минуты до встречи».</blockquote><p>1. Сколько минут теперь займёт ожидание на маршруте Б?</p><p>2. Во сколько теперь прибудет маршрут Б?</p><p>3. Какой из маршрутов позволит успеть на встречу? Объясните ответ.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Новое ожидание, мин",
+          "explanation": "От 08:12 до 08:19 пройдёт семь минут.",
+          "reviewLabel": "Новое ожидание, мин",
+          "mode": "short",
+          "answer": "7",
+          "accepted": [
+            "7"
+          ],
+          "match": "quantity",
+          "unit": "мин"
+        },
+        {
+          "id": "s9q2",
+          "title": "Новое время прибытия Б",
+          "explanation": "К отправлению в 08:19 прибавь 12 минут поездки.",
+          "reviewLabel": "Новое время прибытия Б",
+          "options": [
+            "08:31",
+            "08:28",
+            "08:34"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q3",
+          "title": "Какой маршрут теперь подходит?",
+          "explanation": "Б прибывает на минуту позже срока, А опаздывает на четыре минуты.",
+          "reviewLabel": "Какой маршрут теперь подходит?",
+          "options": [
+            "Ни один",
+            "Только Б",
+            "Только А"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы найти ожидание на графике, я…» или «Если расписание изменилось, в ответе ИИ я сначала сверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

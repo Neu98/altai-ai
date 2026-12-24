@@ -1,0 +1,283 @@
+{
+  "grade": 7,
+  "lesson": 13,
+  "title": "Почему широкая опора меньше проваливается?",
+  "theme": "Давление и площадь опоры",
+  "summary": "Как довезти груз по снегу?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_13_7_klass.docx",
+    "sha256": "bfcc9c067b85453a91713db7f8abbaadb9844f1ca6ae508b9d60662644342af9",
+    "materials": {
+      "handout-1.pdf": "bb24b9f39c81de8b6b386979920391728347fec45e04b51918d30eba0a829721",
+      "scenario.pdf": "0f2ec72c8c57bf6891f953213dbc2ab62753d5c1fab6d01b87e6646e5bf96844",
+      "presentation.pdf": "e98ac7a34376fb6406382b254da86f65b549140b83aedf40a7c1107c8a19d12a",
+      "handout-1.docx": "8f95668454221dc7461c0dd92b020b5b288cd7360684c366198d2700c0f6c121",
+      "presentation.pptx": "d47d1e6336e1b1a1c00a9d06a0adfb738cc1ae95aa50ee939219b2a0afd3561b",
+      "scenario.docx": "bfcc9c067b85453a91713db7f8abbaadb9844f1ca6ae508b9d60662644342af9"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Как довезти груз по снегу?",
+      "body": "<p>До школьной спортплощадки нужно довезти ящик со снаряжением. После снегопада узкие колёса тележки глубоко уходят в рыхлый снег. Как изменить опору, чтобы провезти тот же груз?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти груз по снегу?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Моё предположение",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что меняем, а что сохраняем",
+      "body": "<p>В модели у тележки четыре колеса. В варианте А они узкие, в варианте Б — широкие. Тележка с грузом давит на горизонтальный снег с силой 240 Н в обоих вариантах. Что нужно сохранить одинаковым, чтобы сравнить опоры?</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "К чему относится сила 240 Н?",
+          "explanation": "В условии учтено действие на снег всех четырёх колёс.",
+          "reviewLabel": "К чему относится сила 240 Н?",
+          "options": [
+            "Только к грузу",
+            "К одному колесу",
+            "Ко всей тележке с грузом"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Один отпечаток и вся опора",
+      "body": "<p>На схеме видны пятна контакта четырёх колёс. В варианте А площадь одного отпечатка 0,005 м², в варианте Б — 0,010 м². Найдите суммарные площади.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-3-2.svg\" alt=\"Схема к заданию «Один отпечаток и вся опора». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Общая площадь для А, м²",
+          "explanation": "Сложи четыре отпечатка по 0,005 м².",
+          "reviewLabel": "Общая площадь для А, м²",
+          "mode": "short",
+          "answer": "0,02",
+          "accepted": [
+            "0,02"
+          ],
+          "match": "quantity",
+          "unit": "м²"
+        },
+        {
+          "id": "s3q2",
+          "title": "Общая площадь для Б, м²",
+          "explanation": "У широких колёс каждый из четырёх отпечатков занимает 0,010 м².",
+          "reviewLabel": "Общая площадь для Б, м²",
+          "mode": "short",
+          "answer": "0,04",
+          "accepted": [
+            "0,04"
+          ],
+          "match": "quantity",
+          "unit": "м²"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как вычислить среднее давление",
+      "body": "<p>Среднее давление находят по формуле p = F ÷ S. F — сила давления в ньютонах. S — площадь, на которую действует эта сила, в квадратных метрах. p — среднее давление в паскалях.</p>",
+      "questions": [
+        {
+          "id": "note4x0",
+          "title": "Какую площадь подставлю и почему?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Используем данные о четырёх колёсах",
+      "body": "<p>Вычислите среднее давление на снег для обоих комплектов. Запишите площадь, на которую делите силу, и единицу результата. Во сколько раз отличается давление?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект колёс</th><th scope=\"col\">Сила, Н</th><th scope=\"col\">Число колёс</th><th scope=\"col\">Площадь одного отпечатка, м²</th></tr></thead><tbody><tr><td>А. Узкие</td><td>240</td><td>4</td><td>0,005</td></tr><tr><td>Б. Широкие</td><td>240</td><td>4</td><td>0,010</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Давление в А, Па",
+          "explanation": "Делим 240 на суммарную площадь 0,020.",
+          "reviewLabel": "Давление в А, Па",
+          "mode": "short",
+          "answer": "12000",
+          "accepted": [
+            "12000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s5q2",
+          "title": "Давление в Б, Па",
+          "explanation": "Делим те же 240 на площадь 0,040.",
+          "reviewLabel": "Давление в Б, Па",
+          "mode": "short",
+          "answer": "6000",
+          "accepted": [
+            "6000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Один отпечаток и вся опора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-3-2.svg\" alt=\"Схема к заданию «Один отпечаток и вся опора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти груз по снегу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти груз по снегу?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что можно вычислить, что нужно измерить",
+      "body": "<p>А. «По числу и площади отпечатков рассчитай давление А и Б». Б. «По записям о глубине следов сравни, какие колёса провалились меньше». Какому запросу хватает таблицы? Какие данные нужны для другого?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект колёс</th><th scope=\"col\">Сила, Н</th><th scope=\"col\">Число колёс</th><th scope=\"col\">Площадь одного отпечатка, м²</th></tr></thead><tbody><tr><td>А. Узкие</td><td>240</td><td>4</td><td>0,005</td></tr><tr><td>Б. Широкие</td><td>240</td><td>4</td><td>0,010</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой запрос можно выполнить без данных о глубине?",
+          "explanation": "Давление вычисляется по силе и площади. Глубину требуется измерить.",
+          "reviewLabel": "Какой запрос можно выполнить без данных о глубине?",
+          "options": [
+            "А",
+            "Б"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Один отпечаток и вся опора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-3-2.svg\" alt=\"Схема к заданию «Один отпечаток и вся опора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти груз по снегу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти груз по снегу?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Когда деление выполнено верно",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект колёс</th><th scope=\"col\">Сила, Н</th><th scope=\"col\">Число колёс</th><th scope=\"col\">Площадь одного отпечатка, м²</th></tr></thead><tbody><tr><td>А. Узкие</td><td>240</td><td>4</td><td>0,005</td></tr><tr><td>Б. Широкие</td><td>240</td><td>4</td><td>0,010</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Где ошибка в расчёте ИИ?",
+          "explanation": "Площадь одного колеса взята для всей тележки.",
+          "reviewLabel": "Где ошибка в расчёте ИИ?",
+          "options": [
+            "В делении чисел",
+            "В выборе площади",
+            "В выборе силы"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «У широких колёс площадь опоры составляет 0,010 м². Среднее давление всей тележки равно 240 ÷ 0,010 = 24 000 Па».</blockquote>",
+      "reviewPrevious": [
+        "s5q1",
+        "s5q2"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Используем данные о четырёх колёсах</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект колёс</th><th scope=\"col\">Сила, Н</th><th scope=\"col\">Число колёс</th><th scope=\"col\">Площадь одного отпечатка, м²</th></tr></thead><tbody><tr><td>А. Узкие</td><td>240</td><td>4</td><td>0,005</td></tr><tr><td>Б. Широкие</td><td>240</td><td>4</td><td>0,010</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Один отпечаток и вся опора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-3-2.svg\" alt=\"Схема к заданию «Один отпечаток и вся опора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти груз по снегу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти груз по снегу?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что показала модель",
+      "body": "<p>Глубину следов измерили через одинаковое время при одинаковом состоянии снега. Где нагрузка сильнее продавила снег? Сравните глубину следов и среднее давление.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-8-3.svg\" alt=\"Схема к заданию «Что показала модель». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Во сколько раз уменьшилась глубина следа?",
+          "explanation": "Глубину измерили. Отношение двух глубин отличается от отношения давлений.",
+          "reviewLabel": "Во сколько раз уменьшилась глубина следа?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Когда деление выполнено верно</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект колёс</th><th scope=\"col\">Сила, Н</th><th scope=\"col\">Число колёс</th><th scope=\"col\">Площадь одного отпечатка, м²</th></tr></thead><tbody><tr><td>А. Узкие</td><td>240</td><td>4</td><td>0,005</td></tr><tr><td>Б. Широкие</td><td>240</td><td>4</td><td>0,010</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Используем данные о четырёх колёсах</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект колёс</th><th scope=\"col\">Сила, Н</th><th scope=\"col\">Число колёс</th><th scope=\"col\">Площадь одного отпечатка, м²</th></tr></thead><tbody><tr><td>А. Узкие</td><td>240</td><td>4</td><td>0,005</td></tr><tr><td>Б. Широкие</td><td>240</td><td>4</td><td>0,010</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Один отпечаток и вся опора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-3-2.svg\" alt=\"Схема к заданию «Один отпечаток и вся опора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти груз по снегу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/13/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти груз по снегу?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Другой пример со снегоступами",
+      "body": "<p>Один человек по очереди проверяет на рыхлом снегу два комплекта снегоступов. Он опирается на оба снегоступа. В обоих случаях суммарная сила давления 540 Н, состояние снега одинаковое.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект</th><th scope=\"col\">Площадь контакта одного снегоступа, м²</th></tr></thead><tbody><tr><td>А</td><td>0,030</td></tr><tr><td>Б</td><td>0,090</td></tr></tbody></table></div><blockquote>Ответ ИИ. «В комплекте Б среднее давление втрое меньше. Глубина следа тоже будет ровно втрое меньше».</blockquote><p>1. Найдите суммарную площадь опоры для А и Б.</p><p>2. Рассчитайте среднее давление в каждом случае. Во сколько раз оно различается?</p><p>3. Какую часть ответа ИИ подтверждает расчёт? Что нужно проверить отдельно?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Давление комплекта А, Па",
+          "explanation": "Делим 540 Н на общую площадь двух снегоступов 0,060 м².",
+          "reviewLabel": "Давление комплекта А, Па",
+          "mode": "short",
+          "answer": "9000",
+          "accepted": [
+            "9000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s9q2",
+          "title": "Давление комплекта Б, Па",
+          "explanation": "Площадь двух снегоступов равна 0,180 м². Раздели на неё 540 Н.",
+          "reviewLabel": "Давление комплекта Б, Па",
+          "mode": "short",
+          "answer": "3000",
+          "accepted": [
+            "3000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s9q3",
+          "title": "Можно ли установить отношение глубин только по давлениям?",
+          "explanation": "Известно отношение давлений. Зависимость глубины от давления не задана.",
+          "reviewLabel": "Можно ли установить отношение глубин только по давлениям?",
+          "options": [
+            "Нет, нужны измерения следов",
+            "Да, глубины одинаковы",
+            "Да, глубины различаются втрое"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «При той же силе широкая опора помогает, потому что…» или «Перед тем как принять расчёт ИИ, я сверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

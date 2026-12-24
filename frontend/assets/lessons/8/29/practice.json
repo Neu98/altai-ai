@@ -1,0 +1,253 @@
+{
+  "grade": 8,
+  "lesson": 29,
+  "title": "Почему худи потрескивает, когда его снимаешь?",
+  "theme": "Электризация и притяжение частиц",
+  "summary": "Почему снятие худи иногда слышно?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_29_8_klass.docx",
+    "sha256": "f9a05e72e6ddca35052c9671c6160665ebb3c93b19783b2e1f0c5fdcd07fabfb",
+    "materials": {
+      "handout-1.pdf": "6719949170007db4a00ffb67210b6884c73b8c45054b7cffa59e4e59d3877ad5",
+      "scenario.pdf": "30fc622cd6c2413b1730a9c62d07d3bc3de05bfbd3e23fae67dd5203d2942ca5",
+      "presentation.pdf": "b9fcf88ea18f80eb3cc9cec6874e6050ab2dc95c5ef389db2e64c3b09c7ecabd",
+      "handout-1.docx": "550f2c645ef0b18323035369254a1fd5898fa6bd4aca651a3b9d0912e4b76677",
+      "presentation.pptx": "464ea731b274260f58c2a51ef73a81379c6d2d2a028da1f44721cce7c41f57fa",
+      "scenario.docx": "f9a05e72e6ddca35052c9671c6160665ebb3c93b19783b2e1f0c5fdcd07fabfb"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему снятие худи иногда слышно?",
+      "body": "<p>После тренировки Аня снимает худи поверх футболки. Слышны короткие щелчки, а к рукаву тянутся волосы. Для школьного канала она хочет объяснить оба наблюдения одним явлением.</p>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что наблюдаем?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        },
+        {
+          "id": "note1x1",
+          "title": "Предположение",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Почему заряженная ткань притягивает нейтральную бумагу?",
+      "body": "<p>При контакте и разделении материалов некоторые электроны могут перейти с одной поверхности на другую. При трении участки поверхностей многократно соприкасаются и расходятся. При коротком разряде через воздух можно услышать щелчок. У нейтральной бумаги есть заряды обоих знаков. Рядом с заряженной тканью они немного смещаются друг относительно друга.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Суммарный заряд нейтральной бумаги",
+          "explanation": "При смещении зарядов их сумма не меняется.",
+          "reviewLabel": "Суммарный заряд нейтральной бумаги",
+          "options": [
+            "Нулевой",
+            "Отрицательный",
+            "Положительный"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какое число запишем в журнал?",
+      "body": "<p>На учебном рисунке показана одна попытка. Сначала на подложке лежали 20 одинаковых бумажных частиц. Подготовленный образец ткани поднесли к ним на расстояние 1 см. Через 3 секунды посчитали частицы, которые поднялись с подложки и остались на ткани.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Сколько частиц попало на ткань?",
+          "explanation": "Из 20 частиц на подложке осталось 7.",
+          "reviewLabel": "Сколько частиц попало на ткань?",
+          "mode": "short",
+          "answer": "13",
+          "accepted": [
+            "13"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какие условия должны совпасть при сравнении?",
+      "body": "<p>Условия опыта. Для каждого повтора брали образец того же размера и заново раскладывали 20 одинаковых частиц. Температура воздуха 22 °C, относительная влажность 35 %. При одной температуре больший процент означает больше водяного пара в воздухе. При подготовке ткани выполняли 10 одинаковых движений по одной пластине. В контрольных пробах ткань подносили без этой обработки. Расстояние 1 см и выдержка 3 секунды во всех пробах.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какие строки отвечают на наши вопросы?",
+      "body": "<p>Журнал содержит по три повтора каждой пробы. В последней колонке указано, сколько частиц оказалось на ткани через 3 секунды. Сначала сравните результаты с обработкой и без неё для одной ткани. Затем сравните полиэстер и хлопок после одинаковой обработки.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Образец</th><th scope=\"col\">Движений по пластине</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>А</td><td>Полиэстер</td><td>0</td><td>0, 1, 0</td></tr><tr><td>Б</td><td>Полиэстер</td><td>10</td><td>13, 12, 14</td></tr><tr><td>В</td><td>Хлопок</td><td>0</td><td>0, 0, 1</td></tr><tr><td>Г</td><td>Хлопок</td><td>10</td><td>4, 5, 4</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Где сравнивают две ткани после десяти движений?",
+          "explanation": "В А и В обработку не проводили.",
+          "reviewLabel": "Где сравнивают две ткани после десяти движений?",
+          "options": [
+            "А и Б",
+            "Б и Г",
+            "В и Г"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s5q2",
+          "title": "Наименьшее число частиц у обработанного хлопка",
+          "explanation": "У Г три результата — 4, 5 и 4.",
+          "reviewLabel": "Наименьшее число частиц у обработанного хлопка",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "4",
+            "5"
+          ]
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число запишем в журнал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему заряженная ткань притягивает нейтральную бумагу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Какие выводы ИИ вышли за пределы опыта?",
+      "body": "<blockquote>Ответ ИИ. «Полиэстер всегда электризуется сильнее хлопка. Хлопок вообще не электризуется. Бумага прилипла к полиэстеру, значит он получил отрицательный заряд».</blockquote><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Образец</th><th scope=\"col\">Движений по пластине</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>А</td><td>Полиэстер</td><td>0</td><td>0, 1, 0</td></tr><tr><td>Б</td><td>Полиэстер</td><td>10</td><td>13, 12, 14</td></tr><tr><td>В</td><td>Хлопок</td><td>0</td><td>0, 0, 1</td></tr><tr><td>Г</td><td>Хлопок</td><td>10</td><td>4, 5, 4</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Можно ли узнать знак заряда по притяжению бумаги?",
+          "explanation": "Заряды в бумаге смещаются под действием заряда любого знака.",
+          "reviewLabel": "Можно ли узнать знак заряда по притяжению бумаги?",
+          "options": [
+            "Да, только минус",
+            "Нет",
+            "Да, только плюс"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число запишем в журнал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему заряженная ткань притягивает нейтральную бумагу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Как запросить объяснение с опорой на данные?",
+      "body": "<p>Составьте уточняющий запрос к ИИ. Включите сравниваемые строки, результаты повторов и условия. Попросите объяснить, что можно заключить по числу частиц и отдельно объяснить щелчок.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Образец</th><th scope=\"col\">Движений по пластине</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>А</td><td>Полиэстер</td><td>0</td><td>0, 1, 0</td></tr><tr><td>Б</td><td>Полиэстер</td><td>10</td><td>13, 12, 14</td></tr><tr><td>В</td><td>Хлопок</td><td>0</td><td>0, 0, 1</td></tr><tr><td>Г</td><td>Хлопок</td><td>10</td><td>4, 5, 4</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Как ограничить вывод в запросе?",
+          "explanation": "Проверяли два образца при одних условиях.",
+          "reviewLabel": "Как ограничить вывод в запросе?",
+          "options": [
+            "Этими пробами при заданных условиях",
+            "Всеми тканями при любой погоде"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число запишем в журнал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему заряженная ткань притягивает нейтральную бумагу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что сообщим по итогам опыта?",
+      "body": "<blockquote>Уточнённый ответ ИИ. «При влажности 35 % и одинаковой подготовке полиэстер поднял 12–14 частиц, хлопок — 4–5. Заряженная ткань притягивает нейтральную бумагу. Щелчок при снятии худи может быть звуком короткого разряда через воздух».</blockquote>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Наблюдение и объяснение",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие строки отвечают на наши вопросы?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Образец</th><th scope=\"col\">Движений по пластине</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>А</td><td>Полиэстер</td><td>0</td><td>0, 1, 0</td></tr><tr><td>Б</td><td>Полиэстер</td><td>10</td><td>13, 12, 14</td></tr><tr><td>В</td><td>Хлопок</td><td>0</td><td>0, 0, 1</td></tr><tr><td>Г</td><td>Хлопок</td><td>10</td><td>4, 5, 4</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое число запишем в журнал?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-3-2.svg\" alt=\"Схема к заданию «Какое число запишем в журнал?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Почему заряженная ткань притягивает нейтральную бумагу?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/29/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/29/fig-2-1.svg\" alt=\"Схема к заданию «Почему заряженная ткань притягивает нейтральную бумагу?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Какие пробы сравним для двух новых тканей?",
+      "body": "<p>Для шерсти и нейлона взяли по три повтора. Влажность 35 %. Пластина, десять движений при подготовке и время подсчёта одинаковые. ИИ предлагает сравнить К1 и К3, чтобы выяснить, какой образец притянул больше частиц при одинаковых условиях.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Проба</th><th scope=\"col\">Образец</th><th scope=\"col\">Расстояние, см</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>К1</td><td>Шерсть</td><td>1</td><td>8, 7, 8</td></tr><tr><td>К2</td><td>Нейлон</td><td>1</td><td>5, 6, 5</td></tr><tr><td>К3</td><td>Нейлон</td><td>2</td><td>1, 2, 1</td></tr></tbody></table></div><p>1. Какое условие, кроме ткани, различается в К1 и К3? Какую пару выберете?</p><p>2. Назовите два диапазона для выбранной пары. Сформулируйте вывод для этих условий.</p><p>3. Можно ли по притяжению бумаги определить знак заряда ткани? Объясните ответ.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какая пара подходит для сравнения тканей?",
+          "explanation": "В К1 и К2 расстояние до бумаги одинаковое.",
+          "reviewLabel": "Какая пара подходит для сравнения тканей?",
+          "options": [
+            "К1 и К2",
+            "К2 и К3",
+            "К1 и К3"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q2",
+          "title": "При расстоянии 1 см у какой ткани все результаты выше, чем у другой?",
+          "explanation": "У шерсти минимум 7, у нейлона максимум 6.",
+          "reviewLabel": "При расстоянии 1 см у какой ткани все результаты выше, чем у другой?",
+          "options": [
+            "Диапазоны пересекаются",
+            "Нейлона",
+            "Шерсти"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Чтобы сравнить две ткани, я сохраню одинаковыми…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

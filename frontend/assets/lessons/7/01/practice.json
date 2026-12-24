@@ -1,0 +1,379 @@
+{
+  "grade": 7,
+  "lesson": 1,
+  "title": "Что видно на записи забега?",
+  "theme": "Наблюдение и вывод по кадрам эстафеты",
+  "summary": "После эстафеты тренер выбирает участок записи для разбора.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_01_7_klass.docx",
+    "sha256": "c26099d07f62da9964d1a607eca64a09458d9b64411353d4001d59a36b50d389",
+    "materials": {
+      "handout-1.pdf": "e3b34b93b54c5c90753ca040e0f6aacc3538235e485988ac57cee64341820800",
+      "scenario.pdf": "26e3180ea3f71c5f3ca24e8b252d3c7d7a8af7b3ca3a1d000858935bcb981c88",
+      "presentation.pdf": "c4e38ff25e68efbbdf376935c84921c9cb5ce1dfb4bd438464afcb1acf30253c",
+      "handout-1.docx": "295efc52dd880974a8b1a20ecc5ac48c3e34c26e3b99e20aefadcfabf1d3d9e8",
+      "presentation.pptx": "10a91821aa6e1ad8f8793a61164e4a314b7ce6d6cd1720743c829e03c8d8ddda",
+      "scenario.docx": "c26099d07f62da9964d1a607eca64a09458d9b64411353d4001d59a36b50d389"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Эстафета",
+      "body": "<p>После эстафеты тренер выбирает участок записи для разбора. Команды А и Б бежали по соседним дорожкам. На записи есть три контрольные линии К1, К2 и К3. Как выяснить, между какими линиями отставание команды Б выросло? Назовите, что будете смотреть на записи.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что посмотреть на записи?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Три соседних кадра",
+      "body": "<p>Участники А и Б бегут слева направо. Прямоугольник показывает корпус бегуна. Смотри на его правый край.</p><p>Для каждого участника выбери первый кадр, где правый край коснулся линии или оказался за ней.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure><p>Обсудите в классе, кто прошёл линию раньше и как это видно по кадрам.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Участник А. Какой кадр первый?",
+          "explanation": "В кадре 6 правый край прямоугольника А ещё не дошёл до линии. В кадре 7 он уже за ней.",
+          "reviewLabel": "Первый кадр для А",
+          "mode": "short",
+          "answer": "7",
+          "accepted": [
+            "7"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "frameNumbers": [
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "s2q2",
+          "title": "Участник Б. Какой кадр первый?",
+          "explanation": "В кадре 7 между прямоугольником Б и линией ещё есть зазор. В кадре 8 правый край уже за линией.",
+          "reviewLabel": "Первый кадр для Б",
+          "mode": "short",
+          "answer": "8",
+          "accepted": [
+            "8"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "frameNumbers": [
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "check2",
+          "title": "Кто прошёл линию раньше?",
+          "options": [
+            "А",
+            "Б",
+            "Определить нельзя"
+          ],
+          "answer": "0",
+          "explanation": "В кадре 7 корпус А уже за линией, а корпус Б ещё до неё."
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что показывает кадр",
+      "body": "<p>Рабочее правило. Идём по кадрам по порядку. Находим первый кадр, где передний край корпуса на линии или за ней. Сверяем с предыдущим кадром. Распределите три высказывания: наблюдение, вывод по наблюдению или предположение.</p><p>1. В кадре 7 передний край корпуса А за линией, у Б до неё.</p><p>2. А пересекла линию раньше Б.</p><p>3. А бежала быстрее Б на всём протяжении забега.</p>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Высказывание 1",
+          "explanation": "Положение обоих участников видно на самом кадре.",
+          "reviewLabel": "Высказывание 1",
+          "options": [
+            "Вывод",
+            "Предположение",
+            "Наблюдение"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s3q2",
+          "title": "Высказывание 2",
+          "explanation": "Порядок пересечения установили по положению участников.",
+          "reviewLabel": "Высказывание 2",
+          "options": [
+            "Вывод",
+            "Предположение",
+            "Наблюдение"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s3q3",
+          "title": "Высказывание 3",
+          "explanation": "Одна линия не показывает скорость на всём пути.",
+          "reviewLabel": "Высказывание 3",
+          "options": [
+            "Предположение",
+            "Вывод",
+            "Наблюдение"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Одинаковая отметка",
+      "body": "<p>Другая запись. На кадре 17 передние края обоих корпусов до линии, на кадре 18 — за ней. При этом Б находится дальше от линии, чем А. Можно ли установить, чьё пересечение было раньше?</p><p>1. Раньше А.</p><p>2. Раньше Б.</p><p>3. Порядок нельзя установить по этим кадрам. Назовите основание.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Какой вариант обоснован?",
+          "explanation": "Оба пересечения произошли между кадрами 17 и 18. Кто был впереди в кадре 18, мог обогнать другого уже за линией.",
+          "reviewLabel": "Какой вариант обоснован?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "note4",
+          "title": "Как это видно по кадрам 17 и 18?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Запись тренера",
+      "body": "<p>Возвращаемся к записи тренера. В таблице приведены номера первых кадров прохождения линий. Для К1 и К2 обе отметки уже проверили по видео. Кадровый шаг — промежуток между соседними кадрами. На сколько таких шагов позже отмечена Б у каждой линии? Какого одного числа пока не хватает для ответа тренеру?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>Уточняем</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Разница на К1 в кадровых шагах",
+          "explanation": "Для К1 вычти 10 из 11.",
+          "reviewLabel": "Разница на К1 в кадровых шагах",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s5q2",
+          "title": "Разница на К2 в кадровых шагах",
+          "explanation": "На К2 команда А отмечена в кадре 22, а Б в кадре 23.",
+          "reviewLabel": "Разница на К2 в кадровых шагах",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s5q3",
+          "title": "Какой отметки не хватает?",
+          "explanation": "У команды А известны все три отметки. У команды Б известны первые две.",
+          "reviewLabel": "Какой отметки не хватает?",
+          "options": [
+            "Б на К2",
+            "Б на К3",
+            "А на К3"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что поручить ИИ",
+      "body": "<p>Тренер хочет быстрее найти нужный момент. Выберите запрос к программе, которая умеет искать объекты в кадрах.</p><p>1. «Как думаешь, почему Б отстаёт?»</p><p>2. «Найди первый кадр, на котором передний край корпуса Б находится на линии К3 или за ней. Покажи его и предыдущий кадр».</p><p>3. «Посмотри, на каком кадре любая часть участника Б или его палочка оказалась у линии». Что вы проверите сами, когда программа покажет кадр?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>Уточняем</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Номер точного запроса",
+          "explanation": "Нужны два соседних кадра с корпусом Б у К3. Палочка может пересечь линию раньше.",
+          "reviewLabel": "Номер точного запроса",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "note6",
+          "title": "Что проверишь в ответе программы?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Кадр К3",
+      "body": "<p>Учебный ответ ИИ: «Команда Б пересекла линию К3 на кадре 36».</p><p>1. Что в кадре 36 уже за линией? Где передний край корпуса Б?</p><p>2. Укажите первый кадр, на котором передний край корпуса Б дошёл до линии или оказался за ней. Назовите предыдущий кадр, подтверждающий вашу отметку.</p><p>3. Какую отметку в таблице тренера вы предложите сохранить?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-7-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-7-4.svg\" alt=\"Схема к заданию «Кадр К3». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "На каком кадре корпус Б впервые достиг линии К3 или пересёк её?",
+          "explanation": "В кадре 36 за линией палочка. Даже в кадре 37 корпус Б ещё перед линией.",
+          "reviewLabel": "Номер кадра для таблицы",
+          "mode": "short",
+          "answer": "38",
+          "accepted": [
+            "38"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "35",
+            "36",
+            "37",
+            "38"
+          ],
+          "pickPrefix": "Кадр "
+        },
+        {
+          "id": "check7a",
+          "title": "Что уже за линией в кадре 36?",
+          "options": [
+            "Корпус Б",
+            "Палочка",
+            "И корпус Б, и палочка"
+          ],
+          "answer": "1",
+          "explanation": "Смотри на передний край корпуса. За линией пока только палочка."
+        },
+        {
+          "id": "check7b",
+          "title": "На каком предыдущем кадре корпус Б ещё перед линией?",
+          "options": [
+            "35",
+            "36",
+            "37"
+          ],
+          "answer": "2",
+          "explanation": "Непосредственно перед кадром 38 идёт кадр 37."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Запись тренера</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>Уточняем</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 8,
+      "title": "Проверенная таблица",
+      "body": "<p>Сопоставьте разницу номеров кадров на трёх линиях. Закончите фразу: «Тренеру стоит посмотреть участок от … до …, потому что разница между отметками выросла с … до … кадровых шагов».</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>38</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "На каком участке вырос разрыв?",
+          "explanation": "На К1 и К2 разница в один шаг, а на К3 уже в четыре шага.",
+          "reviewLabel": "На каком участке вырос разрыв?",
+          "options": [
+            "На обоих",
+            "К1–К2",
+            "К2–К3"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "check8",
+          "title": "Как изменился разрыв на этом участке?",
+          "options": [
+            "С 4 шагов до 1",
+            "Остался равен 1 шагу",
+            "С 1 шага до 4"
+          ],
+          "answer": "2",
+          "explanation": "Сравниваем разницу на К2 и К3. На К2 это 1 шаг, на К3 — 4."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Кадр К3</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-7-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-7-4.svg\" alt=\"Схема к заданию «Кадр К3». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 5. Запись тренера</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>Уточняем</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Одинаковая отметка</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-4-3.svg\" alt=\"Схема к заданию «Одинаковая отметка». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Три соседних кадра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-2-2.svg\" alt=\"Схема к заданию «Три соседних кадра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Эстафета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-1-1.svg\" alt=\"Схема к заданию «Эстафета». Открыть крупнее\"></a></figure></details>",
+      "slide": "9"
+    },
+    {
+      "screen": 9,
+      "title": "Новая запись",
+      "body": "<p>На другой тренировке у линии сохранились только кадры 14 и 17. В кадре 14 передние края обоих корпусов до линии, в кадре 17 — за ней. Б находится дальше от линии. Учебный помощник пишет: «Команда Б пересекла линию первой».</p><p>1. Что мы точно знаем о пересечении обеих команд?</p><p>2. Можно ли по этим кадрам установить порядок пересечений? Объясните ответ.</p><p>3. Какие данные вы запросите, чтобы проверить порядок?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/01/fig-9-5.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/01/fig-9-5.svg\" alt=\"Схема к заданию «Новая запись». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Подтверждён ли вывод помощника?",
+          "explanation": "К кадру 17 обе команды уже пересекли линию. Самих моментов пересечения мы не видим.",
+          "reviewLabel": "Подтверждён ли вывод помощника?",
+          "options": [
+            "Да, Б была первой",
+            "Первой была А",
+            "Порядок неизвестен"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "Какие кадры стоит поискать?",
+          "explanation": "Нужна запись между кадрами 14 и 17.",
+          "reviewLabel": "Какие кадры стоит поискать?",
+          "options": [
+            "15 и 16",
+            "18 и 19",
+            "12 и 13"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "10"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы проверить отметку ИИ, я…» или «Если двух кадров мало, я…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "11"
+    }
+  ]
+}

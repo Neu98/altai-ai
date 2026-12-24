@@ -1,0 +1,249 @@
+{
+  "grade": 8,
+  "lesson": 19,
+  "title": "«Белые кеды отмылись за десять секунд». Пятно исчезло или кадр стал светлее?",
+  "theme": "Освещение и яркость пятна",
+  "summary": "Что можно сказать по двум кадрам?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_19_8_klass.docx",
+    "sha256": "fdde686ccb4e6191c36057df2d12e796560893b5873d4f5bb8af82c9cbc496f8",
+    "materials": {
+      "handout-1.pdf": "58d0fcbf03a6064c9eeee4112c6146813d0baf0044722b2c33184bc04d7d8cd3",
+      "scenario.pdf": "fcbebb5f577f9b5f50774eb846a6d17f3c1e947108efd37d2a9a30ee504dff36",
+      "presentation.pdf": "424e3e8189da2a4da546ac9fa32e57cb585c277f8d92fa5180375a2d7fb1d1a8",
+      "handout-1.docx": "1e29429b795804e7f0a86397efe90d8aab3be300fb295e630ee0b02c45a09b63",
+      "presentation.pptx": "7bcd4cddc3fe31297ad17623b57eaac26a0f76e44d51dbee45f10914492852ba",
+      "scenario.docx": "fdde686ccb4e6191c36057df2d12e796560893b5873d4f5bb8af82c9cbc496f8"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что можно сказать по двум кадрам?",
+      "body": "<p>Автор ролика показывает два кадра и говорит «Белые кеды отмылись за десять секунд». На первом кадре пятно заметнее. На втором ткань выглядит светлее. Что редакция школьного медиа может подтвердить по этим кадрам?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-1-1.svg\" alt=\"Схема к заданию «Что можно сказать по двум кадрам?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что изменилось на снимках?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Как свет влияет на вид одного и того же кеда?",
+      "body": "<p>Камера регистрирует свет, отражённый от ткани. При прежних настройках более яркое освещение может сделать светлее и пятно, и чистую ткань. В журнале используется шкала яркости изображения от 0 до 255. Чем больше число, тем светлее участок на снимке.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что может посветлеть при усилении света?",
+          "explanation": "Оба участка отражают свет.",
+          "reviewLabel": "Что может посветлеть при усилении света?",
+          "options": [
+            "Оба участка",
+            "Только чистая ткань",
+            "Только пятно"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Как меняется снимок, если кед ещё не чистили?",
+      "body": "<p>В архиве есть два кадра одного кеда до чистки. В А свет обычный, в Б — ярче. Рамки показывают два небольших участка ткани. Числа в журнале — средняя яркость внутри каждой рамки.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-3-2.svg\" alt=\"Схема к заданию «Как меняется снимок, если кед ещё не чистили?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Яркость пятна</th><th scope=\"col\">Яркость ткани рядом</th></tr></thead><tbody><tr><td>А</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>146</td><td>218</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Разность яркостей ткани и пятна в А",
+          "explanation": "Вычти 104 из 176.",
+          "reviewLabel": "Разность яркостей ткани и пятна в А",
+          "mode": "short",
+          "answer": "72",
+          "accepted": [
+            "72"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s3q2",
+          "title": "На сколько выросла яркость пятна от А к Б?",
+          "explanation": "Разница равна 146 − 104.",
+          "reviewLabel": "На сколько выросла яркость пятна от А к Б?",
+          "mode": "short",
+          "answer": "42",
+          "accepted": [
+            "42"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4–5"
+    },
+    {
+      "screen": 4,
+      "title": "Почему одного числа недостаточно?",
+      "body": "<p>При переключении света кед ещё не чистили, а яркость пятна выросла. Подберите условия, при которых можно проверить изменение самого пятна.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "6"
+    },
+    {
+      "screen": 5,
+      "title": "Как выбрать пару для проверки чистки?",
+      "body": "<p>В архиве четыре кадра. А и Б сняли до чистки, В и Г — после чистки и высыхания. У каждого кадра указан режим освещения. Выберите один снимок до и один после при одинаковом свете.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-5-3.svg\" alt=\"Схема к заданию «Как выбрать пару для проверки чистки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какая пара снята до и после при обычном свете?",
+          "explanation": "Б и В сняли при ярком свете.",
+          "reviewLabel": "Какая пара снята до и после при обычном свете?",
+          "options": [
+            "А и В",
+            "А и Г",
+            "Б и В"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как меняется снимок, если кед ещё не чистили?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-3-2.svg\" alt=\"Схема к заданию «Как меняется снимок, если кед ещё не чистили?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Яркость пятна</th><th scope=\"col\">Яркость ткани рядом</th></tr></thead><tbody><tr><td>А</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>146</td><td>218</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что можно сказать по двум кадрам?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-1-1.svg\" alt=\"Схема к заданию «Что можно сказать по двум кадрам?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 6,
+      "title": "Насколько пятно отличается от чистой ткани?",
+      "body": "<p>В выбранной паре вычтите яркость пятна из яркости чистой ткани для каждого кадра. Сравните разности и запишите вывод.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Состояние и свет</th><th scope=\"col\">Пятно</th><th scope=\"col\">Ткань рядом</th></tr></thead><tbody><tr><td>А</td><td>До, обычный</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>До, яркий</td><td>146</td><td>218</td></tr><tr><td>В</td><td>После, яркий</td><td>200</td><td>218</td></tr><tr><td>Г</td><td>После, обычный</td><td>158</td><td>176</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Разность яркостей в Г",
+          "explanation": "Разница равна 176 − 158.",
+          "reviewLabel": "Разность яркостей в Г",
+          "mode": "short",
+          "answer": "18",
+          "accepted": [
+            "18"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Как выбрать пару для проверки чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-5-3.svg\" alt=\"Схема к заданию «Как выбрать пару для проверки чистки?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как меняется снимок, если кед ещё не чистили?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-3-2.svg\" alt=\"Схема к заданию «Как меняется снимок, если кед ещё не чистили?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Яркость пятна</th><th scope=\"col\">Яркость ткани рядом</th></tr></thead><tbody><tr><td>А</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>146</td><td>218</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что можно сказать по двум кадрам?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-1-1.svg\" alt=\"Схема к заданию «Что можно сказать по двум кадрам?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "На какие кадры должен опираться ответ ИИ?",
+      "body": "<p>Сначала напишите свой вывод для школьной редакции. Затем проверьте два ответа ИИ. Укажите, какие кадры и числа подтверждают вывод.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Состояние и свет</th><th scope=\"col\">Пятно</th><th scope=\"col\">Ткань рядом</th></tr></thead><tbody><tr><td>А</td><td>До, обычный</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>До, яркий</td><td>146</td><td>218</td></tr><tr><td>В</td><td>После, яркий</td><td>200</td><td>218</td></tr><tr><td>Г</td><td>После, обычный</td><td>158</td><td>176</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что мешает отнести все 96 делений к чистке?",
+          "explanation": "А и В сняты при разном свете.",
+          "reviewLabel": "Что мешает отнести все 96 делений к чистке?",
+          "options": [
+            "Пропуск данных о яркости пятна",
+            "Одинаковый свет",
+            "Смена света"
+          ],
+          "answer": "2"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ 1. «Яркость пятна выросла со 104 в А до 200 в В. Рост на 96 делений можно записать как результат чистки, поэтому на итоговой фотографии пятно исчезло полностью.»</blockquote><blockquote>Ответ ИИ 2. «В А и Г чистый участок имеет яркость 176. При одинаковом свете разность между ним и пятном уменьшилась с 72 до 18. Пятно менее заметно, а разность сохранилась.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Как выбрать пару для проверки чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-5-3.svg\" alt=\"Схема к заданию «Как выбрать пару для проверки чистки?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как меняется снимок, если кед ещё не чистили?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-3-2.svg\" alt=\"Схема к заданию «Как меняется снимок, если кед ещё не чистили?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Яркость пятна</th><th scope=\"col\">Яркость ткани рядом</th></tr></thead><tbody><tr><td>А</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>146</td><td>218</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что можно сказать по двум кадрам?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-1-1.svg\" alt=\"Схема к заданию «Что можно сказать по двум кадрам?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Показывают ли кадры десять секунд чистки?",
+      "body": "<p>На полосе просмотра ролика кадр А виден в 00:00, кадр В — в 00:10. В опубликованном фрагменте показаны только снимки до и после. Времени начала и окончания чистки в журнале нет.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Состояние и свет</th><th scope=\"col\">Пятно</th><th scope=\"col\">Ткань рядом</th></tr></thead><tbody><tr><td>А</td><td>До, обычный</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>До, яркий</td><td>146</td><td>218</td></tr><tr><td>В</td><td>После, яркий</td><td>200</td><td>218</td></tr><tr><td>Г</td><td>После, обычный</td><td>158</td><td>176</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Что подтвердит время чистки?",
+          "explanation": "Склейки или ускорение могут сократить показ.",
+          "reviewLabel": "Что подтвердит время чистки?",
+          "options": [
+            "Непрерывная запись в реальном времени",
+            "Два снимка через десять секунд ролика"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Как выбрать пару для проверки чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-5-3.svg\" alt=\"Схема к заданию «Как выбрать пару для проверки чистки?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как меняется снимок, если кед ещё не чистили?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-3-2.svg\" alt=\"Схема к заданию «Как меняется снимок, если кед ещё не чистили?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Яркость пятна</th><th scope=\"col\">Яркость ткани рядом</th></tr></thead><tbody><tr><td>А</td><td>104</td><td>176</td></tr><tr><td>Б</td><td>146</td><td>218</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что можно сказать по двум кадрам?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/19/fig-1-1.svg\" alt=\"Схема к заданию «Что можно сказать по двум кадрам?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Что изменилось на снимках другого кеда?",
+      "body": "<p>В другом обзоре ИИ сравнил К и Л и сообщил «Пятно стало светлее на 45 единиц, значит, средство сработало». В журнале есть третий кадр. Ракурс, настройки камеры и обработка снимков одинаковы. Кед сухой во всех кадрах.</p><p>Цель самостоятельной работы. Установите, менялась ли заметность пятна в сопоставимых условиях. Выберите контрольный участок и обоснуйте выбор.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Состояние и свет</th><th scope=\"col\">Пятно</th><th scope=\"col\">Ткань рядом</th></tr></thead><tbody><tr><td>К</td><td>До, обычный</td><td>120</td><td>180</td></tr><tr><td>Л</td><td>После, яркий</td><td>165</td><td>225</td></tr><tr><td>М</td><td>После, обычный</td><td>120</td><td>180</td></tr></tbody></table></div><p>1. Какие кадры сравните для проверки чистки? Объясните выбор.</p><p>2. Найдите разность яркостей в каждом из выбранных кадров. Что показал расчёт?</p><p>3. Почему числа К и Л не подтверждают вывод ИИ? Уточните подпись к ролику.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какие снимки сравнить при одинаковом свете до и после?",
+          "explanation": "Только К и М сделаны при обычном свете.",
+          "reviewLabel": "Какие снимки сравнить при одинаковом свете до и после?",
+          "options": [
+            "Л и М",
+            "К и Л",
+            "К и М"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "Разность яркостей в М",
+          "explanation": "Разница 180 − 120 такая же, как в К.",
+          "reviewLabel": "Разность яркостей в М",
+          "mode": "short",
+          "answer": "60",
+          "accepted": [
+            "60"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Предложите свой контрольный участок для новой пары фотографий. Объясните, почему выбрали именно его. Опишите, что будете делать, если на нём окажется блик только в одном кадре.</p></details>",
+      "independent": true,
+      "slide": "12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Проверяя обещание о чистке по двум фото, я сравню…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

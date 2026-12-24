@@ -1,0 +1,272 @@
+{
+  "grade": 7,
+  "lesson": 5,
+  "title": "Как выбрать более лёгкий материал для детали того же размера?",
+  "theme": "Объём, масса и плотность материала",
+  "summary": "Библиотека возит книги между кабинетами на тележке.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_05_7_klass.docx",
+    "sha256": "6a05112e74a7540985df181f9f1d83d93c4c664be9654503e963ddfdbdabe0cf",
+    "materials": {
+      "handout-1.pdf": "b5de1a29386cda69995186d55f1ad1c274449042ebef8f1685022d0d9ba4c089",
+      "scenario.pdf": "0cad02acfe91894bb0e71a5f2f4bab950bc0256aaf8fe4224142913c78370935",
+      "presentation.pdf": "0e90d10e1f79e1768ff98a0b7fc2f5311d5b64689bb5c806bcc5e55c94a9fec4",
+      "handout-1.docx": "daabfe50654d5b2be529591021cedab42c3bb165c81cf3bbe2c0f2afbc2a9ae6",
+      "presentation.pptx": "df3fb8650929dbacd09b7c79983cc26386958292ebde81a3dac094fb0d74a7a0",
+      "scenario.docx": "6a05112e74a7540985df181f9f1d83d93c4c664be9654503e963ddfdbdabe0cf"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Полка для тележки с книгами",
+      "body": "<p>Библиотека возит книги между кабинетами на тележке. Для неё нужна полка размером 40 × 25 × 1 см. Масса полки должна быть не больше 800 г. Поставщик дал небольшие образцы трёх материалов. Как по образцу понять, какой будет масса целой полки?</p>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что нужно узнать?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Два образца одного размера",
+      "body": "<p>Образцы М и Н имеют одинаковую форму и объём 100 см³ каждый. Масса М — 60 г, масса Н — 80 г. Какой материал даёт меньшую массу при таком объёме? Что в этом сравнении одинаково?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-2-1.svg\" alt=\"Схема к заданию «Два образца одного размера». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какой образец легче?",
+          "explanation": "При том же объёме 60 г меньше 80 г.",
+          "reviewLabel": "Какой образец легче?",
+          "options": [
+            "Одинаковая масса",
+            "М",
+            "Н"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Масса одного кубического сантиметра",
+      "body": "<p>У куска однородного материала М объём 10 см³ и масса 6 г. На схеме его объём разделён на десять одинаковых кубиков по 1 см³. Какая масса приходится на один такой кубик?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-3-2.svg\" alt=\"Схема к заданию «Масса одного кубического сантиметра». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Масса одного кубика, г",
+          "explanation": "6 г распределены между десятью одинаковыми кубиками.",
+          "reviewLabel": "Масса одного кубика, г",
+          "mode": "short",
+          "answer": "0,6",
+          "accepted": [
+            "0,6"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Сколько материала в целой полке",
+      "body": "<p>Длина полки 40 см, ширина 25 см, толщина 1 см. Плотность материала М — 0,6 г/см³. Найдите объём полки и массу, которую она имела бы из материала М.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-4-3.svg\" alt=\"Схема к заданию «Сколько материала в целой полке». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Объём полки, см³",
+          "explanation": "Перемножь длину, ширину и толщину в сантиметрах.",
+          "reviewLabel": "Объём полки, см³",
+          "mode": "short",
+          "answer": "1000",
+          "accepted": [
+            "1000"
+          ],
+          "match": "quantity",
+          "unit": "см³"
+        },
+        {
+          "id": "s4q2",
+          "title": "Масса полки, г",
+          "explanation": "В полке 1000 кубических сантиметров по 0,6 г.",
+          "reviewLabel": "Масса полки, г",
+          "mode": "short",
+          "answer": "600",
+          "accepted": [
+            "600"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Данные поставщика",
+      "body": "<p>У поставщика три материала. Образцы вырезаны из тех же материалов, из которых сделают полку. Найдите плотность каждого материала, затем массу каждой полки объёмом 1000 см³. Какие варианты укладываются в 800 г?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Материал</th><th scope=\"col\">Объём образца</th><th scope=\"col\">Масса образца</th></tr></thead><tbody><tr><td>А</td><td>100 см³</td><td>65 г</td></tr><tr><td>Б</td><td>80 см³</td><td>60 г</td></tr><tr><td>В</td><td>40 см³</td><td>38 г</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Плотность материала В, г/см³",
+          "explanation": "Раздели массу образца 38 г на его объём 40 см³.",
+          "reviewLabel": "Плотность материала В, г/см³",
+          "mode": "short",
+          "answer": "0,95",
+          "accepted": [
+            "0,95"
+          ],
+          "match": "quantity",
+          "unit": "г/см³"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Сколько материала в целой полке</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-4-3.svg\" alt=\"Схема к заданию «Сколько материала в целой полке». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Масса одного кубического сантиметра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-3-2.svg\" alt=\"Схема к заданию «Масса одного кубического сантиметра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Два образца одного размера</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-2-1.svg\" alt=\"Схема к заданию «Два образца одного размера». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что поручить учебному помощнику",
+      "body": "<p>Выберите запрос, который поможет проверить ваш расчёт.</p><p>1. «Отсортируй образцы по массе. Предложи самый лёгкий для полки».</p><p>2. «По таблице найди плотность каждого материала. Рассчитай массу полки объёмом 1000 см³. Покажи действия, укажи массы в граммах и отметь варианты не тяжелее 800 г». Какие числа из условия вы сверите в ответе сами?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Материал</th><th scope=\"col\">Объём образца</th><th scope=\"col\">Масса образца</th></tr></thead><tbody><tr><td>А</td><td>100 см³</td><td>65 г</td></tr><tr><td>Б</td><td>80 см³</td><td>60 г</td></tr><tr><td>В</td><td>40 см³</td><td>38 г</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Номер подходящего запроса",
+          "explanation": "Сначала нужна плотность образца, затем масса целой полки и сравнение с пределом.",
+          "reviewLabel": "Номер подходящего запроса",
+          "options": [
+            "1",
+            "2"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Сколько материала в целой полке</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-4-3.svg\" alt=\"Схема к заданию «Сколько материала в целой полке». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Масса одного кубического сантиметра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-3-2.svg\" alt=\"Схема к заданию «Масса одного кубического сантиметра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Два образца одного размера</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-2-1.svg\" alt=\"Схема к заданию «Два образца одного размера». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Подойдёт ли материал с самым лёгким образцом",
+      "body": "<p>В таблице поставщика у образца В объём 40 см³ и масса 38 г. Объём полки — 1000 см³. Сначала проверьте свой расчёт для В. Затем прочитайте ответ помощника и укажите, какое решение подтверждают числа.</p><blockquote>Ответ ИИ. «У образца В наименьшая масса — 38 г. Плотность материала В равна 0,95 г/см³. Образец самый лёгкий, значит, и полка будет самой лёгкой и уложится в 800 г».</blockquote><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Материал</th><th scope=\"col\">Объём образца</th><th scope=\"col\">Масса образца</th></tr></thead><tbody><tr><td>А</td><td>100 см³</td><td>65 г</td></tr><tr><td>Б</td><td>80 см³</td><td>60 г</td></tr><tr><td>В</td><td>40 см³</td><td>38 г</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Масса полки из В, г",
+          "explanation": "Каждый кубический сантиметр материала имеет массу 0,95 г. В полке их тысяча.",
+          "reviewLabel": "Масса полки из В, г",
+          "mode": "short",
+          "answer": "950",
+          "accepted": [
+            "950"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        }
+      ],
+      "reviewPrevious": [
+        "s5q1"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Сколько материала в целой полке</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-4-3.svg\" alt=\"Схема к заданию «Сколько материала в целой полке». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Масса одного кубического сантиметра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-3-2.svg\" alt=\"Схема к заданию «Масса одного кубического сантиметра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Два образца одного размера</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-2-1.svg\" alt=\"Схема к заданию «Два образца одного размера». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Какие материалы передать на испытание",
+      "body": "<p>Сверьте расчёт масс с пределом 800 г. Назовите все материалы, которые проходят по массе. Укажите самый лёгкий из них и скажите, что нужно проверить перед окончательным выбором.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Материал</th><th scope=\"col\">Плотность</th><th scope=\"col\">Масса полки</th></tr></thead><tbody><tr><td>А</td><td>0,65 г/см³</td><td>650 г</td></tr><tr><td>Б</td><td>0,75 г/см³</td><td>750 г</td></tr><tr><td>В</td><td>0,95 г/см³</td><td>950 г</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какие полки проходят по массе?",
+          "explanation": "Ровно 800 г тоже допустимо. Масса В превышает предел.",
+          "reviewLabel": "Какие полки проходят по массе?",
+          "options": [
+            "А и Б",
+            "Только А",
+            "Б и В"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Данные поставщика</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Материал</th><th scope=\"col\">Объём образца</th><th scope=\"col\">Масса образца</th></tr></thead><tbody><tr><td>А</td><td>100 см³</td><td>65 г</td></tr><tr><td>Б</td><td>80 см³</td><td>60 г</td></tr><tr><td>В</td><td>40 см³</td><td>38 г</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Сколько материала в целой полке</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-4-3.svg\" alt=\"Схема к заданию «Сколько материала в целой полке». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Масса одного кубического сантиметра</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-3-2.svg\" alt=\"Схема к заданию «Масса одного кубического сантиметра». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Два образца одного размера</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-2-1.svg\" alt=\"Схема к заданию «Два образца одного размера». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Новая полка с другой толщиной",
+      "body": "<p>Для другого крепления нужна полка 40 × 25 × 1,2 см. Предел массы — 800 г. Плотность материала А — 0,65 г/см³, материала Б — 0,75 г/см³.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/05/fig-9-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/05/fig-9-4.svg\" alt=\"Схема к заданию «Новая полка с другой толщиной». Открыть крупнее\"></a></figure><blockquote>Ответ ИИ. «Полка из А имеет массу 650 г, из Б — 750 г. Оба материала подходят по массе».</blockquote><p>1. Каков объём новой полки?</p><p>2. Какова её масса из материала А и из материала Б?</p><p>3. Какой материал подходит по массе? Чем вы обоснуете решение?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Объём новой полки, см³",
+          "explanation": "Толщина выросла до 1,2 см. Умножь площадь 1000 см² на новую толщину.",
+          "reviewLabel": "Объём новой полки, см³",
+          "mode": "short",
+          "answer": "1200",
+          "accepted": [
+            "1200"
+          ],
+          "match": "quantity",
+          "unit": "см³"
+        },
+        {
+          "id": "s9q2",
+          "title": "Масса новой полки из А, г",
+          "explanation": "Умножь 0,65 на новый объём 1200.",
+          "reviewLabel": "Масса новой полки из А, г",
+          "mode": "short",
+          "answer": "780",
+          "accepted": [
+            "780"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что проходит по массе?",
+          "explanation": "Полка из Б имеет массу 900 г, из А — 780 г при пределе 800 г.",
+          "reviewLabel": "Что проходит по массе?",
+          "options": [
+            "Оба материала",
+            "Только Б",
+            "Только А"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы по маленькому образцу рассчитать массу полки, я…» или «Если в чертеже поменялась толщина, в ответе ИИ я сверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

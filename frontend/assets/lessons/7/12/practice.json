@@ -1,0 +1,265 @@
+{
+  "grade": 7,
+  "lesson": 12,
+  "title": "Укладывается ли посылка в лимит?",
+  "theme": "Границы измерения массы",
+  "summary": "Подойдёт ли тариф для посылки?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_12_7_klass.docx",
+    "sha256": "e1f19b1fb52d9b80e200c8d5c5d43ff2e109db6baf48e08adfbef2be82e62064",
+    "materials": {
+      "handout-1.pdf": "baf79c0f13bd16de57e99cc0bd7f7869caf2f8625166dd2e355ccc43c2abaa45",
+      "scenario.pdf": "1a1e6333dc88396cf0474910d2c00f0dfc7a53217598365c62a5475bdf178543",
+      "presentation.pdf": "e9e36ca209f52c98dc216c2a5f3984932c157123c6cf44f5af47e123f41a2887",
+      "handout-1.docx": "7f884258e87bba37aa9fddee4e5948468cf75e638ab741ad876200afaa11b20c",
+      "presentation.pptx": "75b5501319e2a723223b42ba0d08c42c512bd9f5b3706c7a85c51dc2b8e9b412",
+      "scenario.docx": "e1f19b1fb52d9b80e200c8d5c5d43ff2e109db6baf48e08adfbef2be82e62064"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Подойдёт ли тариф для посылки?",
+      "body": "<p>Ту же посылку с деталями для выставки нужно отправить по учебному тарифу. Он подходит, если масса закрытой посылки не больше 1 000 г. Что означает «не больше»?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что допускает тариф?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Одна посылка и три показания",
+      "body": "<p>Посылку взвесили на весах А три раза. Каждый раз её снимали, проверяли пустые весы и ставили посылку снова. Получили 992 г, 995 г и 998 г. Какие два значения показывают, насколько различаются результаты?</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Размах показаний, г",
+          "explanation": "Из наибольшего показания 998 вычти наименьшее 992.",
+          "reviewLabel": "Размах показаний, г",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какое число представляет серию",
+      "body": "<p>Найдите среднее трёх показаний. Сложите их и разделите сумму на три. Как расположено среднее относительно других показаний?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Среднее показание, г",
+          "explanation": "Сумма трёх показаний 2985 г. Раздели её на три.",
+          "reviewLabel": "Среднее показание, г",
+          "mode": "short",
+          "answer": "995",
+          "accepted": [
+            "995"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Что известно о возможной массе",
+      "body": "<p>По условию модели масса может отличаться от среднего не более чем на 10 г в каждую сторону. Среднее равно 995 г. Найдите нижнюю и верхнюю границы возможной массы.</p>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Верхняя граница массы, г",
+          "explanation": "К среднему нужно прибавить 10 г, заданные в условии.",
+          "reviewLabel": "Верхняя граница массы, г",
+          "mode": "short",
+          "answer": "1005",
+          "accepted": [
+            "1005"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Три результата сравнения",
+      "body": "<p>Лимит составляет 1 000 г включительно. По таблице определите, какой случай соответствует интервалу посылки от 985 до 1 005 г. Что уже можно решить?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение интервала</th><th scope=\"col\">Решение</th></tr></thead><tbody><tr><td>Верхняя граница не выше лимита</td><td>Тариф подходит.</td></tr><tr><td>Нижняя граница выше лимита</td><td>Масса превышает лимит.</td></tr><tr><td>В интервале есть допустимые значения и значения выше лимита</td><td>Нужно уточнить измерение.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Что следует из интервала?",
+          "explanation": "Граница 1000 г лежит внутри интервала возможной массы.",
+          "reviewLabel": "Что следует из интервала?",
+          "options": [
+            "Нужно уточнить массу",
+            "Лимит точно соблюдён",
+            "Лимит точно превышен"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число представляет серию</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Подойдёт ли тариф для посылки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Задайте помощнику свой вопрос о лимите",
+      "body": "<p>Составьте запрос, который поможет проверить тариф. Передайте три показания, границу допустимого отклонения и условие тарифа. Укажите, что проверить самим в ответе.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение интервала</th><th scope=\"col\">Решение</th></tr></thead><tbody><tr><td>Верхняя граница не выше лимита</td><td>Тариф подходит.</td></tr><tr><td>Нижняя граница выше лимита</td><td>Масса превышает лимит.</td></tr><tr><td>В интервале есть допустимые значения и значения выше лимита</td><td>Нужно уточнить измерение.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "note6",
+          "mode": "write",
+          "title": "Какой вопрос вы зададите о лимите?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое число представляет серию</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Подойдёт ли тариф для посылки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Достаточно ли верного среднего",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что известно</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Три показания весов А</td><td>992 г, 995 г, 998 г</td></tr><tr><td>Заданное отклонение от среднего</td><td>До 10 г в каждую сторону</td></tr><tr><td>Лимит учебного тарифа</td><td>1 000 г включительно</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "На сколько верхняя граница выше лимита, г?",
+          "explanation": "Сравни 1005 г с лимитом 1000 г.",
+          "reviewLabel": "На сколько верхняя граница выше лимита, г?",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «Среднее — 995 г. По заданному отклонению интервал от 985 до 1 005 г. Он пересекает лимит 1 000 г, поэтому нужно более точное взвешивание».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Три результата сравнения</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение интервала</th><th scope=\"col\">Решение</th></tr></thead><tbody><tr><td>Верхняя граница не выше лимита</td><td>Тариф подходит.</td></tr><tr><td>Нижняя граница выше лимита</td><td>Масса превышает лимит.</td></tr><tr><td>В интервале есть допустимые значения и значения выше лимита</td><td>Нужно уточнить измерение.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое число представляет серию</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Подойдёт ли тариф для посылки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что изменило более точное взвешивание",
+      "body": "<p>После взвешивания той же посылки на более точных весах среднее равно 996 г. По условию модели масса отличается от среднего не более чем на 2 г. Вычислите новые границы и примите решение.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-8-3.svg\" alt=\"Схема к заданию «Что изменило более точное взвешивание». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "На сколько граммов новая верхняя граница ниже лимита?",
+          "explanation": "Верхняя граница равна 996 + 2. Сравни с 1000.",
+          "reviewLabel": "На сколько граммов новая верхняя граница ниже лимита?",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Достаточно ли верного среднего</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что известно</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Три показания весов А</td><td>992 г, 995 г, 998 г</td></tr><tr><td>Заданное отклонение от среднего</td><td>До 10 г в каждую сторону</td></tr><tr><td>Лимит учебного тарифа</td><td>1 000 г включительно</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Три результата сравнения</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение интервала</th><th scope=\"col\">Решение</th></tr></thead><tbody><tr><td>Верхняя граница не выше лимита</td><td>Тариф подходит.</td></tr><tr><td>Нижняя граница выше лимита</td><td>Масса превышает лимит.</td></tr><tr><td>В интервале есть допустимые значения и значения выше лимита</td><td>Нужно уточнить измерение.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое число представляет серию</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-3-2.svg\" alt=\"Схема к заданию «Какое число представляет серию». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Подойдёт ли тариф для посылки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/12/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/12/fig-1-1.svg\" alt=\"Схема к заданию «Подойдёт ли тариф для посылки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Новая коробка и новый лимит",
+      "body": "<p>У другой коробки три показания. Лимит нового учебного тарифа — 800 г включительно.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Первое</th><th scope=\"col\">Второе</th><th scope=\"col\">Третье</th></tr></thead><tbody><tr><td>790 г</td><td>795 г</td><td>800 г</td></tr></tbody></table></div><p>Масса по условию модели может отличаться от среднего не более чем на 5 г.</p><blockquote>Ответ ИИ. «Верхняя граница равна 800 г. Чтобы тариф подошёл, она должна быть строго меньше 800 г. Поэтому по этому тарифу коробку отправить нельзя».</blockquote><p>1. Чему равны среднее, нижняя и верхняя границы?</p><p>2. Подходит ли тариф? Объясните, где ИИ неверно прочитал условие.</p><p>3. Если отклонение от среднего составит до 10 г, какими будут границы? Какое решение тогда примете?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Среднее показание, г",
+          "explanation": "Сложи 790, 795 и 800, раздели на три.",
+          "reviewLabel": "Среднее показание, г",
+          "mode": "short",
+          "answer": "795",
+          "accepted": [
+            "795"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        },
+        {
+          "id": "s9q2",
+          "title": "Верхняя граница при отклонении до 5 г, г",
+          "explanation": "К среднему 795 г прибавляем 5 г.",
+          "reviewLabel": "Верхняя граница при отклонении до 5 г, г",
+          "mode": "short",
+          "answer": "800",
+          "accepted": [
+            "800"
+          ],
+          "match": "quantity",
+          "unit": "г"
+        },
+        {
+          "id": "s9q3",
+          "title": "Подойдёт ли тариф при отклонении до 5 г?",
+          "explanation": "Верхняя граница равна лимиту. Ровно 800 г разрешается.",
+          "reviewLabel": "Подойдёт ли тариф при отклонении до 5 г?",
+          "options": [
+            "Нужно уточнить массу",
+            "Нет",
+            "Да"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q4",
+          "title": "Что меняется при отклонении до 10 г?",
+          "explanation": "От 785 до 805 г возможны значения по обе стороны лимита.",
+          "reviewLabel": "Что меняется при отклонении до 10 г?",
+          "options": [
+            "Тариф точно подходит",
+            "Лимит точно превышен",
+            "Нужно уточнить массу"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Когда среднее близко к лимиту, я проверю…» или «Чтобы проверить совет ИИ о тарифе, мне нужно знать…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

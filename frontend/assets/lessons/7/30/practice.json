@@ -1,0 +1,278 @@
+{
+  "grade": 7,
+  "lesson": 30,
+  "title": "Почему вращение колёс ещё не гарантирует, что робот продвинулся?",
+  "theme": "Показания колёс и смещение корпуса",
+  "summary": "Почему одинаковый сигнал дал разные наблюдения?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_30_7_klass.docx",
+    "sha256": "1e674d03449bf6379d7ad9233c59f7a428b1af44b7d5d0d98e96afed94856386",
+    "materials": {
+      "handout-1.pdf": "1d2965be1e1b5bc6ed7da548ea56dca101dc5f57b6aa573034885e162fff6496",
+      "scenario.pdf": "2cbd92e13e2a3cd59f988ffa154d46ca8d5a4b2c605a401e9435a465b15e1477",
+      "presentation.pdf": "ea99a02586e257a1c314b8d4809eb4a962d9b2c6583da7a633a5aead0a015ddd",
+      "handout-1.docx": "877ae4fe8326e957ae2cea74be0ca00f4278843f29e1a034560a3b0fc0ea9a3d",
+      "presentation.pptx": "597f2b19e3da4abdbc6384023b95e27f4826da75cf249f67205cec7f2dc57f66",
+      "scenario.docx": "1e674d03449bf6379d7ad9233c59f7a428b1af44b7d5d0d98e96afed94856386"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему одинаковый сигнал дал разные наблюдения?",
+      "body": "<p>На прошлом занятии модель ответила «едет» для 05 и 07. В обеих записях датчик показал два оборота, однако по видео корпус продвинулся только в 05. Какие данные помогут различить записи?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему одинаковый сигнал дал разные наблюдения?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что сравнить в начале и конце записи?",
+          "explanation": "Продвижение видно по смещению корпуса.",
+          "reviewLabel": "Что сравнить в начале и конце записи?",
+          "options": [
+            "Размер колеса",
+            "Направление камеры",
+            "Положение корпуса относительно пола"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что фиксируют две системы измерения?",
+      "body": "<p>Датчик колеса считает обороты за 4 с. Внешний измеритель отмечает положение одной точки корпуса по неподвижной шкале. На скользком участке колесо может вращаться и скользить по полу. Корпус при этом может остаться на месте.</p>",
+      "questions": [
+        {
+          "id": "note2x0",
+          "title": "Что измеряет датчик колеса?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        },
+        {
+          "id": "note2x1",
+          "title": "Что измеряем по шкале?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "На сколько сантиметров продвинулся корпус?",
+      "body": "<p>На схеме отмечено положение корпуса в начале и в конце каждой записи. Считайте значения и вычтите начальное положение из конечного.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-3-2.svg\" alt=\"Схема к заданию «На сколько сантиметров продвинулся корпус?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Смещение в 05, см",
+          "explanation": "Из конечных 80 см вычти начальные 20 см.",
+          "reviewLabel": "Смещение в 05, см",
+          "mode": "short",
+          "answer": "60",
+          "accepted": [
+            "60"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        },
+        {
+          "id": "s3q2",
+          "title": "Смещение в 07, см",
+          "explanation": "Обе отметки соответствуют 20 см.",
+          "reviewLabel": "Смещение в 07, см",
+          "mode": "short",
+          "answer": "0",
+          "accepted": [
+            "0"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Что показывают обороты и смещение вместе?",
+      "body": "<p>Сравните вывод о продвижении корпуса в 05 и 07. Объясните, почему нулевое смещение и вращение колеса могут наблюдаться одновременно.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Как дополнить старое правило?",
+      "body": "<p>Старое правило отвечает «едет» при одном обороте и более, при нуле — «стоит». Добавьте смещение корпуса. Если есть оба положения, вычислите смещение и примените новое правило.</p><p>1. Смещение больше 0 см — «едет».</p><p>2. Смещение 0 см, оборотов нет — «стоит».</p><p>3. Смещение 0 см, есть хотя бы один оборот — «буксует на месте».</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-3-2.svg\" alt=\"Схема к заданию «На сколько сантиметров продвинулся корпус?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Новый статус для 07",
+          "explanation": "Колесо вращается при нулевом смещении.",
+          "reviewLabel": "Новый статус для 07",
+          "options": [
+            "Стоит",
+            "Буксует на месте",
+            "Едет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 1. Почему одинаковый сигнал дал разные наблюдения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему одинаковый сигнал дал разные наблюдения?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что получится на трёх новых записях?",
+      "body": "<p>Рассчитайте смещение в каждой записи. Запишите ответы по старому и новому правилам. Метки по видео откроются после личного ответа.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Начало, см</th><th scope=\"col\">Конец, см</th></tr></thead><tbody><tr><td>11</td><td>1</td><td>25</td><td>55</td></tr><tr><td>12</td><td>3</td><td>70</td><td>70</td></tr><tr><td>13</td><td>0</td><td>10</td><td>10</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "В чём различие ответов для 12?",
+          "explanation": "Три оборота удовлетворяют старому правилу, но смещение равно нулю.",
+          "reviewLabel": "В чём различие ответов для 12?",
+          "options": [
+            "Было «стоит», стало «едет»",
+            "Было «едет», стало «буксует на месте»",
+            "Ответы одинаковые"
+          ],
+          "answer": "1"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. На сколько сантиметров продвинулся корпус?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-3-2.svg\" alt=\"Схема к заданию «На сколько сантиметров продвинулся корпус?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему одинаковый сигнал дал разные наблюдения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему одинаковый сигнал дал разные наблюдения?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Помогло ли измерение положения?",
+      "body": "<p>Сверьте ответы с метками. Для сравнения обоих правил смотрим, верно ли они ответили на один вопрос. Продвинулся ли корпус? Ответ «да» соответствует статусу «едет». При «стоит» и «буксует на месте» ответ «нет».</p>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Сколько раз новое правило верно определило продвижение?",
+          "explanation": "Статус «буксует на месте» тоже означает отсутствие продвижения.",
+          "reviewLabel": "Сколько раз новое правило верно определило продвижение?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "firstTable": "<div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Смещение, см</th><th scope=\"col\">Старый ответ</th><th scope=\"col\">Новый ответ</th></tr></thead><tbody><tr><td>11</td><td>30</td><td>Едет</td><td>Едет</td></tr><tr><td>12</td><td>0</td><td>Едет</td><td>Буксует на месте</td></tr><tr><td>13</td><td>0</td><td>Стоит</td><td>Стоит</td></tr></tbody></table></div>",
+      "fullTable": "<div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Смещение, см</th><th scope=\"col\">Старый ответ</th><th scope=\"col\">Новый ответ</th><th scope=\"col\">Метка по видео</th></tr></thead><tbody><tr><td>11</td><td>30</td><td>Едет</td><td>Едет</td><td>Едет</td></tr><tr><td>12</td><td>0</td><td>Едет</td><td>Буксует на месте</td><td>Буксует на месте</td></tr><tr><td>13</td><td>0</td><td>Стоит</td><td>Стоит</td><td>Стоит</td></tr></tbody></table></div>",
+      "revealContent": "<blockquote>Ответ ИИ. «В 12 три оборота, значит, робот продвинулся. Одинаковые показания положения можно отбросить».</blockquote>",
+      "reviewPrevious": [
+        "s6q1"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Что получится на трёх новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Начало, см</th><th scope=\"col\">Конец, см</th></tr></thead><tbody><tr><td>11</td><td>1</td><td>25</td><td>55</td></tr><tr><td>12</td><td>3</td><td>70</td><td>70</td></tr><tr><td>13</td><td>0</td><td>10</td><td>10</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. На сколько сантиметров продвинулся корпус?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-3-2.svg\" alt=\"Схема к заданию «На сколько сантиметров продвинулся корпус?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему одинаковый сигнал дал разные наблюдения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему одинаковый сигнал дал разные наблюдения?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что сообщить, если значение пропущено?",
+      "body": "<p>Оператору дали два примера с двумя оборотами, начальным положением 40 см и конечным 40 см или пропуском. Выберите, какую запись запросить из архива, чтобы проверить статус во втором примере. Обоснуйте запрос.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-8-3.svg\" alt=\"Схема к заданию «Что сообщить, если значение пропущено?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какого значения не хватает во втором примере?",
+          "explanation": "Чтобы вычислить смещение, нужны обе позиции за один интервал.",
+          "reviewLabel": "Какого значения не хватает во втором примере?",
+          "options": [
+            "Начального положения",
+            "Конечного положения",
+            "Числа оборотов"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Помогло ли измерение положения?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Смещение, см</th><th scope=\"col\">Старый ответ</th><th scope=\"col\">Новый ответ</th><th scope=\"col\">Метка по видео</th></tr></thead><tbody><tr><td>11</td><td>30</td><td>Едет</td><td>Едет</td><td>Едет</td></tr><tr><td>12</td><td>0</td><td>Едет</td><td>Буксует на месте</td><td>Буксует на месте</td></tr><tr><td>13</td><td>0</td><td>Стоит</td><td>Стоит</td><td>Стоит</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 6. Что получится на трёх новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Начало, см</th><th scope=\"col\">Конец, см</th></tr></thead><tbody><tr><td>11</td><td>1</td><td>25</td><td>55</td></tr><tr><td>12</td><td>3</td><td>70</td><td>70</td></tr><tr><td>13</td><td>0</td><td>10</td><td>10</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. На сколько сантиметров продвинулся корпус?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-3-2.svg\" alt=\"Схема к заданию «На сколько сантиметров продвинулся корпус?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему одинаковый сигнал дал разные наблюдения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему одинаковый сигнал дал разные наблюдения?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Что сообщить оператору по трём записям?",
+      "body": "<p>Рассчитайте смещение там, где есть два измерения. Присвойте каждой записи статус по новому правилу. При пропуске положения используйте «недостаточно данных».</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Начало, см</th><th scope=\"col\">Конец, см</th></tr></thead><tbody><tr><td>15</td><td>2</td><td>10</td><td>70</td></tr><tr><td>16</td><td>1</td><td>45</td><td>45</td></tr><tr><td>17</td><td>2</td><td>30</td><td>Нет данных</td></tr></tbody></table></div><blockquote>Ответ ИИ. «В 17 робот буксует на месте. Конечного числа нет, значит, смещение нулевое».</blockquote><p>1. Какое смещение получилось в 15 и 16?</p><p>2. Какие статусы следует передать по записям 15, 16 и 17?</p><p>3. Что ИИ принял за ноль? Какого измерения не хватает?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Статус 15",
+          "explanation": "Корпус переместился с 10 на 70 см.",
+          "reviewLabel": "Статус 15",
+          "options": [
+            "Буксует на месте",
+            "Стоит",
+            "Недостаточно данных",
+            "Едет"
+          ],
+          "answer": "3"
+        },
+        {
+          "id": "s9q2",
+          "title": "Статус 16",
+          "explanation": "Положение не изменилось, колесо сделало оборот.",
+          "reviewLabel": "Статус 16",
+          "options": [
+            "Едет",
+            "Буксует на месте",
+            "Недостаточно данных",
+            "Стоит"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q3",
+          "title": "Статус 17",
+          "explanation": "Пропуск конечного положения не означает нулевое смещение.",
+          "reviewLabel": "Статус 17",
+          "options": [
+            "Едет",
+            "Недостаточно данных",
+            "Буксует на месте",
+            "Стоит"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы подтвердить продвижение робота, я проверю…» или «Чтобы различить остановку и пробуксовку на месте, я сопоставлю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "grade": 7,
+  "lesson": 22,
+  "title": "Что поможет различить лестницу и лифт?",
+  "theme": "Данные о давлении и шагах",
+  "summary": "За какой подъём начислить балл?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_22_7_klass.docx",
+    "sha256": "337d85e4c8c5e5231615cf75578e8161bbcee61235732e2092fcdc1c79464066",
+    "materials": {
+      "handout-1.pdf": "fa9ebdcd0ca7ebbf5b9f5eb18f4d2ca784774123bb541871c59f916854f193d9",
+      "scenario.pdf": "9cd3b134b5da2b937d1d1fe2c039fc71aa1ffc7af863da17fa908a4f98f5f48d",
+      "presentation.pdf": "db01323ae23f5b7f41ee7578e2f3f2e8ee1fa955b69bba0ceb73b799c629b4d4",
+      "handout-1.docx": "965900d1599ed1963c81cfad0ffba074fa86568017994d215b3097990bd11f15",
+      "presentation.pptx": "4f36befac7ca5dd71fdf7354d83c8b37fe68b1402e3c979896e1dc7f3478b967",
+      "scenario.docx": "337d85e4c8c5e5231615cf75578e8161bbcee61235732e2092fcdc1c79464066"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "За какой подъём начислить балл?",
+      "body": "<p>Приложение начисляет балл за подъём по лестнице. В двух записях давление снизилось с 1002,4 до 1001,7 гПа. В одном случае человек шёл по лестнице, в другом ехал на лифте. Что можно установить по давлению? Какую запись стоит добавить?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-1-1.svg\" alt=\"Схема к заданию «За какой подъём начислить балл?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что уже известно?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        },
+        {
+          "id": "note1x1",
+          "title": "Какие данные нужны?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что записывает датчик движения?",
+      "body": "<p>При ходьбе телефон движется вместе с человеком. Акселерометр регистрирует ускорение телефона. По характерным повторяющимся изменениям в записи приложение распознаёт шаги и ставит отметки. В учебных записях один штрих означает одну такую отметку.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какой датчик даёт сигнал для распознавания шагов?",
+          "explanation": "Акселерометр регистрирует изменения движения телефона.",
+          "reviewLabel": "Какой датчик даёт сигнал для распознавания шагов?",
+          "options": [
+            "Барометр",
+            "Акселерометр"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какие отметки совпали с подъёмом?",
+      "body": "<p>В записях А и Б график давления одинаковый. Под графиком показаны две дорожки отметок. Найдите участок снижения давления и посчитайте штрихи на этом участке в каждой дорожке.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Сколько отметок в Б пришлось на снижение давления?",
+          "explanation": "Оба штриха находятся до начала нужного интервала.",
+          "reviewLabel": "Сколько отметок в Б пришлось на снижение давления?",
+          "mode": "short",
+          "answer": "0",
+          "accepted": [
+            "0",
+            "ноль"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Почему важно смотреть на один интервал?",
+      "body": "<p>Что можно предположить о способе подъёма в А и Б? Объясните, почему для Б важно знать время появления двух отметок.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Как учебный классификатор принимает решение?",
+      "body": "<p>Примените правило. Используйте давление и отметки шагов за один и тот же интервал.</p><p>1. Если давление за интервал не снизилось, ответ «подъём не обнаружен».</p><p>2. Если давление снизилось, а записи отметок за этот интервал нет, ответ «недостаточно данных».</p><p>3. Если давление снизилось и запись есть, при четырёх отметках и более ответ «лестница», при числе отметок от нуля до трёх — «лифт».</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какой ответ даст правило при снижении давления и ровно четырёх отметках?",
+          "explanation": "Четыре отметки уже достигают порога.",
+          "reviewLabel": "Какой ответ даст правило при снижении давления и ровно четырёх отметках?",
+          "options": [
+            "Подъём не обнаружен",
+            "Лифт",
+            "Лестница"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 1. За какой подъём начислить балл?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-1-1.svg\" alt=\"Схема к заданию «За какой подъём начислить балл?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что правило выдаст на новых записях?",
+      "body": "<p>Примените правило к В, Г и Д. Сначала сравните давление. Затем, если давление снизилось, проверьте число отметок.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">В начале, гПа</th><th scope=\"col\">В конце, гПа</th><th scope=\"col\">Отметки шагов</th></tr></thead><tbody><tr><td>В</td><td>1002,4</td><td>1001,7</td><td>5</td></tr><tr><td>Г</td><td>1002,4</td><td>1002,4</td><td>6</td></tr><tr><td>Д</td><td>1002,4</td><td>1001,7</td><td>4</td></tr></tbody></table></div><details class=\"case-reference\"><summary>Вернуться к правилу</summary><p>Примените правило. Используйте давление и отметки шагов за один и тот же интервал.</p><p>1. Если давление за интервал не снизилось, ответ «подъём не обнаружен».</p><p>2. Если давление снизилось, а записи отметок за этот интервал нет, ответ «недостаточно данных».</p><p>3. Если давление снизилось и запись есть, при четырёх отметках и более ответ «лестница», при числе отметок от нуля до трёх — «лифт».</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure></details>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Ответ правила для В",
+          "explanation": "Давление снизилось, пять отметок превышают порог.",
+          "reviewLabel": "Ответ правила для В",
+          "options": [
+            "Лестница",
+            "Подъём не обнаружен",
+            "Лифт"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s6q2",
+          "title": "Ответ правила для Г",
+          "explanation": "Давление осталось прежним. Количество шагов в этом случае не меняет ответ.",
+          "reviewLabel": "Ответ правила для Г",
+          "options": [
+            "Лестница",
+            "Подъём не обнаружен",
+            "Лифт"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s6q3",
+          "title": "Ответ правила для Д",
+          "explanation": "При снижении давления четырёх отметок достаточно.",
+          "reviewLabel": "Ответ правила для Д",
+          "options": [
+            "Лестница",
+            "Подъём не обнаружен",
+            "Лифт"
+          ],
+          "answer": "0"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие отметки совпали с подъёмом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. За какой подъём начислить балл?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-1-1.svg\" alt=\"Схема к заданию «За какой подъём начислить балл?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Где модель ошиблась?",
+      "body": "<p>Сверьте решения с выводами модели. Затем сравните их с тем, что записал наблюдатель.</p><details class=\"case-reference\"><summary>Вернуться к правилу</summary><p>Примените правило. Используйте давление и отметки шагов за один и тот же интервал.</p><p>1. Если давление за интервал не снизилось, ответ «подъём не обнаружен».</p><p>2. Если давление снизилось, а записи отметок за этот интервал нет, ответ «недостаточно данных».</p><p>3. Если давление снизилось и запись есть, при четырёх отметках и более ответ «лестница», при числе отметок от нуля до трёх — «лифт».</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure></details>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Где решение модели расходится с наблюдением?",
+          "explanation": "В кабине лифта человек шагал. Правило приняло шаги за признак лестницы.",
+          "reviewLabel": "Где решение модели расходится с наблюдением?",
+          "options": [
+            "В",
+            "Г",
+            "Д"
+          ],
+          "answer": "0"
+        }
+      ],
+      "firstTable": "<div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Ответ модели</th></tr></thead><tbody><tr><td>В</td><td>Лестница</td></tr><tr><td>Г</td><td>Подъём не обнаружен</td></tr><tr><td>Д</td><td>Лестница</td></tr></tbody></table></div>",
+      "fullTable": "<div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Ответ модели</th><th scope=\"col\">Наблюдение</th></tr></thead><tbody><tr><td>В</td><td>Лестница</td><td>Шаги в движущейся кабине лифта</td></tr><tr><td>Г</td><td>Подъём не обнаружен</td><td>Ходьба по коридору</td></tr><tr><td>Д</td><td>Лестница</td><td>Подъём по лестнице</td></tr></tbody></table></div>",
+      "revealContent": "<blockquote>Ответ ИИ. «В записи В пять отметок при снижении давления. Правило выдаёт “лестница”. Значит, человек действительно поднимался по лестнице».</blockquote>",
+      "reviewPrevious": [
+        "s6q1",
+        "s6q2",
+        "s6q3"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Что правило выдаст на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">В начале, гПа</th><th scope=\"col\">В конце, гПа</th><th scope=\"col\">Отметки шагов</th></tr></thead><tbody><tr><td>В</td><td>1002,4</td><td>1001,7</td><td>5</td></tr><tr><td>Г</td><td>1002,4</td><td>1002,4</td><td>6</td></tr><tr><td>Д</td><td>1002,4</td><td>1001,7</td><td>4</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие отметки совпали с подъёмом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. За какой подъём начислить балл?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-1-1.svg\" alt=\"Схема к заданию «За какой подъём начислить балл?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Поможет ли порог в шесть отметок?",
+      "body": "<p>Порог правила предложил человек. Представьте, что для ответа «лестница» теперь нужно шесть отметок или больше. Сначала спрогнозируйте ответы для В и Д. Затем сравните их с метками наблюдателя.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-8-3.svg\" alt=\"Схема к заданию «Поможет ли порог в шесть отметок?». Открыть крупнее\"></a></figure><details class=\"case-reference\"><summary>Вернуться к правилу</summary><p>Примените правило. Используйте давление и отметки шагов за один и тот же интервал.</p><p>1. Если давление за интервал не снизилось, ответ «подъём не обнаружен».</p><p>2. Если давление снизилось, а записи отметок за этот интервал нет, ответ «недостаточно данных».</p><p>3. Если давление снизилось и запись есть, при четырёх отметках и более ответ «лестница», при числе отметок от нуля до трёх — «лифт».</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure></details>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какой ответ даст правило для В и Д при пороге 6?",
+          "explanation": "В обеих записях давление снизилось, а число отметок меньше шести.",
+          "reviewLabel": "Какой ответ даст правило для В и Д при пороге 6?",
+          "options": [
+            "Разные ответы",
+            "Оба раза «лифт»",
+            "Оба раза «лестница»"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Где модель ошиблась?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Ответ модели</th><th scope=\"col\">Наблюдение</th></tr></thead><tbody><tr><td>В</td><td>Лестница</td><td>Шаги в движущейся кабине лифта</td></tr><tr><td>Г</td><td>Подъём не обнаружен</td><td>Ходьба по коридору</td></tr><tr><td>Д</td><td>Лестница</td><td>Подъём по лестнице</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 6. Что правило выдаст на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">В начале, гПа</th><th scope=\"col\">В конце, гПа</th><th scope=\"col\">Отметки шагов</th></tr></thead><tbody><tr><td>В</td><td>1002,4</td><td>1001,7</td><td>5</td></tr><tr><td>Г</td><td>1002,4</td><td>1002,4</td><td>6</td></tr><tr><td>Д</td><td>1002,4</td><td>1001,7</td><td>4</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие отметки совпали с подъёмом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. За какой подъём начислить балл?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-1-1.svg\" alt=\"Схема к заданию «За какой подъём начислить балл?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Три отметки и пропуск записи",
+      "body": "<p>Вернитесь к порогу 4. Проверьте две новые записи. Для Е наблюдатель подтвердил подъём по лестнице. Для Ж сведений о способе подъёма нет.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">В начале, гПа</th><th scope=\"col\">В конце, гПа</th><th scope=\"col\">Отметки шагов</th></tr></thead><tbody><tr><td>Е</td><td>1002,4</td><td>1001,7</td><td>3</td></tr><tr><td>Ж</td><td>1002,4</td><td>1001,7</td><td>Нет записи</td></tr></tbody></table></div><blockquote>Ответ ИИ. «В Е и Ж был лифт. В Е три отметки, а в Ж их ноль».</blockquote><p>1. Что известно о высоте в обеих записях? Назовите изменение давления.</p><p>2. Какой ответ выдаёт правило для Е? Что наблюдатель установил на самом деле?</p><p>3. Что должно выдать правило для Ж? Объясните, как вы прочитали последнюю ячейку.</p><details class=\"case-reference\"><summary>Вернуться к правилу</summary><p>Примените правило. Используйте давление и отметки шагов за один и тот же интервал.</p><p>1. Если давление за интервал не снизилось, ответ «подъём не обнаружен».</p><p>2. Если давление снизилось, а записи отметок за этот интервал нет, ответ «недостаточно данных».</p><p>3. Если давление снизилось и запись есть, при четырёх отметках и более ответ «лестница», при числе отметок от нуля до трёх — «лифт».</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure></details>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "На сколько снизилось давление в каждой записи, гПа?",
+          "explanation": "Разность начального и конечного показаний равна 1002,4 − 1001,7.",
+          "reviewLabel": "На сколько снизилось давление в каждой записи, гПа?",
+          "mode": "short",
+          "answer": "0,7",
+          "accepted": [
+            "0,7"
+          ],
+          "match": "quantity",
+          "unit": "гПа"
+        },
+        {
+          "id": "s9q2",
+          "title": "Какой ответ выдаст правило для Е?",
+          "explanation": "Три отметки ниже порога. В этом случае решение правила расходится с наблюдением.",
+          "reviewLabel": "Какой ответ выдаст правило для Е?",
+          "options": [
+            "Лестница",
+            "Лифт",
+            "Недостаточно данных"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q3",
+          "title": "Какой ответ выдаст правило для Ж?",
+          "explanation": "Пропуск записи нельзя приравнять к нулю шагов.",
+          "reviewLabel": "Какой ответ выдаст правило для Ж?",
+          "options": [
+            "Лестница",
+            "Лифт",
+            "Недостаточно данных"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 8. Поможет ли порог в шесть отметок?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-8-3.svg\" alt=\"Схема к заданию «Поможет ли порог в шесть отметок?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 7. Где модель ошиблась?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Ответ модели</th><th scope=\"col\">Наблюдение</th></tr></thead><tbody><tr><td>В</td><td>Лестница</td><td>Шаги в движущейся кабине лифта</td></tr><tr><td>Г</td><td>Подъём не обнаружен</td><td>Ходьба по коридору</td></tr><tr><td>Д</td><td>Лестница</td><td>Подъём по лестнице</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 6. Что правило выдаст на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">В начале, гПа</th><th scope=\"col\">В конце, гПа</th><th scope=\"col\">Отметки шагов</th></tr></thead><tbody><tr><td>В</td><td>1002,4</td><td>1001,7</td><td>5</td></tr><tr><td>Г</td><td>1002,4</td><td>1002,4</td><td>6</td></tr><tr><td>Д</td><td>1002,4</td><td>1001,7</td><td>4</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие отметки совпали с подъёмом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-3-2.svg\" alt=\"Схема к заданию «Какие отметки совпали с подъёмом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. За какой подъём начислить балл?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/22/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/22/fig-1-1.svg\" alt=\"Схема к заданию «За какой подъём начислить балл?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы проверить, был ли это подъём по лестнице, я сопоставлю…» или «Если запись шагов пропущена, я могу утверждать…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

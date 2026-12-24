@@ -1,0 +1,263 @@
+{
+  "grade": 8,
+  "lesson": 30,
+  "title": "Что влияет сильнее — ткань или влажность воздуха?",
+  "theme": "Сравнение серий измерений по медиане",
+  "summary": "Почему в двух кадрах получились разные числа?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_30_8_klass.docx",
+    "sha256": "438393f341e4a5f327e21110e247983a4a570db0ea01eb1b83d310b81e514fa6",
+    "materials": {
+      "handout-1.pdf": "739683bfc9060d9f852ba8652d9baac6db4220dbf99834c7fa315908cf7d0d19",
+      "scenario.pdf": "a0945ff62fcd80ac41eb9f83680061581ced4c86682bfcfbd0250ba6965ae638",
+      "presentation.pdf": "f91d61d1848b2b86f66a911b3cc6292c79c255e5a6e0d5c09a7f22b4d8d3b782",
+      "handout-1.docx": "23928fcfddb75fc0438ab73d06344e5f5bd4458c992b2d558a21faa6681765d0",
+      "presentation.pptx": "84980a8afe359d0347c86c63b7e51a635bf0ee168eb20b68cde6db6dd9775dcb",
+      "scenario.docx": "438393f341e4a5f327e21110e247983a4a570db0ea01eb1b83d310b81e514fa6"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему в двух кадрах получились разные числа?",
+      "body": "<p>Для школьного канала сняли продолжение ролика про худи. В первом кадре полиэстер поднял много бумажных частиц. Во втором хлопок поднял одну. Редакции нужно понять, какой вывод можно сделать по этим кадрам.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему в двух кадрах получились разные числа?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Разница числа частиц в двух кадрах",
+          "explanation": "На первой ткани 13, на второй одна.",
+          "reviewLabel": "Разница числа частиц в двух кадрах",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что сохраняли одинаковым в каждой пробе?",
+      "body": "<p>Условия опыта. Все образцы одинакового размера. Температура 22 °C. Ткани выдержали при указанной влажности. По одной пластине сделали десять одинаковых движений. Ткань поднесли на 1 см к 20 одинаковым бумажным частицам. Через 3 секунды записали число частиц на ткани. Для каждого условия получили три результата.</p><p>При более высокой влажности некоторые поверхности могут быстрее терять заряд. По журналу проверим, как при изменении влажности меняется число частиц на ткани.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что может происходить с зарядом при росте влажности?",
+          "explanation": "Некоторые влажные поверхности быстрее теряют заряд.",
+          "reviewLabel": "Что может происходить с зарядом при росте влажности?",
+          "options": [
+            "Он меняет знак в любой ткани",
+            "Он может исчезать быстрее",
+            "Он всегда сохраняется дольше"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какие карточки помогут разделить две причины?",
+      "body": "<p>В журнале четыре сочетания условий. Возьмите Д1 за исходную запись для обоих сравнений. В одном выясните, что меняется при замене ткани, в другом — при изменении влажности воздуха.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-3-2.svg\" alt=\"Схема к заданию «Какие карточки помогут разделить две причины?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Какая пара проверяет замену ткани при 35 %?",
+          "explanation": "Д1 и Д2 сняты при одинаковой влажности.",
+          "reviewLabel": "Какая пара проверяет замену ткани при 35 %?",
+          "options": [
+            "Д1 и Д3",
+            "Д1 и Д2",
+            "Д1 и Д4"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Что должно совпадать в каждой паре?",
+      "body": "<p>Что остаётся одинаковым при сравнении тканей? А при сравнении влажности?</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Что запросим у помощника по журналу?",
+      "body": "<p>Составьте два запроса к помощнику ИИ. Попросите найти в журнале три результата для каждой выбранной записи. В каждом запросе укажите, что меняется и что остаётся одинаковым.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Сравнение тканей</td><td>Коды, одинаковая влажность и три результата каждого образца.</td></tr><tr><td>Сравнение влажности</td><td>Коды, одинаковая ткань и три результата при каждой влажности.</td></tr><tr><td>Проверка ответа</td><td>Просьба назвать коды строк журнала и отметить, если данных нет.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Медиана трёх результатов 5, 2, 3",
+          "explanation": "Упорядочь числа и возьми среднее по положению.",
+          "reviewLabel": "Медиана трёх результатов 5, 2, 3",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие карточки помогут разделить две причины?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-3-2.svg\" alt=\"Схема к заданию «Какие карточки помогут разделить две причины?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему в двух кадрах получились разные числа?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему в двух кадрах получились разные числа?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6–7"
+    },
+    {
+      "screen": 6,
+      "title": "Что показывают числа из ролика?",
+      "body": "<blockquote>Ответ ИИ на ролик. «Влажность поднялась с 35 % до 65 %, а частиц стало на 12 меньше. Значит, всё изменение вызвано влажностью воздуха».</blockquote><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Сравнение тканей</td><td>Коды, одинаковая влажность и три результата каждого образца.</td></tr><tr><td>Сравнение влажности</td><td>Коды, одинаковая ткань и три результата при каждой влажности.</td></tr><tr><td>Проверка ответа</td><td>Просьба назвать коды строк журнала и отметить, если данных нет.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Что ещё изменилось вместе с влажностью?",
+          "explanation": "Вместо полиэстера взяли хлопок.",
+          "reviewLabel": "Что ещё изменилось вместе с влажностью?",
+          "options": [
+            "Ткань",
+            "Число движений",
+            "Расстояние"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие карточки помогут разделить две причины?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-3-2.svg\" alt=\"Схема к заданию «Какие карточки помогут разделить две причины?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему в двух кадрах получились разные числа?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему в двух кадрах получились разные числа?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Что показали запрошенные повторы?",
+      "body": "<p>В ответ на запрос открыт журнал. В каждой строке найдите типичное число частиц. Посчитайте, на сколько оно уменьшилось в каждом сравнении от Д1.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Образец</th><th scope=\"col\">Влажность</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>Д1</td><td>Полиэстер</td><td>35 %</td><td>13, 12, 14</td></tr><tr><td>Д2</td><td>Хлопок</td><td>35 %</td><td>4, 5, 4</td></tr><tr><td>Д3</td><td>Полиэстер</td><td>65 %</td><td>6, 5, 7</td></tr><tr><td>Д4</td><td>Хлопок</td><td>65 %</td><td>1, 2, 1</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Уменьшение медианы от Д1 к Д2, частиц",
+          "explanation": "Разность типичных чисел равна 13 − 4.",
+          "reviewLabel": "Уменьшение медианы от Д1 к Д2, частиц",
+          "mode": "short",
+          "answer": "9",
+          "accepted": [
+            "9"
+          ],
+          "match": "quantity",
+          "unit": "частиц"
+        },
+        {
+          "id": "s7q2",
+          "title": "Уменьшение медианы от Д1 к Д3, частиц",
+          "explanation": "У полиэстера типичное число изменилось с 13 до 6.",
+          "reviewLabel": "Уменьшение медианы от Д1 к Д3, частиц",
+          "mode": "short",
+          "answer": "7",
+          "accepted": [
+            "7"
+          ],
+          "match": "quantity",
+          "unit": "частиц"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Что запросим у помощника по журналу?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Сравнение тканей</td><td>Коды, одинаковая влажность и три результата каждого образца.</td></tr><tr><td>Сравнение влажности</td><td>Коды, одинаковая ткань и три результата при каждой влажности.</td></tr><tr><td>Проверка ответа</td><td>Просьба назвать коды строк журнала и отметить, если данных нет.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие карточки помогут разделить две причины?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-3-2.svg\" alt=\"Схема к заданию «Какие карточки помогут разделить две причины?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему в двух кадрах получились разные числа?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему в двух кадрах получились разные числа?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9"
+    },
+    {
+      "screen": 8,
+      "title": "Как сформулировать вывод для ролика?",
+      "body": "<p>Редакция просит сравнить два изменения от Д1. Укажите, что меняли и в каких пределах. Затем по Д2 и Д4 проверьте, каким был результат повышения влажности у хлопка.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Образец</th><th scope=\"col\">Влажность</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>Д1</td><td>Полиэстер</td><td>35 %</td><td>13, 12, 14</td></tr><tr><td>Д2</td><td>Хлопок</td><td>35 %</td><td>4, 5, 4</td></tr><tr><td>Д3</td><td>Полиэстер</td><td>65 %</td><td>6, 5, 7</td></tr><tr><td>Д4</td><td>Хлопок</td><td>65 %</td><td>1, 2, 1</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Вывод с условиями",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Что запросим у помощника по журналу?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Сравнение тканей</td><td>Коды, одинаковая влажность и три результата каждого образца.</td></tr><tr><td>Сравнение влажности</td><td>Коды, одинаковая ткань и три результата при каждой влажности.</td></tr><tr><td>Проверка ответа</td><td>Просьба назвать коды строк журнала и отметить, если данных нет.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие карточки помогут разделить две причины?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-3-2.svg\" alt=\"Схема к заданию «Какие карточки помогут разделить две причины?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему в двух кадрах получились разные числа?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/30/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/30/fig-1-1.svg\" alt=\"Схема к заданию «Почему в двух кадрах получились разные числа?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Чем объяснить разницу в новой паре кадров?",
+      "body": "<p>В другом фрагменте ролика показали по одной попытке из Н1 и Н4. ИИ объяснил разницу только заменой ткани. Проверьте его по журналу. Остальные условия в четырёх записях совпадают.</p><p>Цель самостоятельной работы. Проверьте вывод ИИ по журналу. Самостоятельно определите, какие пары нужны и по какому показателю их сравнивать.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Образец</th><th scope=\"col\">Влажность</th><th scope=\"col\">Частиц в трёх повторах</th></tr></thead><tbody><tr><td>Н1</td><td>Акрил</td><td>40 %</td><td>11, 10, 12</td></tr><tr><td>Н2</td><td>Вискоза</td><td>40 %</td><td>8, 7, 9</td></tr><tr><td>Н3</td><td>Акрил</td><td>70 %</td><td>4, 3, 5</td></tr><tr><td>Н4</td><td>Вискоза</td><td>70 %</td><td>2, 1, 3</td></tr></tbody></table></div><p>1. Подберите от Н1 две пары. Что сохраните в каждой?</p><p>2. Найдите типичные числа в нужных строках. На сколько уменьшился результат при каждой замене?</p><p>3. Можно ли объяснить разницу между Н1 и Н4 только тканью? Обоснуйте по выбранным парам.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какую пару взять для проверки влажности на акриле?",
+          "explanation": "В Н1 и Н3 одинаковая ткань.",
+          "reviewLabel": "Какую пару взять для проверки влажности на акриле?",
+          "options": [
+            "Н1 и Н4",
+            "Н1 и Н3",
+            "Н1 и Н2"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q2",
+          "title": "Уменьшение медианы при замене ткани от Н1 к Н2, частиц",
+          "explanation": "Вычти 8 из 11 при одинаковой влажности.",
+          "reviewLabel": "Уменьшение медианы при замене ткани от Н1 к Н2, частиц",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "частиц"
+        },
+        {
+          "id": "s9q3",
+          "title": "Уменьшение медианы при повышении влажности от Н1 к Н3, частиц",
+          "explanation": "На акриле медиана снизилась с 11 до 4.",
+          "reviewLabel": "Уменьшение медианы при повышении влажности от Н1 к Н3, частиц",
+          "mode": "short",
+          "answer": "7",
+          "accepted": [
+            "7"
+          ],
+          "match": "quantity",
+          "unit": "частиц"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Составьте два ряда сравнений для проверки, меняется ли эффект повышения влажности в зависимости от ткани. Укажите, какие измерения повторите и что будет признаком различия эффектов.</p></details>",
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если в ролике поменяли сразу два условия, я запрошу…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

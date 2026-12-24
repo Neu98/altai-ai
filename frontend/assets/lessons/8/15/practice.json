@@ -1,0 +1,245 @@
+{
+  "grade": 8,
+  "lesson": 15,
+  "title": "Почему одна капля индикатора перекрашивает напитки по-разному?",
+  "theme": "Цвет индикатора и кислотность среды",
+  "summary": "Почему две бесцветные жидкости стали разными по цвету?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_15_8_klass.docx",
+    "sha256": "9c042b4d4d61ea0c22f8ed11f085c07d2ab27ee3474007a7194698d7e789fabf",
+    "materials": {
+      "handout-1.pdf": "0b914cccc5d691a66a68e52f061cf2d0a56c82122e361e2c67f6bc01501a703a",
+      "scenario.pdf": "8464ef969670b5d558222bf7a9969e67b51fdc3164d8e6b3ee55a3802aae39f6",
+      "presentation.pdf": "b9ba686be950baa28abed56bc746c26fd06dad29e4c8211716176f56b9f05bba",
+      "handout-1.docx": "d99219058d237f99a3996f14daa8c379936522c107dd9372009909db3104e1bd",
+      "presentation.pptx": "dbd25d35cf2a114ff3800248fe5978061adb534fe97794ca746f084abeba7930",
+      "scenario.docx": "9c042b4d4d61ea0c22f8ed11f085c07d2ab27ee3474007a7194698d7e789fabf"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему две бесцветные жидкости стали разными по цвету?",
+      "body": "<p>Редакция школьного медиа готовит короткий ролик «Одна капля». В два образца добавили по капле одного и того же индикатора. Авторы хотят подписать кадр «По цвету видно, что было в каждом стакане». Какие сведения можно получить из этого кадра?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему две бесцветные жидкости стали разными по цвету?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что изменилось?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что именно показывает индикатор?",
+      "body": "<p>pH показывает, какая среда у водного раствора. В наших примерах pH ниже 7 соответствует кислой среде, 7 — нейтральной, выше 7 — щелочной. Индикатор в ролике содержит пигменты краснокочанной капусты — антоцианы. При разном pH преобладают разные формы этих пигментов. Они по-разному поглощают свет, поэтому мы видим разные оттенки.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какая среда у раствора с pH 9?",
+          "explanation": "Значение 9 выше 7.",
+          "reviewLabel": "Какая среда у раствора с pH 9?",
+          "options": [
+            "Кислая",
+            "Нейтральная",
+            "Щелочная"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Как сопоставить цвет образца с эталоном?",
+      "body": "<p>Сначала добавили индикатор к трём бесцветным эталонам с известным pH. Затем такую же порцию индикатора добавили к таким же по объёму бесцветным образцам. Окраску сравнивали при одинаковом свете. Используйте шкалу и журнал.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-3-2.svg\" alt=\"Схема к заданию «Как сопоставить цвет образца с эталоном?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Образец</th><th scope=\"col\">До добавления</th><th scope=\"col\">После добавления</th></tr></thead><tbody><tr><td>А. Прозрачный лимонад</td><td>Бесцветный</td><td>Розовый</td></tr><tr><td>Б. Питьевая вода</td><td>Бесцветный</td><td>Фиолетовый</td></tr><tr><td>В. Учебный раствор соды</td><td>Бесцветный</td><td>Голубой</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Среда образца А по этой шкале",
+          "explanation": "Лимонад стал розовым, как кислый эталон.",
+          "reviewLabel": "Среда образца А по этой шкале",
+          "options": [
+            "Кислая",
+            "Близкая к нейтральной",
+            "Щелочная"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s3q2",
+          "title": "Среда образца Б по этой шкале",
+          "explanation": "Сравни фиолетовый цвет с эталоном pH 7.",
+          "reviewLabel": "Среда образца Б по этой шкале",
+          "options": [
+            "Близкая к нейтральной",
+            "Кислая",
+            "Щелочная"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "4–5"
+    },
+    {
+      "screen": 4,
+      "title": "Розовый образец имеет pH ровно 3?",
+      "body": "<p>В нашей серии три цветовых ориентира. У эталона pH 3 известно заранее. У образца А зафиксирован розовый оттенок, похожий на этот эталон.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "6"
+    },
+    {
+      "screen": 5,
+      "title": "Хватает ли одного кадра с розовой жидкостью?",
+      "body": "<p>В журнале появилась строка для нового образца: «Г. Ягодный напиток. После добавления индикатора — розовый». Какую запись нужно запросить, прежде чем сравнивать его с розовым эталоном?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-5-3.svg\" alt=\"Схема к заданию «Хватает ли одного кадра с розовой жидкостью?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какой кадр нужен для проверки Г?",
+          "explanation": "Напиток мог быть розовым изначально.",
+          "reviewLabel": "Какой кадр нужен для проверки Г?",
+          "options": [
+            "До добавления индикатора",
+            "После добавления в крупном плане"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как сопоставить цвет образца с эталоном?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-3-2.svg\" alt=\"Схема к заданию «Как сопоставить цвет образца с эталоном?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Образец</th><th scope=\"col\">До добавления</th><th scope=\"col\">После добавления</th></tr></thead><tbody><tr><td>А. Прозрачный лимонад</td><td>Бесцветный</td><td>Розовый</td></tr><tr><td>Б. Питьевая вода</td><td>Бесцветный</td><td>Фиолетовый</td></tr><tr><td>В. Учебный раствор соды</td><td>Бесцветный</td><td>Голубой</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему две бесцветные жидкости стали разными по цвету?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему две бесцветные жидкости стали разными по цвету?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 6,
+      "title": "Какие условия делают сравнение надёжным?",
+      "body": "<p>Сопоставьте условия двух архивных записей. В записи 1 эталоны и бесцветный образец сняли под белой лампой на одном фоне. Объём пробы, доза, партия индикатора и время после добавления одинаковы. Во второй записи эталоны тоже сняли под белой лампой, а образец — под синей. Остальные условия сохранили.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-5-3.svg\" alt=\"Схема к заданию «Хватает ли одного кадра с розовой жидкостью?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "В какой записи условия сопоставимы?",
+          "explanation": "В записи 2 изменился свет.",
+          "reviewLabel": "Номер записи с сопоставимыми условиями",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "1",
+            "2"
+          ],
+          "pickPrefix": "Запись "
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как сопоставить цвет образца с эталоном?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-3-2.svg\" alt=\"Схема к заданию «Как сопоставить цвет образца с эталоном?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Образец</th><th scope=\"col\">До добавления</th><th scope=\"col\">После добавления</th></tr></thead><tbody><tr><td>А. Прозрачный лимонад</td><td>Бесцветный</td><td>Розовый</td></tr><tr><td>Б. Питьевая вода</td><td>Бесцветный</td><td>Фиолетовый</td></tr><tr><td>В. Учебный раствор соды</td><td>Бесцветный</td><td>Голубой</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему две бесцветные жидкости стали разными по цвету?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему две бесцветные жидкости стали разными по цвету?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Какую подпись можно оставить под роликом?",
+      "body": "<p>Сначала запишите, что можно сказать об А и Г по журналу. Затем откройте две предложенные ИИ подписи. Отметьте в каждой утверждения, которые поддерживаются данными.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-5-3.svg\" alt=\"Схема к заданию «Хватает ли одного кадра с розовой жидкостью?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Можно ли точно установить pH 3 по оттенку?",
+          "explanation": "Число известно для эталона. Для пробы нужно измерение.",
+          "reviewLabel": "Можно ли точно установить pH 3 по оттенку?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «После добавления оба образца выглядят розовыми. На шкале розовый эталон подписан pH 3. По совпадению итогового оттенка можно присвоить обоим напиткам одно и то же значение pH.»</blockquote><blockquote>Ответ ИИ Б. «У А окраска стала розовой после добавления индикатора, что в этой серии указывает на кислую среду. Г был розовым заранее. Для его оценки нужно отдельно учесть исходную окраску.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как сопоставить цвет образца с эталоном?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-3-2.svg\" alt=\"Схема к заданию «Как сопоставить цвет образца с эталоном?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Образец</th><th scope=\"col\">До добавления</th><th scope=\"col\">После добавления</th></tr></thead><tbody><tr><td>А. Прозрачный лимонад</td><td>Бесцветный</td><td>Розовый</td></tr><tr><td>Б. Питьевая вода</td><td>Бесцветный</td><td>Фиолетовый</td></tr><tr><td>В. Учебный раствор соды</td><td>Бесцветный</td><td>Голубой</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему две бесцветные жидкости стали разными по цвету?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему две бесцветные жидкости стали разными по цвету?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Что сообщить зрителю в двух предложениях?",
+      "body": "<p>Подготовьте подпись к двум кадрам ролика. Для А назовите наблюдение и тип среды по шкале. Для Г объясните, какой вывод затруднён и почему.</p>",
+      "questions": [
+        {
+          "id": "note8",
+          "mode": "write",
+          "title": "Что можно сказать об образцах А и Г?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Хватает ли одного кадра с розовой жидкостью?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-5-3.svg\" alt=\"Схема к заданию «Хватает ли одного кадра с розовой жидкостью?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Как сопоставить цвет образца с эталоном?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-3-2.svg\" alt=\"Схема к заданию «Как сопоставить цвет образца с эталоном?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Образец</th><th scope=\"col\">До добавления</th><th scope=\"col\">После добавления</th></tr></thead><tbody><tr><td>А. Прозрачный лимонад</td><td>Бесцветный</td><td>Розовый</td></tr><tr><td>Б. Питьевая вода</td><td>Бесцветный</td><td>Фиолетовый</td></tr><tr><td>В. Учебный раствор соды</td><td>Бесцветный</td><td>Голубой</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Почему две бесцветные жидкости стали разными по цвету?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему две бесцветные жидкости стали разными по цвету?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли дать двум образцам одинаковую подпись?",
+      "body": "<p>Редакция получила ещё две записи. Образцы К и Л были бесцветными. Объёмы проб, доза индикатора, фон, свет и время наблюдения совпали с условиями эталонов. Для Л взяли индикатор из другой партии. Шкалы для неё в журнале нет. Доступная шкала и журнал приведены ниже.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/15/fig-9-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/15/fig-9-4.svg\" alt=\"Схема к заданию «Можно ли дать двум образцам одинаковую подпись?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Образец</th><th scope=\"col\">Цвет после добавления</th><th scope=\"col\">Партия индикатора</th></tr></thead><tbody><tr><td>К</td><td>Голубой</td><td>Та же, что у эталонов</td></tr><tr><td>Л</td><td>Голубой</td><td>Другая, шкалы нет</td></tr></tbody></table></div><p>1. Какова среда К по доступной шкале? Назовите цвет и эталон.</p><p>2. Можно ли по этой шкале сделать такой же вывод о Л? Объясните, какого условия не хватает.</p><p>3. ИИ предложил подпись «У обоих образцов pH ровно 9». Исправьте её, используя только то, что подтверждено журналом.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Среда К по шкале серии",
+          "explanation": "Голубой цвет К совпал со щелочным эталоном этой партии.",
+          "reviewLabel": "Среда К по шкале серии",
+          "options": [
+            "Нейтральная",
+            "Щелочная",
+            "Кислая"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q2",
+          "title": "Чего не хватает для оценки Л?",
+          "explanation": "Индикатор Л взят из другой партии.",
+          "reviewLabel": "Чего не хватает для оценки Л?",
+          "options": [
+            "Снимка К покрупнее",
+            "Названия напитка К",
+            "Шкалы другой партии"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Чтобы сделать вывод о среде по цвету, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

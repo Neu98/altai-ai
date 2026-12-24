@@ -1,0 +1,283 @@
+{
+  "grade": 7,
+  "lesson": 4,
+  "title": "Как проверить, что напиток перемешался?",
+  "theme": "Сравнение проб по цветовой шкале",
+  "summary": "К школьному празднику приготовили следующий кувшин напитка.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_04_7_klass.docx",
+    "sha256": "cc1ab4900fb92669784695513a0aa05580d6ed01b6ea6a1f46b67dcbf5a795d0",
+    "materials": {
+      "handout-1.pdf": "01321a050e842e7797e3dcca648070b7528879baa17857faaf2aecbabef487ba",
+      "scenario.pdf": "5ef0deed63186367356892d7850ad4d5f4daa5960b75e7672057c1ce1df5fae1",
+      "presentation.pdf": "48b7b4fd45041ac7d6283ea19a1f477fd11bf3f985d137a94aaf508238c6b5cc",
+      "handout-1.docx": "9d8c811e3c8737cd37fa5daf479af69671400003d7970947845c8f942286d7f3",
+      "presentation.pptx": "bd3c752072706a08d6c193a088e2391f9e267acbdba75c77c92fcff568ab8719",
+      "scenario.docx": "cc1ab4900fb92669784695513a0aa05580d6ed01b6ea6a1f46b67dcbf5a795d0"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Готов ли следующий кувшин",
+      "body": "<p>К школьному празднику приготовили следующий кувшин напитка. Его перемешали. У окна напиток кажется светлее, в тени — темнее. До разлива нужно проверить, одинаковая ли окраска в верхней и нижней частях. Как вы организуете проверку?</p>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Мой первый шаг",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Одна проба при разном освещении",
+      "body": "<p>На рисунке одна и та же проба. Сначала её поставили под лампу, затем в тень. Содержимое стакана осталось тем же.</p><p>1. Где проба выглядит темнее?</p><p>2. Что изменилось между показами?</p><p>3. Как поставить две разные пробы, чтобы можно было сравнить их окраску?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-2-1.svg\" alt=\"Схема к заданию «Одна проба при разном освещении». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Где проба кажется темнее?",
+          "explanation": "Содержимое прежнее, а при слабом свете проба выглядит темнее.",
+          "reviewLabel": "Где проба кажется темнее?",
+          "options": [
+            "В тени",
+            "Под лампой",
+            "Цвет на вид одинаков"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Две точки отбора",
+      "body": "<p>Организатор берёт две порции из одного кувшина подряд. Одну — из верхней части, другую — из нижней. Пробы по 20 мл помещает в одинаковые прозрачные стаканы и сразу подписывает «верх» и «низ». Зачем взять пробы с разной глубины? Почему важно подписать стаканы?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-3-2.svg\" alt=\"Схема к заданию «Две точки отбора». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Откуда взять вторую пробу, если первая взята снизу?",
+          "explanation": "Для сравнения нужны две части одного кувшина.",
+          "reviewLabel": "Откуда взять вторую пробу, если первая взята снизу?",
+          "options": [
+            "Из соседнего кувшина",
+            "Сверху",
+            "Снова снизу"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Три ступени окраски",
+      "body": "<p>В тренировочной паре сравните окраску каждой пробы с образцами. Код 1 — светлая окраска, 2 — средняя, 3 — тёмная. Выберите код отдельно для верхней и нижней пробы. Если цвет кажется промежуточным, обсудите свой выбор с классом.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-4-3.svg\" alt=\"Схема к заданию «Три ступени окраски». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Код пробы сверху",
+          "explanation": "Верхняя проба похожа на средний образец.",
+          "reviewLabel": "Код пробы сверху",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pickLabels": [
+            "1 — светлая",
+            "2 — средняя",
+            "3 — тёмная"
+          ]
+        },
+        {
+          "id": "s4q2",
+          "title": "Код пробы снизу",
+          "explanation": "Нижняя проба совпадает с тёмным образцом.",
+          "reviewLabel": "Код пробы снизу",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pickLabels": [
+            "1 — светлая",
+            "2 — средняя",
+            "3 — тёмная"
+          ]
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Как подготовить пробы",
+      "body": "<p>Три команды предлагают проверить один кувшин. Выберите подходящий план.</p><p>1. Взять две пробы снизу. Сравнить в одинаковых стаканах, рядом под одной лампой на белом фоне.</p><p>2. Взять пробы сверху и снизу. Сравнить в одинаковых стаканах, верхнюю у окна, нижнюю в тени.</p><p>3. Взять пробы сверху и снизу. Сравнить в одинаковых стаканах, рядом под одной лампой на белом фоне. Во всех вариантах объём каждой пробы 20 мл. Что в выбранном плане различается, а какие условия совпадают?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-4-3.svg\" alt=\"Схема к заданию «Три ступени окраски». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Номер подходящего плана",
+          "explanation": "Меняться должно только место отбора. Освещение, фон и объём сохраняем.",
+          "reviewLabel": "Номер подходящего плана",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Две точки отбора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-3-2.svg\" alt=\"Схема к заданию «Две точки отбора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Одна проба при разном освещении</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-2-1.svg\" alt=\"Схема к заданию «Одна проба при разном освещении». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что поручить учебному помощнику",
+      "body": "<p>У организаторов такое правило. Кувшин можно выбрать для разлива, когда в двух сопоставимых парах коды верха и низа совпадают внутри каждой пары. Каждый раз берут новые пробы. Какой запрос поможет проверить журнал?</p><p>1. «Посчитай все совпадения кодов и реши, можно ли разливать».</p><p>2. «Для каждой пары проверь объём проб, стаканы, фон и освещение. Отметь, какие пары можно сравнить. В них сопоставь код верха и код низа». Какие сведения после ответа вы проверите в журнале сами?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-4-3.svg\" alt=\"Схема к заданию «Три ступени окраски». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой запрос учитывает условия сравнения?",
+          "explanation": "Совпадения кодов учитывают только в сопоставимых парах.",
+          "reviewLabel": "Какой запрос учитывает условия сравнения?",
+          "options": [
+            "1",
+            "2"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Две точки отбора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-3-2.svg\" alt=\"Схема к заданию «Две точки отбора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Одна проба при разном освещении</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-2-1.svg\" alt=\"Схема к заданию «Одна проба при разном освещении». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Две записи о первом перемешивании",
+      "body": "<p>Из одного кувшина сразу после первого перемешивания отобрали две пары проб. Объём проб, стаканы и фон одинаковы. Сначала проверьте условия сравнения. Затем прочитайте вывод помощника и решите, что сообщить организатору.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Освещение</th><th scope=\"col\">Коды окраски</th></tr></thead><tbody><tr><td>1</td><td>Верх в тени, низ под лампой</td><td>Верх 3, низ 3</td></tr><tr><td>2</td><td>Обе пробы под одной лампой</td><td>Верх 2, низ 3</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Я выписал коды. Пара 1 — 3 и 3, пара 2 — 2 и 3. В первой паре есть совпадение. Значит, краситель уже распределился равномерно и можно разливать».</blockquote>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Почему нельзя опереться на пару 1?",
+          "explanation": "Освещение влияет на вид пробы, даже если состав тот же.",
+          "reviewLabel": "Почему нельзя опереться на пару 1?",
+          "options": [
+            "Разный объём",
+            "Разный свет",
+            "Разные стаканы"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Три ступени окраски</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-4-3.svg\" alt=\"Схема к заданию «Три ступени окраски». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Две точки отбора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-3-2.svg\" alt=\"Схема к заданию «Две точки отбора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Одна проба при разном освещении</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-2-1.svg\" alt=\"Схема к заданию «Одна проба при разном освещении». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–10"
+    },
+    {
+      "screen": 8,
+      "title": "Что сообщить перед разливом",
+      "body": "<p>Пары 3 и 4 взяли после повторного перемешивания при одинаковом освещении. Для пар 2 и 3 проверенные метки «коды различаются» и «коды совпадают». Какое правило подходит обучающим примерам: смотреть только код верха или сравнивать два кода? Проверьте правило на новой паре 4.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Код верха</th><th scope=\"col\">Код низа</th></tr></thead><tbody><tr><td>3</td><td>2</td><td>2</td></tr><tr><td>4</td><td>2</td><td>2</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Прогноз для пары 4",
+          "explanation": "Сравни коды обеих проб в паре, как в примерах 2 и 3.",
+          "reviewLabel": "Прогноз для пары 4",
+          "options": [
+            "Коды различаются",
+            "Коды совпадают"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Две записи о первом перемешивании</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Освещение</th><th scope=\"col\">Коды окраски</th></tr></thead><tbody><tr><td>1</td><td>Верх в тени, низ под лампой</td><td>Верх 3, низ 3</td></tr><tr><td>2</td><td>Обе пробы под одной лампой</td><td>Верх 2, низ 3</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Три ступени окраски</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-4-3.svg\" alt=\"Схема к заданию «Три ступени окраски». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Две точки отбора</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-3-2.svg\" alt=\"Схема к заданию «Две точки отбора». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Одна проба при разном освещении</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/04/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/04/fig-2-1.svg\" alt=\"Схема к заданию «Одна проба при разном освещении». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Два наблюдения по новому кувшину",
+      "body": "<p>Проверяют другой кувшин. После перемешивания взяли две пары проб. Объём, стаканы и фон одинаковы. Действует прежнее правило. Кувшин выбирают для разлива после совпадения кодов верха и низа в двух сопоставимых парах.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Освещение</th><th scope=\"col\">Коды окраски</th></tr></thead><tbody><tr><td>А</td><td>Верх под лампой, низ в тени</td><td>Верх 2, низ 3</td></tr><tr><td>Б</td><td>Обе пробы под одной лампой</td><td>Верх 2, низ 2</td></tr></tbody></table></div><blockquote>Ответ ИИ. «В паре А коды разные. До разлива напиток следует снова перемешать».</blockquote><p>1. Какую пару можно использовать для решения? Почему?</p><p>2. Что можно сказать об окраске по этой паре?</p><p>3. Что сделать дальше по правилу организаторов?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какая пара подходит для проверки?",
+          "explanation": "В паре Б обе пробы смотрели под одной лампой.",
+          "reviewLabel": "Какая пара подходит для проверки?",
+          "options": [
+            "А",
+            "Обе",
+            "Б"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "Что показала подходящая пара?",
+          "explanation": "Сопоставь коды верха и низа для одинакового освещения.",
+          "reviewLabel": "Что показала подходящая пара?",
+          "options": [
+            "Коды совпали",
+            "Коды различаются"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q3",
+          "title": "Сколько ещё сопоставимых пар нужно взять для решения?",
+          "explanation": "Правило требует двух пар, а проверена пока одна.",
+          "reviewLabel": "Сколько ещё сопоставимых пар нужно взять для решения?",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1",
+            "одну",
+            "одна"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы сравнить две пробы, я обеспечу…» или «Когда ИИ делает вывод по таблице, я сам проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

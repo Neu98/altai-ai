@@ -1,0 +1,248 @@
+{
+  "grade": 7,
+  "lesson": 11,
+  "title": "Как проверить, правильно ли показывают весы?",
+  "theme": "Проверка нуля и контрольной массы",
+  "summary": "Чему верить перед отправкой?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_11_7_klass.docx",
+    "sha256": "00b005421ac2dc7da04a32da44c6b2f2a649960b38e973d52ceaf992163f01e1",
+    "materials": {
+      "handout-1.pdf": "c0af8afaa37e6d1d640448673e6a6a7a7206ec3b3f92db6fd484b8760b750b76",
+      "scenario.pdf": "530901ec09ad5a79801e064762c91b213f37980e07f02ebb6269a9c69c6f6149",
+      "presentation.pdf": "b1bf2ee1f5e159d85a05a2fe5aa823588f207ff6a99a69f88abbe11ae0cd508e",
+      "handout-1.docx": "c1f72d4b52234805660a840af7e1aee36d7750ab0b581f2cf6f764f8b5612029",
+      "presentation.pptx": "3fbcaa8a6f8127cf5757ad2fe92ca12ea381644d871894b72f3430ac88b3eec5",
+      "scenario.docx": "00b005421ac2dc7da04a32da44c6b2f2a649960b38e973d52ceaf992163f01e1"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Чему верить перед отправкой?",
+      "body": "<p>Закрытую посылку с деталями для выставки взвесили на двух весах. Весы А показали 1 015 г, весы Б — 955 г. От массы зависит способ отправки. Как выяснить, на каких весах взвесить посылку ещё раз?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-1-1.svg\" alt=\"Схема к заданию «Чему верить перед отправкой?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Моя первая проверка",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Посылку сняли",
+      "body": "<p>Обе площадки пусты. Весы А показывают 20 г, весы Б — 0 г. Какое показание ожидаем без груза? Какие весы нужно обнулить?</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какие весы нужно обнулить?",
+          "explanation": "На пустой площадке А прибор показывает 20 г.",
+          "reviewLabel": "Какие весы нужно обнулить?",
+          "options": [
+            "Б",
+            "Ни одни",
+            "А"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Образец 500 г на двух весах",
+      "body": "<p>До установки нуля на весах А и Б поочерёдно взвесили образец известной массы 500 г. На сколько граммов отличается от 500 г каждое показание? Где показание больше известной массы, где меньше?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-3-2.svg\" alt=\"Схема к заданию «Образец 500 г на двух весах». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "На сколько граммов весы Б занижают показание?",
+          "explanation": "Образец имеет массу 500 г, а прибор показывает 480 г.",
+          "reviewLabel": "На сколько граммов весы Б занижают показание?",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как проверить результат после обнуления",
+      "body": "<p>Нужно узнать, изменятся ли показания. Расставьте действия по порядку. «Записать показание образца», «установить ноль», «снять груз», «снова поставить образец».</p>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Какой порядок верный?",
+          "explanation": "Ноль устанавливают на пустой площадке.",
+          "reviewLabel": "Какой порядок верный?",
+          "options": [
+            "Снять груз, обнулить весы, вернуть образец, записать показание",
+            "Снять груз, вернуть образец, обнулить весы, записать показание",
+            "Обнулить весы, снять груз, вернуть образец, записать показание"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Что изменилось у каждого прибора",
+      "body": "<p>На пустых весах установили 0 г. Затем поставили по очереди образцы 500 г и 1 000 г. В таблице «до» и «после» относятся к установке нуля. Прочерк означает, что показание не записывали.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "На сколько граммов весы Б занижают массу 1000 г после обнуления?",
+          "explanation": "Вычти показание для килограммового образца из 1000 г.",
+          "reviewLabel": "На сколько граммов весы Б занижают массу 1000 г после обнуления?",
+          "mode": "short",
+          "answer": "40",
+          "accepted": [
+            "40"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Образец 500 г на двух весах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-3-2.svg\" alt=\"Схема к заданию «Образец 500 г на двух весах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Чему верить перед отправкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-1-1.svg\" alt=\"Схема к заданию «Чему верить перед отправкой?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Две проверки весов",
+      "body": "<p>А. «Сравни с известной массой показания обоих приборов после обнуления при 500 и 1 000 г». Б. «Проверь, изменились ли показания пустых весов после установки нуля». Соотнесите запрос с двумя задачами: проверить ноль и выбрать прибор для посылки.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой запрос помогает выбрать весы для посылки?",
+          "explanation": "Для выбора нужны показания при известной нагрузке.",
+          "reviewLabel": "Какой запрос помогает выбрать весы для посылки?",
+          "options": [
+            "А",
+            "Б"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Образец 500 г на двух весах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-3-2.svg\" alt=\"Схема к заданию «Образец 500 г на двух весах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Чему верить перед отправкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-1-1.svg\" alt=\"Схема к заданию «Чему верить перед отправкой?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Достаточно ли помощнику проверки нуля",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "На каких весах совпали обе контрольные массы?",
+          "explanation": "Пустые весы Б показывают ноль, но с грузом занижают показания.",
+          "reviewLabel": "На каких весах совпали обе контрольные массы?",
+          "options": [
+            "Б",
+            "А",
+            "На обоих приборах"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «После установки нуля оба прибора без груза показывают 0 г».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Что изменилось у каждого прибора</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Образец 500 г на двух весах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-3-2.svg\" alt=\"Схема к заданию «Образец 500 г на двух весах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Чему верить перед отправкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-1-1.svg\" alt=\"Схема к заданию «Чему верить перед отправкой?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Три действия перед записью результата",
+      "body": "<p>Объясните напарнику, как повторить взвешивание закрытой посылки на весах А. Назовите три действия по порядку.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-8-3.svg\" alt=\"Схема к заданию «Три действия перед записью результата». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Порядок взвешивания",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Достаточно ли помощнику проверки нуля</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Что изменилось у каждого прибора</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">А до</th><th scope=\"col\">А после</th><th scope=\"col\">Б до</th><th scope=\"col\">Б после</th></tr></thead><tbody><tr><td>Ничего</td><td>20 г</td><td>0 г</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 500 г</td><td>520 г</td><td>500 г</td><td>480 г</td><td>480 г</td></tr><tr><td>Образец 1 000 г</td><td>—</td><td>1 000 г</td><td>—</td><td>960 г</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Образец 500 г на двух весах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-3-2.svg\" alt=\"Схема к заданию «Образец 500 г на двух весах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Чему верить перед отправкой?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/11/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/11/fig-1-1.svg\" alt=\"Схема к заданию «Чему верить перед отправкой?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Другие весы и новая коробка",
+      "body": "<p>Для коробки массой около 800 г подготовили весы В и Г. В таблице показания после установки нуля.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что на площадке</th><th scope=\"col\">Весы В</th><th scope=\"col\">Весы Г</th></tr></thead><tbody><tr><td>Ничего</td><td>0 г</td><td>0 г</td></tr><tr><td>Образец 400 г</td><td>400 г</td><td>400 г</td></tr><tr><td>Образец 800 г</td><td>780 г</td><td>800 г</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Весы В подходят. Без груза они показывают 0 г, с образцом 400 г — 400 г».</blockquote><p>1. Что верно в ответе ИИ?</p><p>2. Какую строку он пропустил? На сколько граммов показание весов В выше или ниже известной массы в этой строке?</p><p>3. Какие весы выбрать для повторного взвешивания коробки? Какая строка подтверждает выбор?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какую строку пропустил помощник?",
+          "explanation": "Нужно проверить и груз, близкий к массе коробки.",
+          "reviewLabel": "Какую строку пропустил помощник?",
+          "options": [
+            "Образец 400 г",
+            "Образец 800 г",
+            "Пустая площадка"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q2",
+          "title": "На сколько граммов весы В занижают массу более тяжёлого образца?",
+          "explanation": "При известной массе 800 г прибор показал 780 г.",
+          "reviewLabel": "На сколько граммов весы В занижают массу более тяжёлого образца?",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q3",
+          "title": "Какие весы выбрать?",
+          "explanation": "Только на Г показания совпали с массой обоих образцов.",
+          "reviewLabel": "Какие весы выбрать?",
+          "options": [
+            "В",
+            "Любые",
+            "Г"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Когда пустые весы показывают ноль, с грузом я ещё проверю…» или «Для проверки совета ИИ я открываю строку…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "grade": 8,
+  "lesson": 13,
+  "title": "Как трекер нарисовал пробежку сквозь дом?",
+  "theme": "Координаты, время и погрешность трекера",
+  "summary": "Что удивило бегуна на карте?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_13_8_klass.docx",
+    "sha256": "afb1cac49c93dc89012c025f42ce22b73f65fb865e5318975477e9f6cc936a45",
+    "materials": {
+      "handout-1.pdf": "500ed7e16c634815cc0ec5fea96693210b5e2207a9f34f220ed54ce2d06f5e32",
+      "scenario.pdf": "edad5c28c8240841fc583e7f89c07f77c53b9304cec5fb134a083d4a10f295e5",
+      "presentation.pdf": "d80c88e399be3f87f38a70ff7ded1ccc9958b746cf9db5fef9401070a5c21160",
+      "handout-1.docx": "8885fbc5d1b9e0e9d2a5597e8127b7a89d98ca6793bccecb4c77b1299f403519",
+      "presentation.pptx": "7fd81252b833638b1fbecc92e72372e76c9bf105d09818dd3c39804a852076b2",
+      "scenario.docx": "afb1cac49c93dc89012c025f42ce22b73f65fb865e5318975477e9f6cc936a45"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что удивило бегуна на карте?",
+      "body": "<p>После пробежки школьник открыл карту в приложении и увидел линию через дом. В этом доме нет сквозного прохода, пробежка проходила на улице. Что нужно проверить в записи?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что показало приложение?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        },
+        {
+          "id": "note1x1",
+          "title": "Что нужно проверить?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Откуда на карте берутся точки и линия?",
+      "body": "<p>Приёмник оценивает положение по радиосигналам нескольких спутников. Здания могут перекрывать или отражать сигналы. Отражённый сигнал проходит более длинный путь, и оценка положения может сместиться. Приложение записывает точки со временем и соединяет соседние отметки.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Кто строит отрезки между отметками?",
+          "explanation": "Приёмник оценивает координаты, а приложение соединяет точки.",
+          "reviewLabel": "Кто строит отрезки между отметками?",
+          "options": [
+            "Бегун",
+            "Приложение",
+            "Спутники"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какая запись оказалась внутри дома?",
+      "body": "<p>В таблице x показывает положение по горизонтали карты, y — по вертикали. Обе координаты выражены в метрах. Шаг сетки — 10 м. Сопоставьте журнал с картой и отметьте номер точки, которую следует проверить первой.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>10</td><td>20</td></tr><tr><td>2</td><td>10</td><td>30</td><td>20</td></tr><tr><td>3</td><td>20</td><td>60</td><td>60</td></tr><tr><td>4</td><td>30</td><td>50</td><td>20</td></tr><tr><td>5</td><td>40</td><td>70</td><td>20</td></tr><tr><td>6</td><td>50</td><td>90</td><td>20</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Номер точки внутри дома",
+          "explanation": "У неё обе координаты равны 60 м.",
+          "reviewLabel": "Номер точки внутри дома",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "pickPrefix": "Точка "
+        },
+        {
+          "id": "s3q2",
+          "title": "Время этой отметки, с",
+          "explanation": "В строке 3 время записано перед координатами.",
+          "reviewLabel": "Время этой отметки, с",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": "с",
+          "picks": [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40",
+            "50"
+          ],
+          "pickSuffix": " с"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Достаточно ли одной карты для проверки?",
+      "body": "<p>Точку 2 записали на 10-й секунде. Точку 3 — на 20-й. По условию скорость участника не превышала 3 м/с.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Мог ли бегун переместиться из точки 2 в точку 3?",
+      "body": "<p>В точке 2 координата y равна 20 м. В точке 3 она равна 60 м. Рассчитайте изменение y. Сравните его с наибольшим путём за 10 секунд.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>10</td><td>20</td></tr><tr><td>2</td><td>10</td><td>30</td><td>20</td></tr><tr><td>3</td><td>20</td><td>60</td><td>60</td></tr><tr><td>4</td><td>30</td><td>50</td><td>20</td></tr><tr><td>5</td><td>40</td><td>70</td><td>20</td></tr><tr><td>6</td><td>50</td><td>90</td><td>20</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Изменение y, м",
+          "explanation": "Из 60 вычитаем 20.",
+          "reviewLabel": "Изменение y, м",
+          "mode": "short",
+          "answer": "40",
+          "accepted": [
+            "40"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s5q2",
+          "title": "Предел пути за 10 с при скорости до 3 м/с, м",
+          "explanation": "Умножь предельную скорость на время.",
+          "reviewLabel": "Предел пути за 10 с при скорости до 3 м/с, м",
+          "mode": "short",
+          "answer": "30",
+          "accepted": [
+            "30"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 2. Откуда на карте берутся точки и линия?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что удивило бегуна на карте?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что отметить в журнале?",
+      "body": "<p>Точки 2 и 4 лежат на дорожке. Между их записями прошло 20 секунд. Сравните смещение между 2 и 4 с условием о скорости. Решите, какую точку отметить как сомнительную.</p>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Расстояние по прямой от точки 2 до точки 4, м",
+          "explanation": "Значение y одинаковое, а x меняется с 30 до 50 м.",
+          "reviewLabel": "Расстояние по прямой от точки 2 до точки 4, м",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какая запись оказалась внутри дома?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>10</td><td>20</td></tr><tr><td>2</td><td>10</td><td>30</td><td>20</td></tr><tr><td>3</td><td>20</td><td>60</td><td>60</td></tr><tr><td>4</td><td>30</td><td>50</td><td>20</td></tr><tr><td>5</td><td>40</td><td>70</td><td>20</td></tr><tr><td>6</td><td>50</td><td>90</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Откуда на карте берутся точки и линия?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что удивило бегуна на карте?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какие части ответов выдерживают проверку?",
+      "body": "<p>Сначала сформулируйте свой вывод. Затем проверьте каждую фразу в двух ответах по записям. Можно объединить подтверждённые части или уточнить оба ответа.</p>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Установлена ли причина смещения точки?",
+          "explanation": "В журнале нет данных о пути сигнала.",
+          "reviewLabel": "Установлена ли причина смещения точки?",
+          "options": [
+            "Да, это отражение сигнала",
+            "Нет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «За 10 секунд смещение по y от соседней отметки до точки 3 составило 40 м при пределе пути 30 м. Точку 3 исключаю, а линия между соседними точками теперь точно показывает маршрут.»</blockquote><blockquote>Ответ ИИ Б. «Точка 3 попала внутрь контура дома, хотя маршрут описан как уличный. Отметку стоит проверить. По её положению можно установить, что причиной ошибки был сигнал, отражённый от стены.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какая запись оказалась внутри дома?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>10</td><td>20</td></tr><tr><td>2</td><td>10</td><td>30</td><td>20</td></tr><tr><td>3</td><td>20</td><td>60</td><td>60</td></tr><tr><td>4</td><td>30</td><td>50</td><td>20</td></tr><tr><td>5</td><td>40</td><td>70</td><td>20</td></tr><tr><td>6</td><td>50</td><td>90</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Откуда на карте берутся точки и линия?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что удивило бегуна на карте?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что, если внутри дома нет ни одной точки?",
+      "body": "<p>В другом фрагменте сохранились только Г и Д. Обе точки вне дома. Между ними нет записей. Приложение соединило их прямой линией через дом.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-8-3.svg\" alt=\"Схема к заданию «Что, если внутри дома нет ни одной точки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Что поможет восстановить путь между Г и Д?",
+          "explanation": "Прямая соединяет концы, но не показывает повороты.",
+          "reviewLabel": "Что поможет восстановить путь между Г и Д?",
+          "options": [
+            "Промежуточные записи",
+            "Координаты только Г и Д",
+            "Более толстая линия"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какая запись оказалась внутри дома?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>10</td><td>20</td></tr><tr><td>2</td><td>10</td><td>30</td><td>20</td></tr><tr><td>3</td><td>20</td><td>60</td><td>60</td></tr><tr><td>4</td><td>30</td><td>50</td><td>20</td></tr><tr><td>5</td><td>40</td><td>70</td><td>20</td></tr><tr><td>6</td><td>50</td><td>90</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Откуда на карте берутся точки и линия?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-2-2.svg\" alt=\"Схема к заданию «Откуда на карте берутся точки и линия?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что удивило бегуна на карте?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-1-1.svg\" alt=\"Схема к заданию «Что удивило бегуна на карте?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли доверять всем точкам вне здания?",
+      "body": "<p>В новом фрагменте все три точки вне дома. Скорость участника не превышала 3 м/с. ИИ ответил «Раз точки на улице, запись верна». Проверьте переход от К к Л.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/13/fig-9-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/13/fig-9-4.svg\" alt=\"Схема к заданию «Можно ли доверять всем точкам вне здания?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Время, с</th><th scope=\"col\">x, м</th><th scope=\"col\">y, м</th></tr></thead><tbody><tr><td>К</td><td>0</td><td>30</td><td>20</td></tr><tr><td>Л</td><td>5</td><td>70</td><td>20</td></tr><tr><td>М</td><td>15</td><td>30</td><td>40</td></tr></tbody></table></div><p>1. Сколько времени прошло от К до Л? На сколько метров изменился x?</p><p>2. Какой путь возможен за это время при скорости до 3 м/с?</p><p>3. Проверьте по x также переход от Л к М. Какую точку нужно проверить первой? Уточните вывод ИИ.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Предельный путь от К до Л, м",
+          "explanation": "За 5 секунд при 3 м/с можно пройти 15 м.",
+          "reviewLabel": "Предельный путь от К до Л, м",
+          "mode": "short",
+          "answer": "15",
+          "accepted": [
+            "15"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s9q2",
+          "title": "Какую точку проверить первой?",
+          "explanation": "По обе стороны от Л сдвиг по x равен 40 м, что превышает оба предела.",
+          "reviewLabel": "Какую точку проверить первой?",
+          "options": [
+            "К",
+            "Л",
+            "М"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>Для участка 2–4 закройте точку 3. Предложите два разных маршрута на схеме за эти 20 секунд, укажите ограничение длины и назовите наблюдение, которое различит ваши версии.</p></details>",
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если точка на карте вызывает сомнение, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

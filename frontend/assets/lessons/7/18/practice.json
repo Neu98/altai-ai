@@ -1,0 +1,289 @@
+{
+  "grade": 7,
+  "lesson": 18,
+  "title": "Куда поставить бак, чтобы подача сохранялась при низком уровне воды?",
+  "theme": "Выбор высоты для поливной системы",
+  "summary": "Как сохранить полив к концу дня?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_18_7_klass.docx",
+    "sha256": "98de1be087b8ddc41505317620a24081a04cdbfbab2c654f41e205716713e143",
+    "materials": {
+      "handout-1.pdf": "e0545f022c531a16a498104be8937c367cea4014173025c24cd43f17c15129dd",
+      "scenario.pdf": "42aca6d611fc04df9f3f36dee6ff33f99254701230be8c7c85a16291e8a7474a",
+      "presentation.pdf": "707b9c21cb8fe4ca1dc69f4631b1f636d674854554b99b61676d8deac154852b",
+      "handout-1.docx": "6261832e30a2700067df3d896f91336be1e52218060ba5771d6001077e781c5c",
+      "presentation.pptx": "d8e9b1522dbe3607a0a6013ca817fc4c4fe8feecb795b1dc3dc5ae3748a473b4",
+      "scenario.docx": "98de1be087b8ddc41505317620a24081a04cdbfbab2c654f41e205716713e143"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Как сохранить полив к концу дня?",
+      "body": "<p>Вода из бака поступает к двум грядкам. Когда воды остаётся мало, верхняя грядка перестаёт получать воду. Можно оставить бак на месте, поднять его на 0,20 м или на 0,30 м. Найдите наименьший подъём, при котором обе грядки будут получать достаточно воды.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-1-1.svg\" alt=\"Схема к заданию «Как сохранить полив к концу дня?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1",
+          "mode": "write",
+          "title": "Какой минимальный подъём нужен обеим грядкам?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Как работает правило симуляции",
+      "body": "<p>Перепад находят вычитанием отметки выхода из отметки поверхности воды. При перепаде от 0,30 м включительно подача устойчивая. При перепаде больше нуля, но меньше 0,30 м, подача слабая. При нулевом или отрицательном перепаде симуляция показывает отсутствие подачи.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Подача при перепаде ровно 0,30 м",
+          "explanation": "Порог включён в диапазон устойчивой подачи.",
+          "reviewLabel": "Подача при перепаде ровно 0,30 м",
+          "options": [
+            "Слабая",
+            "Устойчивая",
+            "Отсутствует"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что поднимается вместе с баком",
+      "body": "<p>При малом остатке в исходном положении поверхность воды на отметке 1,20 м. Бак поднимают на 0,20 м. Количество воды в нём то же. Какой станет отметка поверхности?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-3-2.svg\" alt=\"Схема к заданию «Что поднимается вместе с баком». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Новая отметка поверхности, м",
+          "explanation": "Вместе с баком поверхность поднимается на 0,20 м от начальных 1,20 м.",
+          "reviewLabel": "Новая отметка поверхности, м",
+          "mode": "short",
+          "answer": "1,4",
+          "accepted": [
+            "1,4"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "С какой грядки начать проверку",
+      "body": "<p>Выход А у нижней грядки на отметке 0,30 м. Выход Б у верхней на отметке 1,20 м. Найдите перепад до каждого выхода при отметке поверхности 1,40 м.</p>",
+      "questions": [
+        {
+          "id": "check4a",
+          "title": "Перепад до выхода А",
+          "options": [
+            "0,30 м",
+            "1,10 м",
+            "1,70 м"
+          ],
+          "answer": "1",
+          "explanation": "Из высоты поверхности вычитаем высоту выхода А. 1,40 − 0,30 = 1,10 м."
+        },
+        {
+          "id": "check4b",
+          "title": "Перепад до выхода Б",
+          "options": [
+            "0,20 м",
+            "1,20 м",
+            "2,60 м"
+          ],
+          "answer": "0",
+          "explanation": "Для выхода Б получаем 1,40 − 1,20 = 0,20 м."
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какой подъём достаточен",
+      "body": "<p>Для каждого варианта найдите отметку поверхности при малом остатке. Определите перепад до верхнего выхода Б на отметке 1,20 м. Порог устойчивой подачи 0,30 м. Выберите наименьший подходящий подъём и проверьте нижний выход А на отметке 0,30 м.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Подъём бака, м</th><th scope=\"col\">Поверхность при малом остатке, м</th></tr></thead><tbody><tr><td>1. На месте</td><td>0,00</td><td>1,20</td></tr><tr><td>2. Низкая подставка</td><td>0,20</td><td>Вычислите</td></tr><tr><td>3. Высокая подставка</td><td>0,30</td><td>Вычислите</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "В каком варианте перепад у Б достигает порога?",
+          "explanation": "Для верхней ветви нужно, чтобы поверхность была минимум на 0,30 м выше выхода Б.",
+          "reviewLabel": "В каком варианте перепад у Б достигает порога?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s5q2",
+          "title": "Перепад у А для подходящего варианта, м",
+          "explanation": "От уровня воды 1,50 м вычти 0,30 м.",
+          "reviewLabel": "Перепад у А для подходящего варианта, м",
+          "mode": "short",
+          "answer": "1,2",
+          "accepted": [
+            "1,2"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что поднимается вместе с баком</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-3-2.svg\" alt=\"Схема к заданию «Что поднимается вместе с баком». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как сохранить полив к концу дня?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-1-1.svg\" alt=\"Схема к заданию «Как сохранить полив к концу дня?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Защитите выбранную подставку",
+      "body": "<p>Выберите подставку. Подготовьте одно числовое основание и объясните, почему проверяете именно малый остаток воды. Если нужна помощь ИИ, сами сформулируйте запрос.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Подъём бака, м</th><th scope=\"col\">Поверхность при малом остатке, м</th></tr></thead><tbody><tr><td>1. На месте</td><td>0,00</td><td>1,20</td></tr><tr><td>2. Низкая подставка</td><td>0,20</td><td>Вычислите</td></tr><tr><td>3. Высокая подставка</td><td>0,30</td><td>Вычислите</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой уровень воды важен для проверки в конце полива?",
+          "explanation": "При понижении уровня уменьшается перепад над выходом.",
+          "reviewLabel": "Какой уровень воды важен для проверки в конце полива?",
+          "options": [
+            "Полный бак",
+            "Средний за день",
+            "Малый остаток"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что поднимается вместе с баком</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-3-2.svg\" alt=\"Схема к заданию «Что поднимается вместе с баком». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как сохранить полив к концу дня?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-1-1.svg\" alt=\"Схема к заданию «Как сохранить полив к концу дня?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Почему проверка полного бака не решает задачу",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что известно</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Поверхность без подъёма</td><td>Полный бак 1,80 м, малый остаток 1,20 м</td></tr><tr><td>Отметки выходов</td><td>А 0,30 м, Б 1,20 м</td></tr><tr><td>Варианты подъёма</td><td>0,00 м, 0,20 м, 0,30 м</td></tr><tr><td>Порог устойчивой подачи</td><td>Не менее 0,30 м у каждого выхода</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "При каком наполнении лучше проверить наименьший перепад?",
+          "explanation": "По мере расхода воды перепад уменьшается. Проверка полного бака не показывает, что будет в конце.",
+          "reviewLabel": "При каком наполнении лучше проверить наименьший перепад?",
+          "options": [
+            "При заполнении наполовину",
+            "При малом остатке",
+            "При полном баке"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «Для верхнего выхода перепад 1,80 − 1,20 = 0,60 м. Этого хватает. Нижний выход расположен ещё ниже. Бак можно оставить на месте».</blockquote>",
+      "reviewPrevious": [
+        "s5q1",
+        "s5q2"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какой подъём достаточен</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Подъём бака, м</th><th scope=\"col\">Поверхность при малом остатке, м</th></tr></thead><tbody><tr><td>1. На месте</td><td>0,00</td><td>1,20</td></tr><tr><td>2. Низкая подставка</td><td>0,20</td><td>Вычислите</td></tr><tr><td>3. Высокая подставка</td><td>0,30</td><td>Вычислите</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что поднимается вместе с баком</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-3-2.svg\" alt=\"Схема к заданию «Что поднимается вместе с баком». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как сохранить полив к концу дня?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-1-1.svg\" alt=\"Схема к заданию «Как сохранить полив к концу дня?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что показывает смена уровня воды",
+      "body": "<p>Сравните показания симуляции. Как изменится подача без подъёма при малом остатке? Какой вариант сохраняет устойчивую подачу в обеих ветвях?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-8-3.svg\" alt=\"Схема к заданию «Что показывает смена уровня воды». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Что произойдёт у Б при малом остатке без подъёма?",
+          "explanation": "Поверхность воды совпадёт с отметкой Б, перепад равен нулю.",
+          "reviewLabel": "Что произойдёт у Б при малом остатке без подъёма?",
+          "options": [
+            "Сохранится слабая подача",
+            "Подача останется устойчивой",
+            "Подача прекратится"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Почему проверка полного бака не решает задачу</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что известно</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Поверхность без подъёма</td><td>Полный бак 1,80 м, малый остаток 1,20 м</td></tr><tr><td>Отметки выходов</td><td>А 0,30 м, Б 1,20 м</td></tr><tr><td>Варианты подъёма</td><td>0,00 м, 0,20 м, 0,30 м</td></tr><tr><td>Порог устойчивой подачи</td><td>Не менее 0,30 м у каждого выхода</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какой подъём достаточен</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант</th><th scope=\"col\">Подъём бака, м</th><th scope=\"col\">Поверхность при малом остатке, м</th></tr></thead><tbody><tr><td>1. На месте</td><td>0,00</td><td>1,20</td></tr><tr><td>2. Низкая подставка</td><td>0,20</td><td>Вычислите</td></tr><tr><td>3. Высокая подставка</td><td>0,30</td><td>Вычислите</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что поднимается вместе с баком</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-3-2.svg\" alt=\"Схема к заданию «Что поднимается вместе с баком». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как сохранить полив к концу дня?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/18/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/18/fig-1-1.svg\" alt=\"Схема к заданию «Как сохранить полив к концу дня?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Выбор места на другом участке",
+      "body": "<p>На другом участке при малом остатке поверхность без подъёма на отметке 1,00 м. Выход А на 0,40 м, Б на 1,10 м. Порог для обеих ветвей 0,30 м. Выберите наименьший подходящий подъём.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вариант 1</th><th scope=\"col\">Вариант 2</th><th scope=\"col\">Вариант 3</th></tr></thead><tbody><tr><td>Подъём 0,20 м</td><td>Подъём 0,40 м</td><td>Подъём 0,50 м</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Поднимем бак на 0,50 м. Перепад до верхнего выхода составит 0,40 м. Значит, решение подходит».</blockquote><p>1. Найдите три перепада до верхнего выхода Б.</p><p>2. Какой подъём выберете? Проверьте перепад до А для этого варианта.</p><p>3. Что верно в ответе ИИ? Какое условие выбора ему нужно учесть?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "В каких вариантах у Б достаточно перепада?",
+          "explanation": "У варианта 2 перепад равен порогу, у третьего выше.",
+          "reviewLabel": "В каких вариантах у Б достаточно перепада?",
+          "options": [
+            "1 и 2",
+            "Только 3",
+            "2 и 3"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "Наименьший подходящий подъём, м",
+          "explanation": "Нужна поверхность на отметке 1,40 м или выше. Исходная отметка равна 1,00 м.",
+          "reviewLabel": "Наименьший подходящий подъём, м",
+          "mode": "short",
+          "answer": "0,4",
+          "accepted": [
+            "0,4"
+          ],
+          "match": "quantity",
+          "unit": "м",
+          "picks": [
+            "0,20",
+            "0,40",
+            "0,50"
+          ],
+          "pickSuffix": " м"
+        },
+        {
+          "id": "s9q3",
+          "title": "Перепад до А при минимальном подходящем подъёме, м",
+          "explanation": "Вычти отметку А 0,40 м из новой отметки воды 1,40 м.",
+          "reviewLabel": "Перепад до А при минимальном подходящем подъёме, м",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Когда выбираю высоту бака, сначала проверю…» или «Чтобы проверить совет ИИ о поливе, я сравню…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

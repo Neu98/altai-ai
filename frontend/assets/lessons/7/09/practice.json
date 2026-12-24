@@ -1,0 +1,271 @@
+{
+  "grade": 7,
+  "lesson": 9,
+  "title": "Почему самокат продолжает двигаться после начала торможения?",
+  "theme": "Начало торможения и тормозной путь",
+  "summary": "Для школьного спортивного дня готовят разбор учебного заезда.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_09_7_klass.docx",
+    "sha256": "569dd92d464b7ec9973a083be82b4e102e9bb92b7bc9de9f3b89528b1082ca76",
+    "materials": {
+      "handout-1.pdf": "8ffad83cb0f3ac57e91e5d045fd335f7b329ecbf2cb216fde38e78ef707ec0df",
+      "scenario.pdf": "c11cf3c28d1083c31c2cec2d32f2f46ae43b01523b5b4330653a8c987e7b9181",
+      "presentation.pdf": "80dda70021e34582d635031da12702f09d22de99fcd0cc76a153a80aa468ed7f",
+      "handout-1.docx": "7a46b9f18153f95a29a7698e2ebec32e25982babd1f887787d5dd9c95398362b",
+      "presentation.pptx": "7b2f56462dbaa2cc6d50885f343f2829df6acad1ceeccacf92f343a0edc8f93a",
+      "scenario.docx": "569dd92d464b7ec9973a083be82b4e102e9bb92b7bc9de9f3b89528b1082ca76"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Остановка перед линией",
+      "body": "<p>Для школьного спортивного дня готовят разбор учебного заезда. На записи самокат приближается к линии остановки. Один зритель говорит: «Как только нажали на тормоз, самокат уже стоит». Что нужно посмотреть на записи, чтобы проверить его слова?</p>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что я сравню?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что видно на трёх кадрах",
+      "body": "<p>На рисунке три кадра одного заезда. Модель отметила начало торможения в 1 с и остановку в 4 с. Следите за отметкой переднего колеса. Что показывает кадр в 2 с?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "В какой момент самокат остановился, с?",
+          "explanation": "В первую секунду торможение только началось, колесо ещё перемещалось.",
+          "reviewLabel": "В какой момент самокат остановился, с?",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "с",
+          "picks": [
+            "1",
+            "2",
+            "4"
+          ],
+          "pickSuffix": " с"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Пути за равные промежутки",
+      "body": "<p>Между соседними отметками времени проходит 1 секунда. Найдите путь самоката за каждую секунду после начала торможения. Что происходит со средней скоростью на этих трёх интервалах?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Путь за первую секунду торможения, м",
+          "explanation": "Из отметки в 2 с вычти отметку в 1 с.",
+          "reviewLabel": "Путь за первую секунду торможения, м",
+          "mode": "short",
+          "answer": "2,5",
+          "accepted": [
+            "2,5"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s3q2",
+          "title": "Как менялась средняя скорость за каждую следующую секунду?",
+          "explanation": "За равные интервалы колесо проходило всё меньший путь.",
+          "reviewLabel": "Как менялась средняя скорость за каждую следующую секунду?",
+          "options": [
+            "Оставалась прежней",
+            "Увеличивалась",
+            "Уменьшалась"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Почему движение продолжается",
+      "body": "<p>Самокат уже двигался вперёд, когда начал работать тормоз. При взаимодействии с дорожкой его скорость уменьшается. Объясните, почему между началом торможения и остановкой остаётся путь.</p>",
+      "questions": [
+        {
+          "id": "note4x0",
+          "title": "Как я объясню это младшему школьнику?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какие две отметки нужны",
+      "body": "<p>В журнале модели указано положение переднего колеса. Найдите отметки начала торможения и остановки. Как вычислить тормозной путь?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th><th scope=\"col\">Событие</th></tr></thead><tbody><tr><td>0 с</td><td>0 м</td><td>Начало записи</td></tr><tr><td>1 с</td><td>3 м</td><td>Начало торможения</td></tr><tr><td>2 с</td><td>5,5 м</td><td>Торможение</td></tr><tr><td>3 с</td><td>7 м</td><td>Торможение</td></tr><tr><td>4 с</td><td>7,5 м</td><td>Остановка</td></tr><tr><td>5 с</td><td>7,5 м</td><td>Самокат стоит</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Тормозной путь, м",
+          "explanation": "Выбирай положение в начале торможения. От 7,5 м нужно отнять 3 м.",
+          "reviewLabel": "Тормозной путь, м",
+          "mode": "short",
+          "answer": "4,5",
+          "accepted": [
+            "4,5"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Пути за равные промежутки</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что видно на трёх кадрах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Составьте запрос по двум событиям",
+      "body": "<p>Напишите собственный запрос к ИИ для расчёта тормозного пути. Укажите, какие записи из журнала приложите и как сможете проверить число из ответа.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th><th scope=\"col\">Событие</th></tr></thead><tbody><tr><td>0 с</td><td>0 м</td><td>Начало записи</td></tr><tr><td>1 с</td><td>3 м</td><td>Начало торможения</td></tr><tr><td>2 с</td><td>5,5 м</td><td>Торможение</td></tr><tr><td>3 с</td><td>7 м</td><td>Торможение</td></tr><tr><td>4 с</td><td>7,5 м</td><td>Остановка</td></tr><tr><td>5 с</td><td>7,5 м</td><td>Самокат стоит</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какие события указать в запросе?",
+          "explanation": "Вычти положение колеса при включении тормоза из положения при остановке.",
+          "reviewLabel": "Какие события указать в запросе?",
+          "options": [
+            "Первый кадр записи и остановку",
+            "Старт съёмки и начало торможения",
+            "Начало торможения и остановку"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Пути за равные промежутки</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что видно на трёх кадрах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Разбор ответа по журналу",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Событие</th><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th></tr></thead><tbody><tr><td>Начало записи</td><td>0 с</td><td>0 м</td></tr><tr><td>Начало торможения</td><td>1 с</td><td>3 м</td></tr><tr><td>Остановка</td><td>4 с</td><td>7,5 м</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой отрезок нужно исключить из пути от начала записи?",
+          "explanation": "Торможение началось, когда колесо уже было у отметки 3 м.",
+          "reviewLabel": "Какой отрезок нужно исключить из пути от начала записи?",
+          "options": [
+            "Первые 3 м",
+            "Последние 3 м",
+            "Весь путь после нажатия"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «Торможение началось у отметки 3 м в 1 с. Остановка — у 7,5 м в 4 с. Тормозной путь равен 7,5 − 3 = 4,5 м».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие две отметки нужны</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th><th scope=\"col\">Событие</th></tr></thead><tbody><tr><td>0 с</td><td>0 м</td><td>Начало записи</td></tr><tr><td>1 с</td><td>3 м</td><td>Начало торможения</td></tr><tr><td>2 с</td><td>5,5 м</td><td>Торможение</td></tr><tr><td>3 с</td><td>7 м</td><td>Торможение</td></tr><tr><td>4 с</td><td>7,5 м</td><td>Остановка</td></tr><tr><td>5 с</td><td>7,5 м</td><td>Самокат стоит</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Пути за равные промежутки</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что видно на трёх кадрах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Остановился ли самокат до линии",
+      "body": "<p>Линия находится у отметки 8 м. Колесо остановилось у 7,5 м. Запишите вывод для разбора заезда. Где остановился самокат и какое расстояние осталось от переднего колеса до линии?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-8-3.svg\" alt=\"Схема к заданию «Остановился ли самокат до линии». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Сколько метров осталось до линии?",
+          "explanation": "Вычти отметку остановки 7,5 м из отметки линии 8 м.",
+          "reviewLabel": "Сколько метров осталось до линии?",
+          "mode": "short",
+          "answer": "0,5",
+          "accepted": [
+            "0,5"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Разбор ответа по журналу</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Событие</th><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th></tr></thead><tbody><tr><td>Начало записи</td><td>0 с</td><td>0 м</td></tr><tr><td>Начало торможения</td><td>1 с</td><td>3 м</td></tr><tr><td>Остановка</td><td>4 с</td><td>7,5 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие две отметки нужны</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th><th scope=\"col\">Событие</th></tr></thead><tbody><tr><td>0 с</td><td>0 м</td><td>Начало записи</td></tr><tr><td>1 с</td><td>3 м</td><td>Начало торможения</td></tr><tr><td>2 с</td><td>5,5 м</td><td>Торможение</td></tr><tr><td>3 с</td><td>7 м</td><td>Торможение</td></tr><tr><td>4 с</td><td>7,5 м</td><td>Остановка</td></tr><tr><td>5 с</td><td>7,5 м</td><td>Самокат стоит</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Пути за равные промежутки</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-3-2.svg\" alt=\"Схема к заданию «Пути за равные промежутки». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что видно на трёх кадрах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/09/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/09/fig-2-1.svg\" alt=\"Схема к заданию «Что видно на трёх кадрах». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Запись начинается после включения тормоза",
+      "body": "<p>В новом заезде сохранился только конец записи. На первом кадре тормоз уже включён. Время в таблице отсчитывают от начала фрагмента. Линия остановки находится у отметки 6 м.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Время</th><th scope=\"col\">Отметка колеса</th><th scope=\"col\">Событие</th></tr></thead><tbody><tr><td>0 с</td><td>2,5 м</td><td>Первый кадр фрагмента</td></tr><tr><td>1 с</td><td>4 м</td><td>Торможение</td></tr><tr><td>2 с</td><td>4,5 м</td><td>Остановка по журналу</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Колесо переместилось от 2,5 до 4,5 м. Тормозной путь равен 2 м».</blockquote><p>1. Сколько метров проехал самокат за каждую из двух секунд? Как изменилась средняя скорость?</p><p>2. Где он остановился относительно линии? Какое расстояние осталось?</p><p>3. Что означают 2 м? Какая отметка нужна для проверки полного тормозного пути?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Путь за вторую секунду фрагмента, м",
+          "explanation": "Колесо прошло от отметки 4 до 4,5 м.",
+          "reviewLabel": "Путь за вторую секунду фрагмента, м",
+          "mode": "short",
+          "answer": "0,5",
+          "accepted": [
+            "0,5"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s9q2",
+          "title": "Расстояние от остановившегося колеса до линии, м",
+          "explanation": "Линия находится на 6 м, колесо остановилось на 4,5 м.",
+          "reviewLabel": "Расстояние от остановившегося колеса до линии, м",
+          "mode": "short",
+          "answer": "1,5",
+          "accepted": [
+            "1,5"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что означают 2 м?",
+          "explanation": "Начало торможения осталось за кадром. Для полного пути нужна отметка в этот момент.",
+          "reviewLabel": "Что означают 2 м?",
+          "options": [
+            "Путь на сохранившейся записи",
+            "Весь тормозной путь",
+            "Расстояние до линии"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Самокат после начала торможения ещё движется, потому что…» или «Прежде чем согласиться с расчётом ИИ, я сверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

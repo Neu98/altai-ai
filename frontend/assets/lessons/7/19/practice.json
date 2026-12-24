@@ -1,0 +1,270 @@
+{
+  "grade": 7,
+  "lesson": 19,
+  "title": "Как понять, что лодка погрузилась глубже после загрузки?",
+  "theme": "Осадка лодки и вытеснение воды",
+  "summary": "Что изменилось после загрузки?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_19_7_klass.docx",
+    "sha256": "65ba2f9748c70a0efd29988ccdf1cb26afef7324e5324e4c62e2386a9e141f67",
+    "materials": {
+      "handout-1.pdf": "fd5a4aab5ab53bfa5ee848801b21a1af2138d365570397f3566178119949f848",
+      "scenario.pdf": "90dbc0b64400605ebfe1b90cfae0e26bbd684169156577618551d8aac0d57df8",
+      "presentation.pdf": "b6a2c8dd1ac5fa217d20e4d567e4e85113879ef56473a5faeae10bee5dfa57f6",
+      "handout-1.docx": "eec7fee1161a84bc29cb0b67f630afdea2f230b8129f941719742a93cad9c61f",
+      "presentation.pptx": "2c44f10f34e7dbbf8bed877c3cc00a6c00692702edf1b7465812c315f1a29a67",
+      "scenario.docx": "65ba2f9748c70a0efd29988ccdf1cb26afef7324e5324e4c62e2386a9e141f67"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что изменилось после загрузки?",
+      "body": "<p>Нужно перевезти ящик с инвентарём на другой берег. На учебном макете одну и ту же лодку сняли без груза и после загрузки. По чему на рисунке можно проверить, что лодка погрузилась глубже?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось после загрузки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Какой признак я заметил?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Где начинается отсчёт",
+      "body": "<p>На борту закреплена шкала. Ноль расположен у днища, верхний край борта — на отметке 12 см. После загрузки ватерлиния пересекает шкалу на отметке 7 см. Что показывает это число?</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какое расстояние показывает отметка 7 см?",
+          "explanation": "Шкала начинается у днища и доходит до ватерлинии на отметке 7 см.",
+          "reviewLabel": "Какое расстояние показывает отметка 7 см?",
+          "options": [
+            "Изменение осадки",
+            "Высоту борта над водой",
+            "Осадку после загрузки"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Читаем два кадра по одной шкале",
+      "body": "<p>Найдите на каждом кадре пересечение поверхности воды со шкалой. Запишите обе отметки. На сколько увеличилась осадка?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-3-2.svg\" alt=\"Схема к заданию «Читаем два кадра по одной шкале». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Осадка лодки до загрузки, см",
+          "explanation": "На первом кадре поверхность воды пересекает шкалу на отметке 4 см.",
+          "reviewLabel": "Осадка лодки до загрузки, см",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Почему лодка вытесняет больше воды",
+      "body": "<p>После добавления груза лодка погрузилась глубже и снова пришла в равновесие. Сравните объём части корпуса под водой до и после. Как это связано с выталкивающей силой?</p>",
+      "questions": [
+        {
+          "id": "note4x0",
+          "title": "Почему осадка выросла?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Одна шкала и две разности",
+      "body": "<p>По таблице найдите изменение осадки и высоту борта над водой с ящиком. Запишите два вычитания и подпишите, какое расстояние показывает каждый результат.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние лодки</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>4</td><td>12</td></tr><tr><td>С ящиком</td><td>7</td><td>12</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Изменение осадки, см",
+          "explanation": "Вычти осадку до загрузки из осадки с ящиком.",
+          "reviewLabel": "Изменение осадки, см",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        },
+        {
+          "id": "s5q2",
+          "title": "Высота борта над водой с ящиком, см",
+          "explanation": "От высоты края борта 12 см отними осадку 7 см.",
+          "reviewLabel": "Высота борта над водой с ящиком, см",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Читаем два кадра по одной шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-3-2.svg\" alt=\"Схема к заданию «Читаем два кадра по одной шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось после загрузки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось после загрузки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Подберите кадр для вопроса",
+      "body": "<p>А. «По кадру после загрузки укажи осадку». Б. «Сравни осадку до загрузки и после неё». Выберите кадр или пару кадров для каждого запроса. Как ответите, если сохранилась только вторая запись?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние лодки</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>4</td><td>12</td></tr><tr><td>С ящиком</td><td>7</td><td>12</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Для какого запроса нужны оба кадра?",
+          "explanation": "Изменение осадки требует двух измерений, а осадка после загрузки видна на одном кадре.",
+          "reviewLabel": "Для какого запроса нужны оба кадра?",
+          "options": [
+            "Б",
+            "А",
+            "Для обоих"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Читаем два кадра по одной шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-3-2.svg\" alt=\"Схема к заданию «Читаем два кадра по одной шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось после загрузки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось после загрузки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Что означает отметка 7 см",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние лодки</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>4</td><td>12</td></tr><tr><td>С ящиком</td><td>7</td><td>12</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что показывает разность 12 − 7?",
+          "explanation": "12 см — отметка борта, 7 см — отметка воды после загрузки.",
+          "reviewLabel": "Что показывает разность 12 − 7?",
+          "options": [
+            "Высоту борта над водой",
+            "Объём груза",
+            "Изменение осадки"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «До загрузки осадка 4 см, после — 7 см. Она увеличилась на 3 см. После загрузки над водой осталось 12 − 7 = 5 см борта».</blockquote>",
+      "reviewPrevious": [
+        "s5q1",
+        "s5q2"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Одна шкала и две разности</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние лодки</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>4</td><td>12</td></tr><tr><td>С ящиком</td><td>7</td><td>12</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Читаем два кадра по одной шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-3-2.svg\" alt=\"Схема к заданию «Читаем два кадра по одной шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось после загрузки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось после загрузки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Сколько борта остаётся над водой",
+      "body": "<p>В двух испытаниях край борта на отметке 12 см. С одним ящиком осадка 7 см, с двумя — 9 см. По условию макета над водой должно остаться не менее 5 см борта. Какая загрузка подходит?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-8-3.svg\" alt=\"Схема к заданию «Сколько борта остаётся над водой». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Сколько ящиков можно оставить по условию макета?",
+          "explanation": "С двумя ящиками над водой остаётся только 3 см, с одним — 5 см.",
+          "reviewLabel": "Сколько ящиков можно оставить по условию макета?",
+          "options": [
+            "Ни одного",
+            "Один",
+            "Два"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Что означает отметка 7 см</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние лодки</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>4</td><td>12</td></tr><tr><td>С ящиком</td><td>7</td><td>12</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Одна шкала и две разности</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние лодки</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>4</td><td>12</td></tr><tr><td>С ящиком</td><td>7</td><td>12</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Читаем два кадра по одной шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-3-2.svg\" alt=\"Схема к заданию «Читаем два кадра по одной шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что изменилось после загрузки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/19/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/19/fig-1-1.svg\" alt=\"Схема к заданию «Что изменилось после загрузки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Новый макет и другие отметки",
+      "body": "<p>Новый макет в обоих опытах плавает ровно. Над водой должно остаться не менее 6 см борта. Прочитайте результаты двух измерений.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Состояние</th><th scope=\"col\">Ватерлиния, см</th><th scope=\"col\">Край борта, см</th></tr></thead><tbody><tr><td>Без груза</td><td>5</td><td>15</td></tr><tr><td>С грузом</td><td>9</td><td>15</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Ватерлиния на отметке 9 см. Значит, после загрузки над водой осталось 9 см борта».</blockquote><p>1. На сколько изменилась осадка? Как изменился объём вытесненной воды?</p><p>2. Сколько борта осталось над водой после загрузки? Подходит ли загрузка по условию макета?</p><p>3. Что перепутал ИИ?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "На сколько сантиметров увеличилась осадка?",
+          "explanation": "Сравни отметки 9 и 5 см на одной шкале.",
+          "reviewLabel": "На сколько сантиметров увеличилась осадка?",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q2",
+          "title": "Сколько сантиметров борта осталось над водой?",
+          "explanation": "От уровня края борта 15 см отними осадку 9 см.",
+          "reviewLabel": "Сколько сантиметров борта осталось над водой?",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q3",
+          "title": "Выполнено ли условие макета?",
+          "explanation": "Требуется не меньше 6 см. Ровно 6 см допускается.",
+          "reviewLabel": "Выполнено ли условие макета?",
+          "options": [
+            "Нет",
+            "Да, ровно на границе",
+            "Да, с запасом"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы найти изменение осадки, я сравню…» или «Когда лодка с грузом вытесняет больше воды, выталкивающая сила…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

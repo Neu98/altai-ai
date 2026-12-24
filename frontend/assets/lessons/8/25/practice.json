@@ -1,0 +1,272 @@
+{
+  "grade": 8,
+  "lesson": 25,
+  "title": "Почему на холодной площадке мяч отскакивает иначе?",
+  "theme": "Температура и высота отскока",
+  "summary": "Можно ли по двум кадрам объяснить отскок?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_25_8_klass.docx",
+    "sha256": "27881ad2d941e1b85dff30acd20c44157e71777c6300a8f2ea3836960472397d",
+    "materials": {
+      "handout-1.pdf": "e10a67778fe89f1b184d2528a9e078c6fe9a4b6584cdb6de9a7b007d219d0106",
+      "scenario.pdf": "089d375f631d79de29fa0d563c879495ac33cc56b7e1eb3132b69596a23dbc35",
+      "presentation.pdf": "9f0e9d8d189accff4c45df9dbb4a0c06f8f8bc789318b50af3bb905873d85115",
+      "handout-1.docx": "46b568f114b5c1655ff374906cda0b4aa016bced790bbb89da81ba7b2c9b5b85",
+      "presentation.pptx": "b0043cddd6fa8e1badf0757cc3503b1d11a944ea99f0acdf0e2359f524e00ab5",
+      "scenario.docx": "27881ad2d941e1b85dff30acd20c44157e71777c6300a8f2ea3836960472397d"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Можно ли по двум кадрам объяснить отскок?",
+      "body": "<p>В спортивный чат прислали два кадра. В зале мяч выглядит выше после отскока, чем на холодной площадке. Автор подписал «На холоде мяч отскакивает хуже». Какие кадры и условия помогут проверить эту фразу?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-1-1.svg\" alt=\"Схема к заданию «Можно ли по двум кадрам объяснить отскок?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что видно?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        },
+        {
+          "id": "note1x1",
+          "title": "Что нужно проверить?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Почему мяч после удара поднимается ниже?",
+      "body": "<p>При касании мяч на мгновение сплющивается. Когда он восстанавливает форму, часть энергии возвращается в движение. Часть энергии передаётся покрытию, уходит на нагрев и звук. На отскок могут влиять покрытие, свойства оболочки и давление воздуха внутри мяча.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Где ищут высоту первого отскока?",
+          "explanation": "После касания мяч ещё поднимается.",
+          "reviewLabel": "Где ищут высоту первого отскока?",
+          "options": [
+            "В момент касания",
+            "У вершины первого подъёма",
+            "В момент отпускания"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Откуда отсчитывают высоту мяча?",
+      "body": "<p>В учебной записи камера неподвижна. Ноль шкалы совпадает с поверхностью. Во всех кадрах считывайте высоту по нижнему краю мяча.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-3-2.svg\" alt=\"Схема к заданию «Откуда отсчитывают высоту мяча?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Высота отпускания по шкале, см",
+          "explanation": "В первом кадре нижний край мяча у отметки 100.",
+          "reviewLabel": "Высота отпускания по шкале, см",
+          "mode": "short",
+          "answer": "100",
+          "accepted": [
+            "100"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как отличить вершину от кадра на подъёме?",
+      "body": "<p>После первого касания высота растёт, затем уменьшается. Чтобы найти вершину на записи, нужна серия кадров с изменением в обе стороны от неё.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какие кадры ближе всего к вершине первого отскока?",
+      "body": "<p>В журнале время отсчитывается от первого касания. Высоты измерены по нижнему краю мяча. Найдите наибольшую отметку для А и Б и время кадра.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-5-3.svg\" alt=\"Схема к заданию «Какие кадры ближе всего к вершине первого отскока?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">0,20 с</th><th scope=\"col\">0,34 с</th><th scope=\"col\">0,38 с</th><th scope=\"col\">0,50 с</th></tr></thead><tbody><tr><td>А</td><td>56 см</td><td>71 см</td><td>72 см</td><td>65 см</td></tr><tr><td>Б</td><td>48 см</td><td>58 см</td><td>57 см</td><td>46 см</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Наибольшая отметка в А, см",
+          "explanation": "В 0,38 с мяч выше, чем на соседних кадрах.",
+          "reviewLabel": "Наибольшая отметка в А, см",
+          "mode": "short",
+          "answer": "72",
+          "accepted": [
+            "72"
+          ],
+          "match": "quantity",
+          "unit": "см",
+          "picks": [
+            "56",
+            "71",
+            "72",
+            "65"
+          ],
+          "pickSuffix": " см"
+        },
+        {
+          "id": "s5q2",
+          "title": "Время наибольшей отметки в Б, с",
+          "explanation": "Максимум 58 см находится во втором столбце времени.",
+          "reviewLabel": "Время наибольшей отметки в Б, с",
+          "mode": "short",
+          "answer": "0,34",
+          "accepted": [
+            "0,34"
+          ],
+          "match": "quantity",
+          "unit": "с",
+          "picks": [
+            "0,20",
+            "0,34",
+            "0,38",
+            "0,50"
+          ],
+          "pickSuffix": " с"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Откуда отсчитывают высоту мяча?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-3-2.svg\" alt=\"Схема к заданию «Откуда отсчитывают высоту мяча?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Можно ли по двум кадрам объяснить отскок?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-1-1.svg\" alt=\"Схема к заданию «Можно ли по двум кадрам объяснить отскок?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6–7"
+    },
+    {
+      "screen": 6,
+      "title": "У каких испытаний совпадают высота отпускания и покрытие?",
+      "body": "<p>Мяч во всех испытаниях один. Покрытие — одна жёсткая плита в одном помещении. Измерения давления в журнале отсутствуют.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Температура поверхности мяча</th><th scope=\"col\">Высота отпускания</th></tr></thead><tbody><tr><td>А</td><td>+22 °C</td><td>100 см</td></tr><tr><td>Б</td><td>+5 °C</td><td>100 см</td></tr><tr><td>В</td><td>+5 °C</td><td>80 см</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Где высота отпускания одинакова?",
+          "explanation": "В записи В мяч отпустили с 80 см.",
+          "reviewLabel": "Где высота отпускания одинакова?",
+          "options": [
+            "А и Б",
+            "Б и В",
+            "А и В"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие кадры ближе всего к вершине первого отскока?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-5-3.svg\" alt=\"Схема к заданию «Какие кадры ближе всего к вершине первого отскока?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">0,20 с</th><th scope=\"col\">0,34 с</th><th scope=\"col\">0,38 с</th><th scope=\"col\">0,50 с</th></tr></thead><tbody><tr><td>А</td><td>56 см</td><td>71 см</td><td>72 см</td><td>65 см</td></tr><tr><td>Б</td><td>48 см</td><td>58 см</td><td>57 см</td><td>46 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Откуда отсчитывают высоту мяча?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-3-2.svg\" alt=\"Схема к заданию «Откуда отсчитывают высоту мяча?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Можно ли по двум кадрам объяснить отскок?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-1-1.svg\" alt=\"Схема к заданию «Можно ли по двум кадрам объяснить отскок?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Проверяем кадр и объяснение помощника",
+      "body": "<p>Сначала сформулируйте собственный вывод по А и Б. Затем проверьте два ответа ИИ. Для каждого укажите, на какие кадры и условия он опирается.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Температура поверхности мяча</th><th scope=\"col\">Высота отпускания</th></tr></thead><tbody><tr><td>А</td><td>+22 °C</td><td>100 см</td></tr><tr><td>Б</td><td>+5 °C</td><td>100 см</td></tr><tr><td>В</td><td>+5 °C</td><td>80 см</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Разность наибольших отметок А и Б, см",
+          "explanation": "Разница 8 см относится к подъёму. У вершин вычитаем 58 из 72.",
+          "reviewLabel": "Разность наибольших отметок А и Б, см",
+          "mode": "short",
+          "answer": "14",
+          "accepted": [
+            "14"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ 1. «Через 0,20 с мяч был на 56 см в А и на 48 см в Б. Первый отскок различается на 8 см. Причина в том, что охлаждённый мяч был хуже накачан».</blockquote><blockquote>Ответ ИИ 2. «В А и Б мяч отпускали со 100 см на одну плиту. Наибольшие отметки первого отскока — 72 и 58 см. Разница 14 см. Давление в журнале отсутствует, поэтому его вклад по этим данным не определить».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие кадры ближе всего к вершине первого отскока?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-5-3.svg\" alt=\"Схема к заданию «Какие кадры ближе всего к вершине первого отскока?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">0,20 с</th><th scope=\"col\">0,34 с</th><th scope=\"col\">0,38 с</th><th scope=\"col\">0,50 с</th></tr></thead><tbody><tr><td>А</td><td>56 см</td><td>71 см</td><td>72 см</td><td>65 см</td></tr><tr><td>Б</td><td>48 см</td><td>58 см</td><td>57 см</td><td>46 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Откуда отсчитывают высоту мяча?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-3-2.svg\" alt=\"Схема к заданию «Откуда отсчитывают высоту мяча?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Можно ли по двум кадрам объяснить отскок?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-1-1.svg\" alt=\"Схема к заданию «Можно ли по двум кадрам объяснить отскок?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Повторилось ли различие?",
+      "body": "<p>Опубликованы результаты повторов. При +22 °C первый отскок достиг 71 см, при +5 °C — 59 см. Высота отпускания 100 см, плита та же. Давление воздуха в мяче в повторах тоже не записали.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Температура поверхности мяча</th><th scope=\"col\">Высота отпускания</th></tr></thead><tbody><tr><td>А</td><td>+22 °C</td><td>100 см</td></tr><tr><td>Б</td><td>+5 °C</td><td>100 см</td></tr><tr><td>В</td><td>+5 °C</td><td>80 см</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какие показания ещё нужны для проверки накачки?",
+          "explanation": "Одна высота отскока не показывает давление воздуха.",
+          "reviewLabel": "Какие показания ещё нужны для проверки накачки?",
+          "options": [
+            "Давление перед каждой попыткой",
+            "Частота кадров",
+            "Цвет покрытия"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие кадры ближе всего к вершине первого отскока?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-5-3.svg\" alt=\"Схема к заданию «Какие кадры ближе всего к вершине первого отскока?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">0,20 с</th><th scope=\"col\">0,34 с</th><th scope=\"col\">0,38 с</th><th scope=\"col\">0,50 с</th></tr></thead><tbody><tr><td>А</td><td>56 см</td><td>71 см</td><td>72 см</td><td>65 см</td></tr><tr><td>Б</td><td>48 см</td><td>58 см</td><td>57 см</td><td>46 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Откуда отсчитывают высоту мяча?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-3-2.svg\" alt=\"Схема к заданию «Откуда отсчитывают высоту мяча?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Можно ли по двум кадрам объяснить отскок?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/25/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/25/fig-1-1.svg\" alt=\"Схема к заданию «Можно ли по двум кадрам объяснить отскок?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли объяснить отскок по новому журналу?",
+      "body": "<p>В другой серии один и тот же мяч отпускали без толчка. По общей шкале считали высоты с четырёх кадров. В журнале указаны температура поверхности, покрытие и результаты. Высота отпускания всегда 100 см. Давление не указано. ИИ предлагает сравнить К и М и объяснить разницу температурой.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Температура мяча</th><th scope=\"col\">Покрытие</th><th scope=\"col\">Высоты после касания, см</th></tr></thead><tbody><tr><td>К</td><td>+21 °C</td><td>Плита</td><td>55, 69, 70, 63</td></tr><tr><td>Л</td><td>+6 °C</td><td>Та же плита</td><td>46, 55, 54, 42</td></tr><tr><td>М</td><td>+6 °C</td><td>Резиновый мат</td><td>42, 48, 47, 36</td></tr></tbody></table></div><p>1. Какие записи лучше сравнить? Объясните выбор.</p><p>2. Найдите наибольшие высоты первого отскока в выбранной паре. Какова разница?</p><p>3. Исправьте вывод ИИ. Какое измерение понадобится, чтобы проверить роль давления?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Где сравним температуры на одной плите?",
+          "explanation": "В М использовали мат.",
+          "reviewLabel": "Где сравним температуры на одной плите?",
+          "options": [
+            "К и М",
+            "Л и М",
+            "К и Л"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "s9q2",
+          "title": "На сколько сантиметров отличаются максимумы К и Л?",
+          "explanation": "Вычти 55 из 70.",
+          "reviewLabel": "На сколько сантиметров отличаются максимумы К и Л?",
+          "mode": "short",
+          "answer": "15",
+          "accepted": [
+            "15"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Чтобы сравнить отскоки мяча, я сначала проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

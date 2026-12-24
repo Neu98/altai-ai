@@ -1,0 +1,241 @@
+{
+  "grade": 8,
+  "lesson": 20,
+  "title": "Пожелтевший чехол. Его можно отмыть или изменился сам материал?",
+  "theme": "Загрязнение поверхности и изменение материала",
+  "summary": "Исчезнет ли желтизна после чистки?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_20_8_klass.docx",
+    "sha256": "8243024a24ec49c1970b95dc5e2435f907c60e7a396f17a20b13ed891c718d9d",
+    "materials": {
+      "handout-1.pdf": "d3a74cf6d089354da29ac5c99636202ff5dbbde792908985edde1caf5f4c6002",
+      "scenario.pdf": "499b26425aba0af684bf34f89be82fb0a44a300b133b552163a64dc35067624c",
+      "presentation.pdf": "fda8a296e42c0e7deb5a861c6dec5a39b87d989d5073311a0afbf6f5807790e7",
+      "handout-1.docx": "4bbe847a42c2d4c933ef0381049d68f40603713a86f345e65a55f0e06c7f82a9",
+      "presentation.pptx": "743486a5f253c0cd6c3b7ea71ebc04c04986469d7269fd364c5e8ef383d7a4e8",
+      "scenario.docx": "8243024a24ec49c1970b95dc5e2435f907c60e7a396f17a20b13ed891c718d9d"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Исчезнет ли желтизна после чистки?",
+      "body": "<p>В обзоре прозрачного чехла автор советует «Почистите ещё раз, и желтизна уйдёт». Он показывает два кадра. До чистки заметны серые точки и желтоватый фон. После чистки точки исчезли, фон остался желтоватым.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-1-1.svg\" alt=\"Схема к заданию «Исчезнет ли желтизна после чистки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что исчезло после чистки?",
+          "explanation": "Желтоватый фон остался.",
+          "reviewLabel": "Что исчезло после чистки?",
+          "options": [
+            "Серые точки",
+            "Жёлтый оттенок",
+            "Оба признака"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Чем поверхностный налёт отличается от изменения материала?",
+      "body": "<p>На поверхности чехла может остаться налёт. Может измениться и сам пластик. Например, у некоторых полиуретанов под действием ультрафиолета, невидимой части солнечного излучения, образуются соединения, которые иначе поглощают видимый свет. Тогда прозрачный материал может выглядеть желтоватым. У одного чехла могут встретиться оба явления.</p>",
+      "questions": [
+        {
+          "id": "note2x0",
+          "title": "Версия о поверхности",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        },
+        {
+          "id": "note2x1",
+          "title": "Версия о материале",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что чистка изменила в открытой зоне?",
+      "body": "<p>Открыт журнал съёмки участка А. Его сняли дважды, до чистки и после высыхания. Свет, фон, ракурс и настройки камеры совпадают. В журнале чистки указано, что поверхность протёрли мягкой влажной салфеткой и дали ей высохнуть.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Когда сняли участок А</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Оттенок</th></tr></thead><tbody><tr><td>До чистки</td><td>Серые точки</td><td>Желтоватый</td></tr><tr><td>После чистки и высыхания</td><td>Точки не видны</td><td>Желтоватый</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Зачем дождались высыхания?",
+          "explanation": "Сравнивать удобнее два сухих участка.",
+          "reviewLabel": "Зачем дождались высыхания?",
+          "options": [
+            "Чтобы изменить ракурс",
+            "Чтобы сменить свет",
+            "Влага меняет вид поверхности"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какой участок можно сравнить с открытым?",
+      "body": "<p>Часть той же панели была закрыта непрозрачной накладкой. До её установки оба участка выглядели одинаково. Выберите условия, при которых сравнение двух зон будет полезным.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Чем участок под накладкой отличается от открытого?",
+      "body": "<p>Накладка оставалась на чехле во время использования. Её сняли перед первой съёмкой. Участки А и Б находятся на одной панели и имеют одинаковую толщину. На схеме вид чехла после чистки и высыхания.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-5-2.svg\" alt=\"Схема к заданию «Чем участок под накладкой отличается от открытого?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какой участок почти бесцветный?",
+          "explanation": "Б был под накладкой.",
+          "reviewLabel": "Какой участок почти бесцветный?",
+          "options": [
+            "А",
+            "Б",
+            "Оба"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что чистка изменила в открытой зоне?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Когда сняли участок А</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Оттенок</th></tr></thead><tbody><tr><td>До чистки</td><td>Серые точки</td><td>Желтоватый</td></tr><tr><td>После чистки и высыхания</td><td>Точки не видны</td><td>Желтоватый</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Исчезнет ли желтизна после чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-1-1.svg\" alt=\"Схема к заданию «Исчезнет ли желтизна после чистки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Объясняет ли накладка причину желтизны?",
+      "body": "<p>Архив содержит наблюдения до и после чистки. Оба участка обработали одинаково. Сравните результаты и укажите, какие объяснения остаются возможными.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">До чистки</th><th scope=\"col\">После чистки и высыхания</th></tr></thead><tbody><tr><td>А. Открытый</td><td>Серые точки, желтоватый фон</td><td>Точек нет, желтоватый фон</td></tr><tr><td>Б. Был под накладкой</td><td>Почти бесцветный</td><td>Почти бесцветный</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Что могло сохранить желтизну А?",
+          "explanation": "Чистка не показывает глубину окрашивания.",
+          "reviewLabel": "Что могло сохранить желтизну А?",
+          "options": [
+            "И стойкий налёт, и изменение пластика возможны",
+            "Только налёт",
+            "Только изменение пластика"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Чем участок под накладкой отличается от открытого?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-5-2.svg\" alt=\"Схема к заданию «Чем участок под накладкой отличается от открытого?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что чистка изменила в открытой зоне?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Когда сняли участок А</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Оттенок</th></tr></thead><tbody><tr><td>До чистки</td><td>Серые точки</td><td>Желтоватый</td></tr><tr><td>После чистки и высыхания</td><td>Точки не видны</td><td>Желтоватый</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Исчезнет ли желтизна после чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-1-1.svg\" alt=\"Схема к заданию «Исчезнет ли желтизна после чистки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какие части ответов выдерживают проверку?",
+      "body": "<p>Сначала сформулируйте свой вывод. Затем проверьте каждую фразу в двух ответах по записям. Можно объединить подтверждённые части или уточнить оба ответа.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">До чистки</th><th scope=\"col\">После чистки и высыхания</th></tr></thead><tbody><tr><td>А. Открытый</td><td>Серые точки, желтоватый фон</td><td>Точек нет, желтоватый фон</td></tr><tr><td>Б. Был под накладкой</td><td>Почти бесцветный</td><td>Почти бесцветный</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что ещё могла задерживать накладка помимо света?",
+          "explanation": "Участок под накладкой меньше контактировал с грязью.",
+          "reviewLabel": "Что ещё могла задерживать накладка помимо света?",
+          "options": [
+            "Настройки камеры",
+            "Цвет фотографии",
+            "Загрязнения"
+          ],
+          "answer": "2"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ 1. «После чистки в А исчезли серые точки, а желтоватый фон остался. Б почти бесцветный. По этой разнице можно считать установленным, что пожелтение шло внутри пластика.»</blockquote><blockquote>Ответ ИИ 2. «Накладка могла экранировать свет. Различие между А и Б согласуется с влиянием света. При этом свет важнее загрязнений, потому что после чистки оттенок открытого участка сохранился.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Чем участок под накладкой отличается от открытого?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-5-2.svg\" alt=\"Схема к заданию «Чем участок под накладкой отличается от открытого?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что чистка изменила в открытой зоне?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Когда сняли участок А</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Оттенок</th></tr></thead><tbody><tr><td>До чистки</td><td>Серые точки</td><td>Желтоватый</td></tr><tr><td>После чистки и высыхания</td><td>Точки не видны</td><td>Желтоватый</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Исчезнет ли желтизна после чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-1-1.svg\" alt=\"Схема к заданию «Исчезнет ли желтизна после чистки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что покажет окраска на поперечном срезе?",
+      "body": "<p>Для проверки можно запросить у лаборатории готовые снимки поперечных срезов А и Б. Срезы одинаковой толщины сравнивают при одном свете и масштабе. Схема показывает два возможных результата для участка А. Какой из них ослабил бы версию о налёте только на поверхности?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-8-3.svg\" alt=\"Схема к заданию «Что покажет окраска на поперечном срезе?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Что ослабит версию только наружного налёта?",
+          "explanation": "Налёт снаружи не объясняет окраску внутри.",
+          "reviewLabel": "Что ослабит версию только наружного налёта?",
+          "options": [
+            "Цвет в толще пластика",
+            "Цвет лишь у поверхности"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Объясняет ли накладка причину желтизны?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">До чистки</th><th scope=\"col\">После чистки и высыхания</th></tr></thead><tbody><tr><td>А. Открытый</td><td>Серые точки, желтоватый фон</td><td>Точек нет, желтоватый фон</td></tr><tr><td>Б. Был под накладкой</td><td>Почти бесцветный</td><td>Почти бесцветный</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Чем участок под накладкой отличается от открытого?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-5-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-5-2.svg\" alt=\"Схема к заданию «Чем участок под накладкой отличается от открытого?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Что чистка изменила в открытой зоне?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Когда сняли участок А</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Оттенок</th></tr></thead><tbody><tr><td>До чистки</td><td>Серые точки</td><td>Желтоватый</td></tr><tr><td>После чистки и высыхания</td><td>Точки не видны</td><td>Желтоватый</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Исчезнет ли желтизна после чистки?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/20/fig-1-1.svg\" alt=\"Схема к заданию «Исчезнет ли желтизна после чистки?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли обещать, что весь чехол отмоется?",
+      "body": "<p>В другом обзоре два открытых участка чехла изменились по-разному. Все участки чистили одинаково. Свет, фон, ракурс и настройки камеры совпадают. Чехол сухой, участки одинаковой толщины. ИИ написал «Если жёлтая полоска исчезла, остальная желтизна тоже отмоется».</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">До чистки</th><th scope=\"col\">После чистки</th></tr></thead><tbody><tr><td>К. Открытый</td><td>Жёлтая полоска</td><td>Полоски нет</td></tr><tr><td>Л. Открытый</td><td>Желтоватый фон</td><td>Желтоватый фон</td></tr><tr><td>М. Был под накладкой</td><td>Почти бесцветный</td><td>Почти бесцветный</td></tr></tbody></table></div><p>1. Какой след эта чистка убрала? Назовите участок и запись.</p><p>2. Чем Л отличается от М после чистки? Позволяют ли эти данные принять обещание ИИ?</p><p>3. Какую запись запросите, чтобы проверить, есть ли оттенок внутри материала Л? Какой результат ослабит версию о налёте только сверху?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "В каком участке исчезла полоска?",
+          "explanation": "Только в К есть запись о полоске до чистки.",
+          "reviewLabel": "В каком участке исчезла полоска?",
+          "options": [
+            "К",
+            "Л",
+            "М"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q2",
+          "title": "Почему нельзя обещать полную очистку?",
+          "explanation": "В Л после той же чистки всё ещё виден жёлтый оттенок.",
+          "reviewLabel": "Почему нельзя обещать полную очистку?",
+          "options": [
+            "Полоска К осталась",
+            "М пожелтел",
+            "Фон Л сохранился"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "afterAttempt": "<details class=\"case-reference\"><summary>Задание по выбору</summary><p>В архиве можно запросить только две дополнительные записи. Придумайте сравнение, которое проверит влияние света на цвет материала отдельно от налёта. Назовите результат, который поддержит вашу версию.</p></details>",
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если цвет сохранился после чистки, прежде чем объяснять причину, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

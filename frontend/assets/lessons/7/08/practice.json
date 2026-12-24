@@ -1,0 +1,249 @@
+{
+  "grade": 7,
+  "lesson": 8,
+  "title": "Во сколько самое позднее можно выйти?",
+  "theme": "Время в пути и запас до старта",
+  "summary": "Команде нужно быть у спорткомплекса не позднее 08:30.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_08_7_klass.docx",
+    "sha256": "de16a5f1e8b44d74e451ed2a94d95bb298710289c3d35e866f18b77001c0d7b4",
+    "materials": {
+      "handout-1.pdf": "84eca5ef426e61e0e580694c76bf0eaaf78310a60be3181c9d0127a595b7205c",
+      "scenario.pdf": "d8598a37b45a83d0e70fbbef804e3bb2f943fc72fca6aece26e625b0697332dd",
+      "presentation.pdf": "48646e2dff4fda85b1e17b107ead0d2f4ae70f32d0efa6c1f537e5f0abe1d1ad",
+      "handout-1.docx": "a8ccfbe620759d8a87188b827b9132cb4480e70fd812e3af86adadba1c45a9b5",
+      "presentation.pptx": "003adfc77fd34bd9231bc50b9bca76ffed385052c9b4353d612eabad8706de14",
+      "scenario.docx": "de16a5f1e8b44d74e451ed2a94d95bb298710289c3d35e866f18b77001c0d7b4"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Когда выйти из школы",
+      "body": "<p>Команде нужно быть у спорткомплекса не позднее 08:30. Первый автобус обоих плановых маршрутов отправляется в 08:00. От школы до остановки идти 5 минут. На остановку нужно прийти минимум за 1 минуту до отправления каждого автобуса. На пересадке нужно пройти от одной остановки к другой. Что требуется проверить перед поездкой?</p>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что нужно узнать?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "От дверей школы до второго автобуса",
+      "body": "<p>По схеме найдите два пеших участка. До первого автобуса идти 5 минут, между остановками на пересадке — 3 минуты. Какой пеший участок нужно учесть при расчёте выхода из школы? Какой проверяют по расписанию пересадки?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-2-1.svg\" alt=\"Схема к заданию «От дверей школы до второго автобуса». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Сколько минут ходьбы входит в пересадку?",
+          "explanation": "От школы идут до первого автобуса. На пересадке считают только путь между остановками.",
+          "reviewLabel": "Сколько минут ходьбы входит в пересадку?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Как записать условие уравнением",
+      "body": "<p>От 07:45 до отправления в 08:00 проходит 15 минут. Обозначьте буквой x число минут от 07:45 до выхода из школы. Запишите, сколько всего минут займут время до выхода, дорога и обязательная минута у автобуса. Составьте уравнение для самого позднего выхода.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-3-2.svg\" alt=\"Схема к заданию «Как записать условие уравнением». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Сколько минут после 07:45 можно ждать в школе?",
+          "explanation": "Из 15 минут вычти 5 на дорогу и одну на запас.",
+          "reviewLabel": "Сколько минут после 07:45 можно ждать в школе?",
+          "mode": "short",
+          "answer": "9",
+          "accepted": [
+            "9"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Проверим три времени выхода",
+      "body": "<p>Команда рассматривает выход в 07:53, 07:54 или 07:55. Какое время самое позднее из подходящих? Для каждого случая назовите время прихода и проверьте, остаётся ли до отправления в 08:00 хотя бы минута.</p>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Самый поздний выход при пяти минутах пути и минуте запаса к 08:00",
+          "explanation": "Выйдя в 07:54, команда придёт в 07:59, за минуту до автобуса.",
+          "reviewLabel": "Самый поздний выход при пяти минутах пути и минуте запаса к 08:00",
+          "options": [
+            "07:54",
+            "07:53",
+            "07:55"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Успеет ли команда на второй автобус",
+      "body": "<p>В плановом расписании указаны два маршрута. На пересадке идти между остановками 3 минуты по каждому варианту. Найдите интервал пересадки и время прихода ко второму автобусу. Сколько минут останется до его отправления? Какой вариант позволяет приехать к 08:30?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Событие</th><th scope=\"col\">Маршрут А</th><th scope=\"col\">Маршрут Б</th></tr></thead><tbody><tr><td>Отправление первого автобуса</td><td>08:00</td><td>08:00</td></tr><tr><td>Прибытие на пересадку</td><td>08:08</td><td>08:12</td></tr><tr><td>Отправление второго автобуса</td><td>08:24</td><td>08:16</td></tr><tr><td>Прибытие к спорткомплексу</td><td>08:34</td><td>08:28</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Запас после перехода на маршруте Б, мин",
+          "explanation": "Из четырёх минут пересадки три уйдут на переход.",
+          "reviewLabel": "Запас после перехода на маршруте Б, мин",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": "мин"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как записать условие уравнением</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-3-2.svg\" alt=\"Схема к заданию «Как записать условие уравнением». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. От дверей школы до второго автобуса</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-2-1.svg\" alt=\"Схема к заданию «От дверей школы до второго автобуса». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Два вопроса к одному расписанию",
+      "body": "<p>А. «Найди маршруты, по которым автобус прибывает к 08:30 или раньше». Б. «Вычти 3 минуты перехода из каждого интервала пересадки и проверь запас от 1 минуты». Какой ответ покажет время прибытия? Какой проверит пересадку? Составьте один запрос для полного выбора.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Событие</th><th scope=\"col\">Маршрут А</th><th scope=\"col\">Маршрут Б</th></tr></thead><tbody><tr><td>Отправление первого автобуса</td><td>08:00</td><td>08:00</td></tr><tr><td>Прибытие на пересадку</td><td>08:08</td><td>08:12</td></tr><tr><td>Отправление второго автобуса</td><td>08:24</td><td>08:16</td></tr><tr><td>Прибытие к спорткомплексу</td><td>08:34</td><td>08:28</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой запрос проверяет пересадку?",
+          "explanation": "Из интервала нужно вычесть время пешего перехода.",
+          "reviewLabel": "Какой запрос проверяет пересадку?",
+          "options": [
+            "А",
+            "Б"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как записать условие уравнением</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-3-2.svg\" alt=\"Схема к заданию «Как записать условие уравнением». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. От дверей школы до второго автобуса</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-2-1.svg\" alt=\"Схема к заданию «От дверей школы до второго автобуса». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Сколько времени действительно остаётся",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-7-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-7-3.svg\" alt=\"Схема к заданию «Сколько времени действительно остаётся». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что проверить после расчёта времени прибытия?",
+          "explanation": "Между рейсами 4 минуты. На переход к автобусу уходят 3 из них.",
+          "reviewLabel": "Что проверить после расчёта времени прибытия?",
+          "options": [
+            "Только длину маршрута",
+            "Только число остановок",
+            "Хватит ли времени на переход"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Успеет ли команда на второй автобус</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Событие</th><th scope=\"col\">Маршрут А</th><th scope=\"col\">Маршрут Б</th></tr></thead><tbody><tr><td>Отправление первого автобуса</td><td>08:00</td><td>08:00</td></tr><tr><td>Прибытие на пересадку</td><td>08:08</td><td>08:12</td></tr><tr><td>Отправление второго автобуса</td><td>08:24</td><td>08:16</td></tr><tr><td>Прибытие к спорткомплексу</td><td>08:34</td><td>08:28</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Как записать условие уравнением</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-3-2.svg\" alt=\"Схема к заданию «Как записать условие уравнением». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. От дверей школы до второго автобуса</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-2-1.svg\" alt=\"Схема к заданию «От дверей школы до второго автобуса». Открыть крупнее\"></a></figure></details>",
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «Выбирайте маршрут Б. В расписании прибытие в 08:28».</blockquote>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Сообщение капитану команды",
+      "body": "<p>Составьте короткое сообщение капитану. Укажите самое позднее время выхода из школы, выбранный маршрут, время прихода ко второму автобусу и время прибытия к спорткомплексу. Объясните, хватает ли минуты перед вторым автобусом.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-7-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-7-3.svg\" alt=\"Схема к заданию «Сколько времени действительно остаётся». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8",
+          "mode": "write",
+          "title": "Как пройдёт пересадка и когда команда прибудет?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Успеет ли команда на второй автобус</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Событие</th><th scope=\"col\">Маршрут А</th><th scope=\"col\">Маршрут Б</th></tr></thead><tbody><tr><td>Отправление первого автобуса</td><td>08:00</td><td>08:00</td></tr><tr><td>Прибытие на пересадку</td><td>08:08</td><td>08:12</td></tr><tr><td>Отправление второго автобуса</td><td>08:24</td><td>08:16</td></tr><tr><td>Прибытие к спорткомплексу</td><td>08:34</td><td>08:28</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Как записать условие уравнением</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-3-2.svg\" alt=\"Схема к заданию «Как записать условие уравнением». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. От дверей школы до второго автобуса</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/08/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/08/fig-2-1.svg\" alt=\"Схема к заданию «От дверей школы до второго автобуса». Открыть крупнее\"></a></figure></details>",
+      "slide": "10–11"
+    },
+    {
+      "screen": 9,
+      "title": "На пересадке перенесли остановку",
+      "body": "<p>На пересадке маршрута Б второй автобус теперь отправляется с более дальней остановки. Переход занимает на 4 минуты больше прежних 3 минут. Первый автобус Б по-прежнему прибывает в 08:12, второй отправляется в 08:16. На маршруте А пересадка возможна, но прибытие к спорткомплексу — в 08:34. Команде нужно приехать не позднее 08:30.</p><blockquote>Ответ ИИ. «Выйдите из школы на 4 минуты раньше. Сядьте на тот же первый автобус маршрута Б. Тогда времени на пересадку хватит».</blockquote><p>1. Сколько минут теперь идти на пересадке Б? Во сколько команда придёт на новую остановку?</p><p>2. Какой из двух маршрутов позволит приехать к 08:30? Объясните ответ.</p><p>3. Поможет ли предложенный ИИ более ранний выход из школы? На какое время из расписания вы опираетесь?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Новая длительность перехода, мин",
+          "explanation": "К прежним трём минутам добавились четыре.",
+          "reviewLabel": "Новая длительность перехода, мин",
+          "mode": "short",
+          "answer": "7",
+          "accepted": [
+            "7"
+          ],
+          "match": "quantity",
+          "unit": "мин"
+        },
+        {
+          "id": "s9q2",
+          "title": "Когда команда подойдёт ко второму автобусу?",
+          "explanation": "К 08:12 прибавь семь минут ходьбы.",
+          "reviewLabel": "Когда команда подойдёт ко второму автобусу?",
+          "options": [
+            "08:19",
+            "08:16",
+            "08:15"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q3",
+          "title": "Поможет ли выйти раньше к тому же первому автобусу?",
+          "explanation": "Первый автобус по расписанию всё равно прибудет в 08:12.",
+          "reviewLabel": "Поможет ли выйти раньше к тому же первому автобусу?",
+          "options": [
+            "Да, это сократит переход",
+            "Да, это ускорит пересадку",
+            "Нет, нужен другой маршрут"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы узнать самое позднее время выхода, я…» или «Если ИИ говорит, что пересадка возможна, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

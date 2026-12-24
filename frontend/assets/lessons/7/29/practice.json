@@ -1,0 +1,283 @@
+{
+  "grade": 7,
+  "lesson": 29,
+  "title": "По каким признакам модель может различить движение и остановку?",
+  "theme": "Выбор правила по размеченным примерам",
+  "summary": "По чему видно, что робот продвинулся?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_29_7_klass.docx",
+    "sha256": "f93fe6de6e75c2922e498e3a9603ccf57c170bcf96bf1e259b896210a651b24a",
+    "materials": {
+      "handout-1.pdf": "d3f5a3185368e02332c1166e4e66998fbecfc9fff0b8bc1e20054ad7e28d6fe0",
+      "scenario.pdf": "f603015df9d02320f9c72c09f6a50c7551d1db72b01aec457b2f56147e097bc2",
+      "presentation.pdf": "c26d2f20d434ad1b27532880e9d1122ad0f2239be56235e2d4611fe2644fd4ab",
+      "handout-1.docx": "e04bd6a6dd2b23deacbbced14253c2620a15a7dc93c89fef160bb3f4d0374616",
+      "presentation.pptx": "4654ec5e29a6d08082ee5abe3b1e8dbbcba932602f28677c00bbdc45b2666f7e",
+      "scenario.docx": "f93fe6de6e75c2922e498e3a9603ccf57c170bcf96bf1e259b896210a651b24a"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "По чему видно, что робот продвинулся?",
+      "body": "<p>Сотрудник пункта выдачи увидел сообщение «Робот едет». Сравните начало и конец записи. Что нужно проверить, чтобы подтвердить сообщение?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-1-1.svg\" alt=\"Схема к заданию «По чему видно, что робот продвинулся?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что изменилось?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Какие данные получает модель?",
+      "body": "<p>Датчик на колесе записывает число оборотов. По видео наблюдатель проверяет положение корпуса относительно пола и подписывает запись: «едет» или «стоит».</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что служит признаком для модели?",
+          "explanation": "Метка описывает результат наблюдения, а датчик считает обороты.",
+          "reviewLabel": "Что служит признаком для модели?",
+          "options": [
+            "Число оборотов",
+            "Подпись наблюдателя"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что видно в размеченных записях?",
+      "body": "<p>Сравните четыре записи с известными метками. Найдите наименьшее число оборотов у записи с меткой «едет».</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Какое наименьшее число оборотов есть у записей с меткой «едет»?",
+          "explanation": "Сравни только строки 02 и 04.",
+          "reviewLabel": "Минимум оборотов для метки «едет» в таблице",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "0",
+            "1",
+            "3"
+          ]
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как порог меняет ответ?",
+      "body": "<p>Порог 1 означает «едет», если за 4 с колесо сделало 1 оборот или больше. Порог 2 означает «едет» при 2 оборотах или больше. При числе ниже порога правило отвечает «стоит».</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какой порог выбрать по примерам?",
+      "body": "<p>Примените оба порога к записям 01–04. Для каждого посчитайте, в скольких из четырёх записей прогноз совпал с меткой. Выберите порог с большим числом совпадений.</p><p>Порог 1 означает «едет», если за 4 с колесо сделало 1 оборот или больше. Порог 2 означает «едет» при 2 оборотах или больше. При числе ниже порога правило отвечает «стоит».</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Сколько совпадений при пороге 1?",
+          "explanation": "Нули дают «стоит», остальные значения дают «едет».",
+          "reviewLabel": "Сколько совпадений при пороге 1?",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s5q2",
+          "title": "Сколько совпадений при пороге 2?",
+          "explanation": "В 02 одного оборота уже недостаточно по этому правилу.",
+          "reviewLabel": "Сколько совпадений при пороге 2?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что видно в размеченных записях?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. По чему видно, что робот продвинулся?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-1-1.svg\" alt=\"Схема к заданию «По чему видно, что робот продвинулся?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что модель ответит на новых записях?",
+      "body": "<p>Проверьте выбранное правило на записях 05–07. Для каждой запишите прогноз «едет» или «стоит». Ответы по видео откроются на следующем экране.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты колеса за 4 с</th></tr></thead><tbody><tr><td>05</td><td>2</td></tr><tr><td>06</td><td>0</td></tr><tr><td>07</td><td>2</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Прогноз для 05 при пороге 1",
+          "explanation": "Два оборота превышают порог.",
+          "reviewLabel": "Прогноз для 05 при пороге 1",
+          "options": [
+            "Едет",
+            "Стоит"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s6q2",
+          "title": "Прогноз для 06 при пороге 1",
+          "explanation": "Оборотов нет.",
+          "reviewLabel": "Прогноз для 06 при пороге 1",
+          "options": [
+            "Стоит",
+            "Едет"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s6q3",
+          "title": "Прогноз для 07 при пороге 1",
+          "explanation": "По числу оборотов запись проходит порог.",
+          "reviewLabel": "Прогноз для 07 при пороге 1",
+          "options": [
+            "Стоит",
+            "Едет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что видно в размеченных записях?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. По чему видно, что робот продвинулся?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-1-1.svg\" alt=\"Схема к заданию «По чему видно, что робот продвинулся?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Где прогноз разошёлся с наблюдением?",
+      "body": "<p>Сверьте прогнозы с открывшимися метками и посчитайте совпадения. Можно ли принять объяснение ИИ? Докажите по новой записи.</p>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Сколько прогнозов модели подтвердилось?",
+          "explanation": "В 07 колесо вращалось, но корпус остался на месте.",
+          "reviewLabel": "Сколько прогнозов модели подтвердилось?",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "firstTable": "<div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Ответ модели</th></tr></thead><tbody><tr><td>05</td><td>2</td><td>Едет</td></tr><tr><td>06</td><td>0</td><td>Стоит</td></tr><tr><td>07</td><td>2</td><td>Едет</td></tr></tbody></table></div>",
+      "fullTable": "<div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Ответ модели</th><th scope=\"col\">Метка по видео</th></tr></thead><tbody><tr><td>05</td><td>2</td><td>Едет</td><td>Едет</td></tr><tr><td>06</td><td>0</td><td>Стоит</td><td>Стоит</td></tr><tr><td>07</td><td>2</td><td>Едет</td><td>Стоит</td></tr></tbody></table></div>",
+      "revealContent": "<blockquote>Ответ ИИ. «В записи 07 два оборота, порог выполнен. Значит, робот продвинулся вперёд».</blockquote>",
+      "reviewPrevious": [
+        "s6q1",
+        "s6q2",
+        "s6q3"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Что модель ответит на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты колеса за 4 с</th></tr></thead><tbody><tr><td>05</td><td>2</td></tr><tr><td>06</td><td>0</td></tr><tr><td>07</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что видно в размеченных записях?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. По чему видно, что робот продвинулся?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-1-1.svg\" alt=\"Схема к заданию «По чему видно, что робот продвинулся?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Поможет ли изменить порог?",
+      "body": "<p>Сравните 05 и 07. У них одно и то же число оборотов. Какой ответ даст правило с порогом 3? Удастся ли теперь правильно различить эти записи?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-8-3.svg\" alt=\"Схема к заданию «Поможет ли изменить порог?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Поможет ли порог 3 различить 05 и 07?",
+          "explanation": "Число оборотов у них одинаковое. При одном пороге ответы будут совпадать.",
+          "reviewLabel": "Поможет ли порог 3 различить 05 и 07?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Где прогноз разошёлся с наблюдением?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Ответ модели</th><th scope=\"col\">Метка по видео</th></tr></thead><tbody><tr><td>05</td><td>2</td><td>Едет</td><td>Едет</td></tr><tr><td>06</td><td>0</td><td>Стоит</td><td>Стоит</td></tr><tr><td>07</td><td>2</td><td>Едет</td><td>Стоит</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 6. Что модель ответит на новых записях?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты колеса за 4 с</th></tr></thead><tbody><tr><td>05</td><td>2</td></tr><tr><td>06</td><td>0</td></tr><tr><td>07</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что видно в размеченных записях?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-3-2.svg\" alt=\"Схема к заданию «Что видно в размеченных записях?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. По чему видно, что робот продвинулся?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/29/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/29/fig-1-1.svg\" alt=\"Схема к заданию «По чему видно, что робот продвинулся?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Как проверить запись без видео?",
+      "body": "<p>Примените порог 1 к трём другим записям. Сверьте прогнозы там, где есть метка. Проверьте совет ИИ для записи 10.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Запись</th><th scope=\"col\">Обороты за 4 с</th><th scope=\"col\">Метка по видео</th></tr></thead><tbody><tr><td>08</td><td>1</td><td>Едет</td></tr><tr><td>09</td><td>0</td><td>Стоит</td></tr><tr><td>10</td><td>3</td><td>Видеозаписи нет</td></tr></tbody></table></div><blockquote>Ответ ИИ. «В записи 10 три оборота. Значит, робот точно продвинулся и запись можно считать проверенной».</blockquote><p>1. Какой прогноз даст модель для 08, 09 и 10?</p><p>2. Сколько прогнозов подтвердилось по видео? Сколько записей можно было проверить?</p><p>3. Как уточнить вывод ИИ о 10? Что нужно увидеть для проверки?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Сколько прогнозов можно проверить по видео?",
+          "explanation": "Метки есть только у 08 и 09.",
+          "reviewLabel": "Сколько прогнозов можно проверить по видео?",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q2",
+          "title": "Что известно про 10?",
+          "explanation": "Три оборота дают прогноз. Для проверки нужны кадры с положением корпуса.",
+          "reviewLabel": "Что известно про 10?",
+          "options": [
+            "Движение подтверждено",
+            "Подтверждена остановка",
+            "Есть только прогноз «едет»"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы выбрать правило, я сравню…» или «Чтобы проверить сообщение о движении, я посмотрю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

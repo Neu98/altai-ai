@@ -1,0 +1,263 @@
+{
+  "grade": 8,
+  "lesson": 23,
+  "title": "Телефон в стакане стал колонкой?",
+  "theme": "Направление звука и показания прибора",
+  "summary": "Доказывают ли два числа, что телефон стал громче?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_23_8_klass.docx",
+    "sha256": "3a73a84070b6531438091418e0a9c6869dc4134b391a62e1dfd750e370ad34c5",
+    "materials": {
+      "handout-1.pdf": "33e3d0933c2acdd865e52a5f1097b66dacd889f1083395616fdc45eea7b0c40c",
+      "scenario.pdf": "d6b67e1e1481ff040e6b43b35e77c80d3d62743f725afc078354c0e8a3bb4e0b",
+      "presentation.pdf": "c9dd07839310fbaa4d486f226d147280df04d895e5f6d41db54218105299188d",
+      "handout-1.docx": "a4a6d37172ca8ec88d94a2f255f56928a0297f5ad98deac3d6e4c0e261f3c92a",
+      "presentation.pptx": "ae8f2a4dfe0d5197839d235d71b3e7a69748a69ce8d791e098e70d63c50f7ad3",
+      "scenario.docx": "3a73a84070b6531438091418e0a9c6869dc4134b391a62e1dfd750e370ad34c5"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Доказывают ли два числа, что телефон стал громче?",
+      "body": "<p>Автор ролика показывает, как послушать музыку компанией. Он поместил телефон в пустой стакан и написал «Стало громче для всех». В кадре два показания прибора.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-1-1.svg\" alt=\"Схема к заданию «Доказывают ли два числа, что телефон стал громче?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "На сколько децибел различаются 69 и 57 дБ?",
+          "explanation": "Вычти меньшее показание из большего.",
+          "reviewLabel": "На сколько децибел различаются 69 и 57 дБ?",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что может изменить показание микрофона?",
+      "body": "<p>Динамик телефона создаёт звуковые волны. Стенки стакана могут отражать звук, поэтому уровень в одной точке может измениться. В другой точке результат может отличаться. На показание также влияет расстояние до динамика.</p>",
+      "questions": [
+        {
+          "id": "note2x0",
+          "title": "Какие условия сохраняем?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Как поставить микрофон для честного сравнения?",
+      "body": "<p>В учебной схеме стакан лежит набок. Отверстие направлено к А, телефон остаётся на подставке. Авторы журнала сделали пары измерений в А, Б и В. Для каждой точки микрофон ставили в одно и то же место в 50 см от динамика.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-3-2.svg\" alt=\"Схема к заданию «Как поставить микрофон для честного сравнения?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Что сохранить при сравнении со стаканом и без него?",
+          "explanation": "Смена расстояния тоже меняет показание.",
+          "reviewLabel": "Что сохранить при сравнении со стаканом и без него?",
+          "options": [
+            "Точку измерения и настройки",
+            "Только направление",
+            "Только длину записи"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какое условие изменилось в ролике?",
+      "body": "<p>По журналу за кадром 57 дБ микрофон стоял перед отверстием на расстоянии 50 см от динамика. При показании 69 дБ микрофон придвинули до 25 см.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Где уровень звука вырос, остался прежним или снизился?",
+      "body": "<p>На диаграмме итоговые уровни за один и тот же пятисекундный фрагмент. Кружок показывает результат без стакана, ромб — со стаканом. Числа приведены в журнале.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-5-3.svg\" alt=\"Схема к заданию «Где уровень звука вырос, остался прежним или снизился?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Направление</th><th scope=\"col\">Без стакана, дБ</th><th scope=\"col\">В стакане, дБ</th></tr></thead><tbody><tr><td>А</td><td>Перед отверстием</td><td>57</td><td>63</td></tr><tr><td>Б</td><td>Сбоку</td><td>56</td><td>56</td></tr><tr><td>В</td><td>Со стороны дна</td><td>55</td><td>51</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Рост уровня в А, дБ",
+          "explanation": "Вычти 57 из 63.",
+          "reviewLabel": "Рост уровня в А, дБ",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": "дБ"
+        },
+        {
+          "id": "s5q2",
+          "title": "Изменение уровня в Б, дБ",
+          "explanation": "Оба раза получили 56 дБ.",
+          "reviewLabel": "Изменение уровня в Б, дБ",
+          "mode": "short",
+          "answer": "0",
+          "accepted": [
+            "0"
+          ],
+          "match": "quantity",
+          "unit": "дБ"
+        },
+        {
+          "id": "s5q3",
+          "title": "На сколько децибел снизился уровень в В?",
+          "explanation": "Вычти 51 из 55.",
+          "reviewLabel": "На сколько децибел снизился уровень в В?",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как поставить микрофон для честного сравнения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-3-2.svg\" alt=\"Схема к заданию «Как поставить микрофон для честного сравнения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Доказывают ли два числа, что телефон стал громче?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-1-1.svg\" alt=\"Схема к заданию «Доказывают ли два числа, что телефон стал громче?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6–7"
+    },
+    {
+      "screen": 6,
+      "title": "Что можно сказать о звуке для слушателей с разных сторон?",
+      "body": "<p>Сопоставьте знак разности с положением каждой точки. Подпишите, где уровень вырос, где совпал и где снизился.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-5-3.svg\" alt=\"Схема к заданию «Где уровень звука вырос, остался прежним или снизился?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Направление</th><th scope=\"col\">Без стакана, дБ</th><th scope=\"col\">В стакане, дБ</th></tr></thead><tbody><tr><td>А</td><td>Перед отверстием</td><td>57</td><td>63</td></tr><tr><td>Б</td><td>Сбоку</td><td>56</td><td>56</td></tr><tr><td>В</td><td>Со стороны дна</td><td>55</td><td>51</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Где зарегистрирован рост?",
+          "explanation": "Рост есть только в А.",
+          "reviewLabel": "Где зарегистрирован рост?",
+          "options": [
+            "Сбоку",
+            "Перед отверстием",
+            "Со стороны дна"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как поставить микрофон для честного сравнения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-3-2.svg\" alt=\"Схема к заданию «Как поставить микрофон для честного сравнения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Доказывают ли два числа, что телефон стал громче?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-1-1.svg\" alt=\"Схема к заданию «Доказывают ли два числа, что телефон стал громче?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Какие части ответов выдерживают проверку?",
+      "body": "<p>Сначала сформулируйте свой вывод. Затем проверьте каждую фразу в двух ответах по записям. Можно объединить подтверждённые части или уточнить оба ответа.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-5-3.svg\" alt=\"Схема к заданию «Где уровень звука вырос, остался прежним или снизился?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Направление</th><th scope=\"col\">Без стакана, дБ</th><th scope=\"col\">В стакане, дБ</th></tr></thead><tbody><tr><td>А</td><td>Перед отверстием</td><td>57</td><td>63</td></tr><tr><td>Б</td><td>Сбоку</td><td>56</td><td>56</td></tr><tr><td>В</td><td>Со стороны дна</td><td>55</td><td>51</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какие ответы согласуются со своими точками?",
+          "explanation": "Уровень меняется по-разному в разных направлениях.",
+          "reviewLabel": "Какие ответы согласуются со своими точками?",
+          "options": [
+            "Только второй",
+            "Оба",
+            "Только первый"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ 1. «Для зрителя перед отверстием стакана уровень звука повысился на 6 дБ. Это видно в точке А на расстоянии 50 см. Такой вывод подходит для слушателя, который находится именно в этом месте.»</blockquote><blockquote>Ответ ИИ 2. «Для слушателей на тех же 50 см сбоку и со стороны дна результат различен. В Б уровень совпал, в В снизился на 4 дБ. Для этих двух мест увеличение уровня по журналу не подтверждается.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как поставить микрофон для честного сравнения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-3-2.svg\" alt=\"Схема к заданию «Как поставить микрофон для честного сравнения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Доказывают ли два числа, что телефон стал громче?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-1-1.svg\" alt=\"Схема к заданию «Доказывают ли два числа, что телефон стал громче?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Что покажет измерение между А и Б?",
+      "body": "<p>В архиве есть новая точка Г между направлением А и направлением Б, тоже в 50 см от динамика. При тех же настройках без стакана измерили 57 дБ, в стакане — 60 дБ.</p>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Рост уровня в Г, дБ",
+          "explanation": "Разность равна 60 − 57.",
+          "reviewLabel": "Рост уровня в Г, дБ",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "дБ"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Где уровень звука вырос, остался прежним или снизился?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-5-3.svg\" alt=\"Схема к заданию «Где уровень звука вырос, остался прежним или снизился?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Направление</th><th scope=\"col\">Без стакана, дБ</th><th scope=\"col\">В стакане, дБ</th></tr></thead><tbody><tr><td>А</td><td>Перед отверстием</td><td>57</td><td>63</td></tr><tr><td>Б</td><td>Сбоку</td><td>56</td><td>56</td></tr><tr><td>В</td><td>Со стороны дна</td><td>55</td><td>51</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Как поставить микрофон для честного сравнения?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-3-2.svg\" alt=\"Схема к заданию «Как поставить микрофон для честного сравнения?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Доказывают ли два числа, что телефон стал громче?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/23/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/23/fig-1-1.svg\" alt=\"Схема к заданию «Доказывают ли два числа, что телефон стал громче?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли доверять выводу по новому журналу?",
+      "body": "<p>В другом опыте телефон и стакан повернули немного влево. В таблице показаны расстояние до динамика и уровень одного и того же фрагмента. Остальные настройки одинаковы. ИИ написал «Со стаканом стало громче во всех точках».</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Точка</th><th scope=\"col\">Без стакана</th><th scope=\"col\">В стакане</th></tr></thead><tbody><tr><td>К</td><td>50 см, 58 дБ</td><td>25 см, 65 дБ</td></tr><tr><td>Л</td><td>50 см, 56 дБ</td><td>50 см, 53 дБ</td></tr><tr><td>М</td><td>50 см, 54 дБ</td><td>50 см, 58 дБ</td></tr></tbody></table></div><p>1. Какую пару исключите из сравнения? Назовите причину.</p><p>2. В остальных точках вычислите изменение уровня. Где он вырос и где снизился?</p><p>3. Исправьте фразу ИИ. Какое измерение запросите для К?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какую точку исключить из сравнения?",
+          "explanation": "Только в К изменили расстояние с 50 до 25 см.",
+          "reviewLabel": "Какую точку исключить из сравнения?",
+          "options": [
+            "К",
+            "Л",
+            "М"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q2",
+          "title": "На сколько децибел вырос уровень в М?",
+          "explanation": "Вычти 54 из 58.",
+          "reviewLabel": "На сколько децибел вырос уровень в М?",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Проверяя обещание “станет громче”, я сравню…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

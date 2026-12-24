@@ -1,0 +1,268 @@
+{
+  "grade": 7,
+  "lesson": 14,
+  "title": "Что лучше изменить в этой задаче: опору или количество груза за поездку?",
+  "theme": "Сравнение двух способов перевозки",
+  "summary": "Как довезти всё снаряжение?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_14_7_klass.docx",
+    "sha256": "1a374fec58a9b8d9961649c2108fc5d1690ca164d4273ccf93c7b4f368832faf",
+    "materials": {
+      "handout-1.pdf": "64c166713d3eae0e2641ab66c082067dd11b3ac471cde2d4da5bd1f9c319ef41",
+      "scenario.pdf": "07fba44809e8f97905babad7e5fd5e032214fe2de5ede04dfc1184ad51679b48",
+      "presentation.pdf": "5658f4aa82d1b032b794008717e9a3a1fa1a7e7ee1b846db93ca748c1a67ba79",
+      "handout-1.docx": "9db5f48cfef40ccf565ff6639eefe42b01f9db160da9a9f03bd59b88199c99d2",
+      "presentation.pptx": "d1a70612983cc59f95f318a9ffe55b54ec9009f830395b4eab08b373e17d778a",
+      "scenario.docx": "1a374fec58a9b8d9961649c2108fc5d1690ca164d4273ccf93c7b4f368832faf"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Как довезти всё снаряжение?",
+      "body": "<p>Нужно доставить то же снаряжение до школьной спортплощадки. Широкие колёса готовы к установке. Можно поставить их и увезти весь груз сразу или оставить узкие колёса и отвезти груз двумя равными партиями.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти всё снаряжение?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Какой способ проверю первым?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Как определить, что способ подходит",
+      "body": "<p>В симуляции допустим след глубиной до 3 см включительно в каждом гружёном рейсе. Среди подходящих способов выбираем тот, где меньше рейсов с грузом.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Допустим ли след ровно 3 см?",
+          "explanation": "По условию граничное значение входит в допустимый диапазон.",
+          "reviewLabel": "Допустим ли след ровно 3 см?",
+          "options": [
+            "Нет",
+            "Да"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что входит в полную силу давления",
+      "body": "<p>Пустая тележка весит 80 Н, всё снаряжение — 160 Н. В варианте Б вес одной партии равен 80 Н. Найдите силу давления за гружёный рейс для каждого варианта.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-3-2.svg\" alt=\"Схема к заданию «Что входит в полную силу давления». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Полная сила в одном рейсе Б, Н",
+          "explanation": "Сложи вес тележки и одной партии по 80 Н.",
+          "reviewLabel": "Полная сила в одном рейсе Б, Н",
+          "mode": "short",
+          "answer": "160",
+          "accepted": [
+            "160"
+          ],
+          "match": "quantity",
+          "unit": "Н"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какую площадь подставить",
+      "body": "<p>Для широких колёс суммарная площадь контакта 0,040 м², для узких 0,020 м². Площади в модели заданы для выбранных комплектов колёс и сохраняются при уменьшении груза. Составьте два выражения для давления.</p>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Площадь опоры за один рейс Б, м²",
+          "explanation": "В Б груз разделили на части, но узкие колёса остались прежними.",
+          "reviewLabel": "Площадь опоры за один рейс Б, м²",
+          "mode": "short",
+          "answer": "0,02",
+          "accepted": [
+            "0,02"
+          ],
+          "match": "quantity",
+          "unit": "м²"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Как сравнить давления",
+      "body": "<p>По таблице рассчитайте среднее давление для каждого варианта. В каждом расчёте используйте силу и площадь для одного гружёного рейса. Какое давление меньше?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Колёса</th><th scope=\"col\">Вес тележки, Н</th><th scope=\"col\">Вес груза за рейс, Н</th><th scope=\"col\">Площадь опоры, м²</th><th scope=\"col\">Рейсов с грузом</th></tr></thead><tbody><tr><td>А. Широкие</td><td>80</td><td>160</td><td>0,040</td><td>1</td></tr><tr><td>Б. Узкие</td><td>80</td><td>80</td><td>0,020</td><td>2</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Давление для А, Па",
+          "explanation": "Вес тележки и всего груза 240 Н. Делим на 0,040 м².",
+          "reviewLabel": "Давление для А, Па",
+          "mode": "short",
+          "answer": "6000",
+          "accepted": [
+            "6000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s5q2",
+          "title": "Давление для Б, Па",
+          "explanation": "Сила за один рейс равна 160 Н. Площадь узких колёс 0,020 м².",
+          "reviewLabel": "Давление для Б, Па",
+          "mode": "short",
+          "answer": "8000",
+          "accepted": [
+            "8000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что входит в полную силу давления</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-3-2.svg\" alt=\"Схема к заданию «Что входит в полную силу давления». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти всё снаряжение?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти всё снаряжение?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Подготовьте инженерное обоснование",
+      "body": "<p>Предложите способ сравнить два варианта перевозки. Назовите одно условие, которое проверите расчётом, и одно, которое проверите в симуляции. Составьте запрос к ИИ для любой из этих проверок.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Колёса</th><th scope=\"col\">Вес тележки, Н</th><th scope=\"col\">Вес груза за рейс, Н</th><th scope=\"col\">Площадь опоры, м²</th><th scope=\"col\">Рейсов с грузом</th></tr></thead><tbody><tr><td>А. Широкие</td><td>80</td><td>160</td><td>0,040</td><td>1</td></tr><tr><td>Б. Узкие</td><td>80</td><td>80</td><td>0,020</td><td>2</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "note6",
+          "mode": "write",
+          "title": "Какой вариант вы предлагаете? Обоснуйте расчётами.",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что входит в полную силу давления</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-3-2.svg\" alt=\"Схема к заданию «Что входит в полную силу давления». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти всё снаряжение?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти всё снаряжение?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Что делится пополам при двух рейсах",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Колёса</th><th scope=\"col\">Вес тележки, Н</th><th scope=\"col\">Вес груза за рейс, Н</th><th scope=\"col\">Площадь опоры, м²</th><th scope=\"col\">Рейсов с грузом</th></tr></thead><tbody><tr><td>А. Широкие</td><td>80</td><td>160</td><td>0,040</td><td>1</td></tr><tr><td>Б. Узкие</td><td>80</td><td>80</td><td>0,020</td><td>2</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой вес учли неверно?",
+          "explanation": "В каждом рейсе тележка весит 80 Н. Делится только груз.",
+          "reviewLabel": "Какой вес учли неверно?",
+          "options": [
+            "Тележки",
+            "Одной партии снаряжения"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «При двух рейсах сила в каждом равна 240 ÷ 2 = 120 Н. Тогда давление на узких колёсах 6 000 Па, как и на широких. Можно оставить узкие колёса и сделать два рейса».</blockquote>",
+      "reviewPrevious": [
+        "s5q1",
+        "s5q2"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Как сравнить давления</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Колёса</th><th scope=\"col\">Вес тележки, Н</th><th scope=\"col\">Вес груза за рейс, Н</th><th scope=\"col\">Площадь опоры, м²</th><th scope=\"col\">Рейсов с грузом</th></tr></thead><tbody><tr><td>А. Широкие</td><td>80</td><td>160</td><td>0,040</td><td>1</td></tr><tr><td>Б. Узкие</td><td>80</td><td>80</td><td>0,020</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что входит в полную силу давления</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-3-2.svg\" alt=\"Схема к заданию «Что входит в полную силу давления». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти всё снаряжение?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти всё снаряжение?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Какой способ выбрать для этого снега",
+      "body": "<p>В симуляции с полным грузом на узких колёсах след был глубиной 6 см. Сравните следы для А и Б с пределом 3 см включительно. Сколько гружёных рейсов нужно в каждом случае?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-8-3.svg\" alt=\"Схема к заданию «Какой способ выбрать для этого снега». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Какой вариант выбрать?",
+          "explanation": "Оба следа допустимы, но в А достаточно одного рейса.",
+          "reviewLabel": "Какой вариант выбрать?",
+          "options": [
+            "Б",
+            "А",
+            "Ни один"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Что делится пополам при двух рейсах</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Колёса</th><th scope=\"col\">Вес тележки, Н</th><th scope=\"col\">Вес груза за рейс, Н</th><th scope=\"col\">Площадь опоры, м²</th><th scope=\"col\">Рейсов с грузом</th></tr></thead><tbody><tr><td>А. Широкие</td><td>80</td><td>160</td><td>0,040</td><td>1</td></tr><tr><td>Б. Узкие</td><td>80</td><td>80</td><td>0,020</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Как сравнить давления</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Колёса</th><th scope=\"col\">Вес тележки, Н</th><th scope=\"col\">Вес груза за рейс, Н</th><th scope=\"col\">Площадь опоры, м²</th><th scope=\"col\">Рейсов с грузом</th></tr></thead><tbody><tr><td>А. Широкие</td><td>80</td><td>160</td><td>0,040</td><td>1</td></tr><tr><td>Б. Узкие</td><td>80</td><td>80</td><td>0,020</td><td>2</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что входит в полную силу давления</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-3-2.svg\" alt=\"Схема к заданию «Что входит в полную силу давления». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Как довезти всё снаряжение?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/14/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/14/fig-1-1.svg\" alt=\"Схема к заданию «Как довезти всё снаряжение?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Новая тележка и другой результат",
+      "body": "<p>Пустая тележка весит 60 Н, всё снаряжение — 120 Н. В варианте В везут всё сразу, в варианте Г — двумя партиями по 60 Н. Допускается след до 3 см включительно. Среди подходящих способов выбирают тот, который требует меньше рейсов с грузом.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Комплект</th><th scope=\"col\">Площадь опоры, м²</th><th scope=\"col\">След, см</th><th scope=\"col\">Рейсов с грузом</th></tr></thead><tbody><tr><td>В. Широкие</td><td>0,025</td><td>4</td><td>1</td></tr><tr><td>Г. Узкие</td><td>0,020</td><td>3</td><td>2</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Выбираю В. Он требует только одного рейса с грузом».</blockquote><p>1. Найдите силу и давление за рейс для В и Г.</p><p>2. Какой способ подходит по результатам симуляции?</p><p>3. Какое условие пропустил ИИ?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Давление для В, Па",
+          "explanation": "Раздели сумму 60 и 120 Н на площадь 0,025 м².",
+          "reviewLabel": "Давление для В, Па",
+          "mode": "short",
+          "answer": "7200",
+          "accepted": [
+            "7200"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s9q2",
+          "title": "Давление для Г, Па",
+          "explanation": "Полная сила за рейс равна 120 Н. Площадь опоры 0,020 м².",
+          "reviewLabel": "Давление для Г, Па",
+          "mode": "short",
+          "answer": "6000",
+          "accepted": [
+            "6000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s9q3",
+          "title": "Какой вариант удовлетворяет условию?",
+          "explanation": "В варианте В след 4 см. Г укладывается в предел в обоих рейсах.",
+          "reviewLabel": "Какой вариант удовлетворяет условию?",
+          "options": [
+            "Г",
+            "В",
+            "Оба"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Если я делю груз на два рейса, в каждом я учту…» или «Прежде чем выбирать по числу рейсов, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

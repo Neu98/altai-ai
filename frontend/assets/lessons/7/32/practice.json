@@ -1,0 +1,243 @@
+{
+  "grade": 7,
+  "lesson": 32,
+  "title": "Что изменится, если заменить покрытие участка дорожки?",
+  "theme": "Высота старта и влияние покрытия",
+  "summary": "Сработает ли прежняя настройка?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_32_7_klass.docx",
+    "sha256": "f169ff19ad3443ed10ad84c17b86aad19eb46a6dcca31c7ac46ba29ee5586833",
+    "materials": {
+      "handout-1.pdf": "d548554373a778294b9903523ebc92309b2bedf0a4d06dfa937ebe7c86e3f7a5",
+      "scenario.pdf": "57f64d5b16d89903d850319c79d5d327c449b1538f32c8a363922129c19e0f09",
+      "presentation.pdf": "a865ba900c42cf01509788cc4334ae2576d7d936bd242df7a1625ce725318b1f",
+      "handout-1.docx": "0882308d2bdccc1cadfc12bfa8a333173a7818bf343f984354c1936b7f60b47b",
+      "presentation.pptx": "981a2e526608901069e20b0d32ed068bc71f95a68295902cd9f154914bf06902",
+      "scenario.docx": "f169ff19ad3443ed10ad84c17b86aad19eb46a6dcca31c7ac46ba29ee5586833"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Сработает ли прежняя настройка?",
+      "body": "<p>На прошлом занятии выбрали старт с 16 см. На исходной вставке А шарик дошёл до флажка во всех трёх пробах. Теперь на том же участке дорожки лежит более мягкая вставка Б. Как проверить прежнюю настройку?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что проверить после замены вставки?",
+          "explanation": "Результаты для другой поверхности могут отличаться.",
+          "reviewLabel": "Что проверить после замены вставки?",
+          "options": [
+            "Три запуска с 16 см на Б",
+            "Только прежний журнал А"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Какие две серии можно сравнить?",
+      "body": "<p>Сначала проверяем только влияние покрытия. В обеих сериях берём один шарик, отпускаем его без толчка с 16 см, сохраняем положение флажка и форму дорожки.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что меняем в паре сравниваемых серий?",
+          "explanation": "Две перемены помешают выделить влияние покрытия.",
+          "reviewLabel": "Что меняем в паре сравниваемых серий?",
+          "options": [
+            "Вставку",
+            "Шарик и вставку",
+            "Высоту и вставку"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Где останавливался шарик?",
+      "body": "<p>Каждая точка на схеме — отдельная проба. Сравните положения остановки при старте с 16 см. Флажок стоит на отметке 70 см.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Сколько касаний на Б при старте с 16 см?",
+          "explanation": "Все три отметки на Б раньше 70 см.",
+          "reviewLabel": "Сколько касаний на Б при старте с 16 см?",
+          "mode": "short",
+          "answer": "0",
+          "accepted": [
+            "0"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Почему прежней высоты оказалось мало?",
+      "body": "<p>У одного шарика при одинаковой высоте старта одинаковая начальная потенциальная энергия. На более мягкой вставке может быть больше сопротивление качению. Часть механической энергии переходит во внутреннюю, в том числе при деформации покрытия.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какие новые высоты проверили?",
+      "body": "<p>Вставка Б остаётся. Высоту старта меняют. Сравните каждую пробу с отметкой 70 см и посчитайте успехи для каждой высоты.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>16</td><td>64</td><td>67</td><td>69</td></tr><tr><td>18</td><td>68</td><td>70</td><td>72</td></tr><tr><td>20</td><td>70</td><td>73</td><td>74</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Число касаний при старте с 18 см",
+          "explanation": "Одна остановка на 68 см не дотягивает до флажка.",
+          "reviewLabel": "Число касаний при старте с 18 см",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Где останавливался шарик?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Сработает ли прежняя настройка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Какую настройку выбрать для вставки Б?",
+      "body": "<p>Выберите наименьшую испытанную высоту, где все три пробы успешны. Назовите три числа, которые подтверждают выбор.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>16</td><td>64</td><td>67</td><td>69</td></tr><tr><td>18</td><td>68</td><td>70</td><td>72</td></tr><tr><td>20</td><td>70</td><td>73</td><td>74</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Минимальная подходящая высота на Б, см",
+          "explanation": "70, 73 и 74 см дают три касания.",
+          "reviewLabel": "Минимальная подходящая высота на Б, см",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": "см",
+          "picks": [
+            "16",
+            "18",
+            "20"
+          ],
+          "pickSuffix": " см"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Где останавливался шарик?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Сработает ли прежняя настройка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Можно ли перенести результат на вставку Б?",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вставка и старт, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th><th scope=\"col\">Успешные пробы</th></tr></thead><tbody><tr><td>А · 16</td><td>82</td><td>84</td><td>86</td><td>3 из 3</td></tr><tr><td>Б · 16</td><td>64</td><td>67</td><td>69</td><td>0 из 3</td></tr><tr><td>Б · 18</td><td>68</td><td>70</td><td>72</td><td>2 из 3</td></tr><tr><td>Б · 20</td><td>70</td><td>73</td><td>74</td><td>3 из 3</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что проверить, чтобы назвать эту высоту наименьшей из испытанных?",
+          "explanation": "Нужно исключить успех во всех трёх пробах при более низком старте на Б.",
+          "reviewLabel": "Что проверить, чтобы назвать эту высоту наименьшей из испытанных?",
+          "options": [
+            "Только пробы с 20 см",
+            "Только результаты на А",
+            "Результаты с меньших высот на Б"
+          ],
+          "answer": "2"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «На вставке Б при 20 см шарик трижды достиг флажка».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие новые высоты проверили?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>16</td><td>64</td><td>67</td><td>69</td></tr><tr><td>18</td><td>68</td><td>70</td><td>72</td></tr><tr><td>20</td><td>70</td><td>73</td><td>74</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Где останавливался шарик?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Сработает ли прежняя настройка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Как проверить настройку перед выставкой?",
+      "body": "<p>Запланируйте следующую серию на вставке Б. Выберите цель: проверить ещё не испытанную промежуточную высоту или подтвердить выставочную настройку. Назовите высоту и критерий принятия решения.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-8-3.svg\" alt=\"Схема к заданию «Как проверить настройку перед выставкой?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Цель, высота и критерий",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Можно ли перенести результат на вставку Б?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Вставка и старт, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th><th scope=\"col\">Успешные пробы</th></tr></thead><tbody><tr><td>А · 16</td><td>82</td><td>84</td><td>86</td><td>3 из 3</td></tr><tr><td>Б · 16</td><td>64</td><td>67</td><td>69</td><td>0 из 3</td></tr><tr><td>Б · 18</td><td>68</td><td>70</td><td>72</td><td>2 из 3</td></tr><tr><td>Б · 20</td><td>70</td><td>73</td><td>74</td><td>3 из 3</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие новые высоты проверили?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>16</td><td>64</td><td>67</td><td>69</td></tr><tr><td>18</td><td>68</td><td>70</td><td>72</td></tr><tr><td>20</td><td>70</td><td>73</td><td>74</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Где останавливался шарик?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-3-2.svg\" alt=\"Схема к заданию «Где останавливался шарик?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Сработает ли прежняя настройка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/32/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/32/fig-1-1.svg\" alt=\"Схема к заданию «Сработает ли прежняя настройка?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Что выбрать, если высота ограничена?",
+      "body": "<p>Испытали вставку В. Флажок по-прежнему на 70 см. Для выставки высота старта должна быть не больше 20 см и нужны три успешные пробы.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота, см</th><th scope=\"col\">Проба 1, см</th><th scope=\"col\">Проба 2, см</th><th scope=\"col\">Проба 3, см</th></tr></thead><tbody><tr><td>18</td><td>62</td><td>64</td><td>66</td></tr><tr><td>20</td><td>68</td><td>70</td><td>72</td></tr><tr><td>22</td><td>71</td><td>74</td><td>73</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Ставьте 22 см. Все три пробы достигают 70 см, поэтому экспонат готов».</blockquote><p>Задание. Решите, готов ли экспонат с новой вставкой. Обоснуйте решение данными журнала и предложите следующий опыт при прежних пределах. Проверьте, можно ли принять совет ИИ.</p><details class=\"case-reference\"><summary>После своего решения · Подсказка по запросу</summary><p>«Где в журнале сравнить высоту старта с пределом?»</p></details>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Число касаний на В при старте с 20 см",
+          "explanation": "Один из запусков закончился раньше отметки 70 см.",
+          "reviewLabel": "Число касаний на В при старте с 20 см",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q2",
+          "title": "Какая высота из журнала подходит выставке?",
+          "explanation": "Три успеха есть только при 22 см, что выше разрешённого предела.",
+          "reviewLabel": "Какая высота из журнала подходит выставке?",
+          "options": [
+            "20 см",
+            "18 см",
+            "22 см",
+            "Ни одна"
+          ],
+          "answer": "3"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «После замены покрытия я проверю…» или «Выбирая высоту по журналу, я учту…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

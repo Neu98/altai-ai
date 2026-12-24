@@ -1,0 +1,274 @@
+{
+  "grade": 7,
+  "lesson": 17,
+  "title": "Почему на верхнюю грядку вода поступает хуже?",
+  "theme": "Высота столба воды и давление",
+  "summary": "Почему вода идёт по-разному?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_17_7_klass.docx",
+    "sha256": "445ad4938a5f160233039a84c2fd6b57652a6cfe7faab8042a1d9e849db35d76",
+    "materials": {
+      "handout-1.pdf": "f0714ec732176ba6a1e9947e4329548d57bd91ce7cc0f35419626e46614fa1bf",
+      "scenario.pdf": "374797127110dfa1850f6e21c067b8e543aed004b03466722c174b10bccb6e3e",
+      "presentation.pdf": "9b076b3c1dd16ec9846cd85b8d6f4e7de5efe42b842e579800d20a67df70c30b",
+      "handout-1.docx": "fe77b583026170d2b620c67742257d7d21849ed8d1ff4bf14331ca9dd98314c6",
+      "presentation.pptx": "ca874cbe096190633836ff26c0626133416d4b8f80e9f1771174f6bf81680bf6",
+      "scenario.docx": "445ad4938a5f160233039a84c2fd6b57652a6cfe7faab8042a1d9e849db35d76"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему вода идёт по-разному?",
+      "body": "<p>Две грядки школьного участка поливают из одного бака. Краны одинаково открыты. За одинаковое время к нижней грядке поступает больше воды, чем к верхней. Какие высоты на схеме помогут объяснить разницу?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-1-1.svg\" alt=\"Схема к заданию «Почему вода идёт по-разному?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Моё предположение",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Откуда отсчитывать высоту столба",
+      "body": "<p>Все отметки измеряют от одного уровня. Поверхность воды находится на отметке 1,80 м, выход А — 0,30 м, выход Б — 1,20 м. Найдите вертикальное расстояние от поверхности воды до каждого выхода.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Высота столба над А, м",
+          "explanation": "От отметки воды 1,80 м отними высоту выхода А 0,30 м.",
+          "reviewLabel": "Высота столба над А, м",
+          "mode": "short",
+          "answer": "1,5",
+          "accepted": [
+            "1,5"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что считаем на схеме",
+      "body": "<p>На схеме есть ещё отметка дна бака — 0,60 м. Покажите, от какой точки до какой измеряем высоту для каждого крана. Почему на схеме получаются два разных расстояния?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-3-2.svg\" alt=\"Схема к заданию «Что считаем на схеме». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Какую отметку можно исключить из расчётов для обоих кранов?",
+          "explanation": "Высоту столба считают от нужного выхода до поверхности.",
+          "reviewLabel": "Какую отметку можно исключить из расчётов для обоих кранов?",
+          "options": [
+            "Дна бака",
+            "Выхода А",
+            "Поверхности воды"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как высота влияет на давление",
+      "body": "<p>Перед закрытым краном вода покоится. Избыточное давление, то есть давление сверх атмосферного, находим по формуле p = ρ × g × h. В расчётах берём плотность воды 1 000 кг/м³ и g ≈ 10 Н/кг. Где давление больше?</p>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Перед каким краном давление больше?",
+          "explanation": "Над нижним выходом А столб выше.",
+          "reviewLabel": "Перед каким краном давление больше?",
+          "options": [
+            "Б",
+            "А",
+            "Одинаково"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Два выхода и два расчёта",
+      "body": "<p>По таблице найдите высоту столба для каждого выхода. Затем рассчитайте давление сверх атмосферного перед каждым закрытым краном. Умножьте высоту в метрах на 10 000.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что обозначено на схеме</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>Поверхность воды</td><td>1,80</td></tr><tr><td>Выход А у нижней грядки</td><td>0,30</td></tr><tr><td>Выход Б у верхней грядки</td><td>1,20</td></tr><tr><td>Дно бака</td><td>0,60</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Избыточное давление у А, Па",
+          "explanation": "Умножь 10 000 на разность высот 1,80 и 0,30 м.",
+          "reviewLabel": "Избыточное давление у А, Па",
+          "mode": "short",
+          "answer": "15000",
+          "accepted": [
+            "15000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s5q2",
+          "title": "Избыточное давление у Б, Па",
+          "explanation": "Над Б высота столба 0,60 м. Умножь её на 10 000.",
+          "reviewLabel": "Избыточное давление у Б, Па",
+          "mode": "short",
+          "answer": "6000",
+          "accepted": [
+            "6000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что считаем на схеме</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-3-2.svg\" alt=\"Схема к заданию «Что считаем на схеме». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему вода идёт по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-1-1.svg\" alt=\"Схема к заданию «Почему вода идёт по-разному?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Укажите точку отсчёта в запросе",
+      "body": "<p>А. «Найди давление воды у дна бака по отметкам на схеме». Б. «Найди давление у выходов А и Б по разности между поверхностью и каждым выходом». Какое число ответит на вопрос о дне? Какие сравнят грядки?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что обозначено на схеме</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>Поверхность воды</td><td>1,80</td></tr><tr><td>Выход А у нижней грядки</td><td>0,30</td></tr><tr><td>Выход Б у верхней грядки</td><td>1,20</td></tr><tr><td>Дно бака</td><td>0,60</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой запрос относится к поливу обеих грядок?",
+          "explanation": "Нужны отметки выходов, а в запросе А рассматривают дно.",
+          "reviewLabel": "Какой запрос относится к поливу обеих грядок?",
+          "options": [
+            "А",
+            "Б"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что считаем на схеме</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-3-2.svg\" alt=\"Схема к заданию «Что считаем на схеме». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему вода идёт по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-1-1.svg\" alt=\"Схема к заданию «Почему вода идёт по-разному?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Что показывает высота до дна",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что обозначено на схеме</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>Поверхность воды</td><td>1,80</td></tr><tr><td>Выход А у нижней грядки</td><td>0,30</td></tr><tr><td>Выход Б у верхней грядки</td><td>1,20</td></tr><tr><td>Дно бака</td><td>0,60</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какая высота определяет давление у Б, м?",
+          "explanation": "Уровень воды 1,80 м, отметка выхода Б равна 1,20 м.",
+          "reviewLabel": "Какая высота определяет давление у Б, м?",
+          "mode": "short",
+          "answer": "0,6",
+          "accepted": [
+            "0,6"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «Высота столба у выхода А равна 1,50 м, у Б — 0,60 м. При принятом в модели значении ρg = 10 000 Н/м³ давления равны 15 000 и 6 000 Па соответственно».</blockquote>",
+      "reviewPrevious": [
+        "s5q1",
+        "s5q2"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Два выхода и два расчёта</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что обозначено на схеме</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>Поверхность воды</td><td>1,80</td></tr><tr><td>Выход А у нижней грядки</td><td>0,30</td></tr><tr><td>Выход Б у верхней грядки</td><td>1,20</td></tr><tr><td>Дно бака</td><td>0,60</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что считаем на схеме</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-3-2.svg\" alt=\"Схема к заданию «Что считаем на схеме». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему вода идёт по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-1-1.svg\" alt=\"Схема к заданию «Почему вода идёт по-разному?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что изменилось у верхнего выхода",
+      "body": "<p>Поверхность воды опустилась до отметки 1,20 м. Выходы остались на прежних отметках. Найдите высоту столба над каждым выходом. Где сохранится подача самотёком?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-8-3.svg\" alt=\"Схема к заданию «Что изменилось у верхнего выхода». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Где остаётся перепад для подачи самотёком?",
+          "explanation": "У Б уровень воды совпал с отметкой выхода, у А осталось 0,90 м.",
+          "reviewLabel": "Где остаётся перепад для подачи самотёком?",
+          "options": [
+            "Только у А",
+            "У обоих",
+            "Только у Б"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Что показывает высота до дна</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что обозначено на схеме</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>Поверхность воды</td><td>1,80</td></tr><tr><td>Выход А у нижней грядки</td><td>0,30</td></tr><tr><td>Выход Б у верхней грядки</td><td>1,20</td></tr><tr><td>Дно бака</td><td>0,60</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Два выхода и два расчёта</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Что обозначено на схеме</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>Поверхность воды</td><td>1,80</td></tr><tr><td>Выход А у нижней грядки</td><td>0,30</td></tr><tr><td>Выход Б у верхней грядки</td><td>1,20</td></tr><tr><td>Дно бака</td><td>0,60</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что считаем на схеме</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-3-2.svg\" alt=\"Схема к заданию «Что считаем на схеме». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему вода идёт по-разному?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/17/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/17/fig-1-1.svg\" alt=\"Схема к заданию «Почему вода идёт по-разному?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Другой бак и другие отметки",
+      "body": "<p>В другой учебной схеме поверхность воды на отметке 2,00 м. Выходы указаны в таблице. Чтобы получить давление в паскалях перед закрытым краном, умножьте высоту столба в метрах на 10 000.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Выход</th><th scope=\"col\">Отметка, м</th></tr></thead><tbody><tr><td>А. Нижний</td><td>0,60</td></tr><tr><td>Б. Верхний</td><td>1,70</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Отметка Б — 1,70 м. Значит, высота столба воды 1,70 м и давление перед краном 17 000 Па».</blockquote><p>1. Какова высота столба воды для А и Б?</p><p>2. Каково давление сверх атмосферного перед каждым закрытым краном?</p><p>3. Какую величину ИИ использовал вместо высоты столба?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Избыточное давление у А, Па",
+          "explanation": "Над выходом А столб высотой 2,00 − 0,60 м.",
+          "reviewLabel": "Избыточное давление у А, Па",
+          "mode": "short",
+          "answer": "14000",
+          "accepted": [
+            "14000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s9q2",
+          "title": "Высота столба над Б, м",
+          "explanation": "Отметка выхода отсчитана от общего уровня. Вычти её из отметки воды 2,00 м.",
+          "reviewLabel": "Высота столба над Б, м",
+          "mode": "short",
+          "answer": "0,3",
+          "accepted": [
+            "0,3"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s9q3",
+          "title": "Избыточное давление у Б, Па",
+          "explanation": "Высота столба над Б равна 0,30 м. Умножь её на 10 000.",
+          "reviewLabel": "Избыточное давление у Б, Па",
+          "mode": "short",
+          "answer": "3000",
+          "accepted": [
+            "3000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы найти высоту столба воды, я сверю…» или «Если вода опустится до уровня верхнего выхода, то…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

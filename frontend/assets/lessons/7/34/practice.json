@@ -1,0 +1,255 @@
+{
+  "grade": 7,
+  "lesson": 34,
+  "title": "Как проверить новое обещание самостоятельно?",
+  "theme": "Независимая проверка по журналу измерений",
+  "summary": "Какое обещание проверяет редакция?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_34_7_klass.docx",
+    "sha256": "87ec021eb26556becb1fe3f02c8ee7e38b63959da881b92dca9e13256fc4166b",
+    "materials": {
+      "handout-1.pdf": "f51a37d750263ba7695b973897406aa4f6a148d6a067f7bc1384ca49fa6e7d70",
+      "scenario.pdf": "40c9c90d8277e8223213fbbfff871ebb2d3cf6e9c1a1b63646c7ec54010b60fe",
+      "presentation.pdf": "090c60b0a10f9331190799913c2706ada6d86bb1137adde911444be552931759",
+      "handout-1.docx": "6995486d57c5d4fede74a35585456f138abf92ea357e4d97c2f023ad2765e144",
+      "presentation.pptx": "35a55be7eb1bc8e9f9aa6813e03471eab330f565ef63f0a75b68b54133a131f4",
+      "scenario.docx": "87ec021eb26556becb1fe3f02c8ee7e38b63959da881b92dca9e13256fc4166b"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Какое обещание проверяет редакция?",
+      "body": "<p>Для выставки выбирают тележку, которая перевозит коробки с экспонатами. В объявлении сказано «На любом покрытии тележка М останавливается на более коротком пути, чем Н». Редакция хочет понять, что подтверждают испытания.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Какую величину сравнивает реклама?",
+          "explanation": "Сравнивают путь после начала торможения.",
+          "reviewLabel": "Какую величину сравнивает реклама?",
+          "options": [
+            "Общий путь от старта",
+            "Тормозной путь",
+            "Время разгона"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что должно быть одинаковым?",
+      "body": "<p>В одной паре заездов сравнивают М и Н на одном покрытии. У обеих тележек одинаковая масса груза. Проверяйте скорость в начале торможения и способ отсчёта пути.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что меняется внутри пары сравнимых заездов?",
+          "explanation": "Остальные условия сохраняют одинаковыми.",
+          "reviewLabel": "Что меняется внутри пары сравнимых заездов?",
+          "options": [
+            "Масса груза",
+            "Скорость в начале торможения",
+            "Модель тележки"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "От какой отметки отсчитывают путь?",
+      "body": "<p>Найдите на схеме две отметки для измерения тормозного пути. Промежуток между ними показывает, сколько тележка проехала после начала торможения.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Тормозной путь по схеме, см",
+          "explanation": "Отсчёт начинается с торможения и заканчивается полной остановкой.",
+          "reviewLabel": "Тормозной путь по схеме, см",
+          "mode": "short",
+          "answer": "35",
+          "accepted": [
+            "35"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как распознать контрпример?",
+      "body": "<p>Контрпример к обещанию о меньшем пути — сопоставимый заезд, в котором М проходит при торможении столько же, сколько Н, или больше.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какие записи годятся для вывода?",
+      "body": "<p>Сверьте начальные скорости. В сопоставимых строках сравните тормозные пути. Найдите контрпример к обещанию про М.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Покрытие</th><th scope=\"col\">М · скорость, м/с</th><th scope=\"col\">М · путь, см</th><th scope=\"col\">Н · скорость, м/с</th><th scope=\"col\">Н · путь, см</th></tr></thead><tbody><tr><td>Линолеум</td><td>1,0</td><td>32</td><td>1,0</td><td>44</td></tr><tr><td>Резиновое покрытие</td><td>1,0</td><td>38</td><td>1,0</td><td>30</td></tr><tr><td>Плитка</td><td>1,0</td><td>40</td><td>0,8</td><td>34</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Контрпример в журнале",
+          "explanation": "На резине при одинаковой скорости путь М длиннее, 38 см против 30 см.",
+          "reviewLabel": "Контрпример в журнале",
+          "options": [
+            "Линолеум",
+            "Плитка",
+            "Резиновое покрытие"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. От какой отметки отсчитывают путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какое обещание проверяет редакция?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Какого опыта не хватает?",
+      "body": "<p>Предложите способ сравнить тележки на плитке. Запишите, что надо сохранить, что выровнять и что измерить.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Покрытие</th><th scope=\"col\">М · скорость, м/с</th><th scope=\"col\">М · путь, см</th><th scope=\"col\">Н · скорость, м/с</th><th scope=\"col\">Н · путь, см</th></tr></thead><tbody><tr><td>Линолеум</td><td>1,0</td><td>32</td><td>1,0</td><td>44</td></tr><tr><td>Резиновое покрытие</td><td>1,0</td><td>38</td><td>1,0</td><td>30</td></tr><tr><td>Плитка</td><td>1,0</td><td>40</td><td>0,8</td><td>34</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Что выровнять при новом заезде на плитке?",
+          "explanation": "При разных скоростях сравнение не показывает влияние модели.",
+          "reviewLabel": "Что выровнять при новом заезде на плитке?",
+          "options": [
+            "Модели тележек",
+            "Начальную скорость",
+            "Тормозной путь"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. От какой отметки отсчитывают путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какое обещание проверяет редакция?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какую часть работы поручить ИИ?",
+      "body": "<p>После своего решения выберите способ работы. Если используете ответ ИИ, найдите для его вывода числа и условия в журнале.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Выбор</th><th scope=\"col\">Запрос или действие</th></tr></thead><tbody><tr><td>1. Попросить сверить данные</td><td>«По журналу назови сопоставимые покрытия, скорости и пути. Какой замер нужен на плитке?»</td></tr><tr><td>2. Попросить отредактировать</td><td>«Сократи фразу. Сохрани покрытия, скорость 1,0 м/с и все четыре длины пути».</td></tr><tr><td>3. Сверить самостоятельно</td><td>Проверить скорости и пути по журналу. Записать фразу для читателя.</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "На сколько сантиметров путь М короче на линолеуме?",
+          "explanation": "На линолеуме из 44 см вычти 32 см.",
+          "reviewLabel": "На сколько сантиметров путь М короче на линолеуме?",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "revealContent": "<blockquote>Текст для запроса 2. «При 1,0 м/с на линолеуме М прошла 32 см, Н — 44 см. На резиновом покрытии М прошла 38 см, Н — 30 см».</blockquote><blockquote>Ответ ИИ 1. «Сравнивать М и Н можно на линолеуме и на резиновом покрытии при 1,0 м/с. Пути М и Н — 32 и 44 см на линолеуме, 38 и 30 см на резине. На плитке нужен замер Н при 1,0 м/с».</blockquote><blockquote>Ответ ИИ 2. «М лучше тормозит на гладком полу, Н — на мягком».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие записи годятся для вывода?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Покрытие</th><th scope=\"col\">М · скорость, м/с</th><th scope=\"col\">М · путь, см</th><th scope=\"col\">Н · скорость, м/с</th><th scope=\"col\">Н · путь, см</th></tr></thead><tbody><tr><td>Линолеум</td><td>1,0</td><td>32</td><td>1,0</td><td>44</td></tr><tr><td>Резиновое покрытие</td><td>1,0</td><td>38</td><td>1,0</td><td>30</td></tr><tr><td>Плитка</td><td>1,0</td><td>40</td><td>0,8</td><td>34</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. От какой отметки отсчитывают путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какое обещание проверяет редакция?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Какие проверки мы уже умеем делать?",
+      "body": "<p>Выберите одну задачу курса. Назовите, какие данные помогли принять решение и что вы проверили бы сами.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-8-3.svg\" alt=\"Схема к заданию «Какие проверки мы уже умеем делать?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Пример и моя проверка",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Какую часть работы поручить ИИ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Выбор</th><th scope=\"col\">Запрос или действие</th></tr></thead><tbody><tr><td>1. Попросить сверить данные</td><td>«По журналу назови сопоставимые покрытия, скорости и пути. Какой замер нужен на плитке?»</td></tr><tr><td>2. Попросить отредактировать</td><td>«Сократи фразу. Сохрани покрытия, скорость 1,0 м/с и все четыре длины пути».</td></tr><tr><td>3. Сверить самостоятельно</td><td>Проверить скорости и пути по журналу. Записать фразу для читателя.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие записи годятся для вывода?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Покрытие</th><th scope=\"col\">М · скорость, м/с</th><th scope=\"col\">М · путь, см</th><th scope=\"col\">Н · скорость, м/с</th><th scope=\"col\">Н · путь, см</th></tr></thead><tbody><tr><td>Линолеум</td><td>1,0</td><td>32</td><td>1,0</td><td>44</td></tr><tr><td>Резиновое покрытие</td><td>1,0</td><td>38</td><td>1,0</td><td>30</td></tr><tr><td>Плитка</td><td>1,0</td><td>40</td><td>0,8</td><td>34</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. От какой отметки отсчитывают путь?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-3-2.svg\" alt=\"Схема к заданию «От какой отметки отсчитывают путь?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какое обещание проверяет редакция?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/34/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/34/fig-1-1.svg\" alt=\"Схема к заданию «Какое обещание проверяет редакция?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Действительно ли новый насос экономит энергию?",
+      "body": "<p>Поставщик обещает, что новый насос экономит энергию при любой высоте. Школьная теплица дала редакции журнал подъёма воды с одного уровня. Составьте свой план проверки и напишите два предложения для читателя с доказательствами.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Высота, м</th><th scope=\"col\">Новый · вода, л</th><th scope=\"col\">Новый · энергия, Дж</th><th scope=\"col\">Обычный · вода, л</th><th scope=\"col\">Обычный · энергия, Дж</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>60</td><td>2</td><td>80</td></tr><tr><td>2</td><td>2</td><td>120</td><td>2</td><td>100</td></tr><tr><td>3</td><td>2</td><td>150</td><td>1</td><td>90</td></tr></tbody></table></div><details class=\"case-reference\"><summary>После своего решения · Возможная помощь ИИ</summary><p>После личного плана можно открыть фразу для сверки. «На 1 м новый насос потратил 60 Дж, обычный — 80 Дж. Значит, новый насос экономит энергию при любой высоте».</p></details><p>Нужна ли вам помощь ИИ? Назовите задачу для помощника и способ проверки ответа или опишите, как проверите вывод сами.</p><details class=\"case-reference\"><summary>После своего решения · Подсказка по запросу</summary><p>«Какие условия важно проверить, прежде чем сравнивать два значения энергии?»</p></details><details class=\"case-reference\"><summary>После своего решения · Дополнительный вопрос после личного ответа</summary><p>«Какой опыт вы запросите перед выводом для высоты 3 м?»</p></details>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Экономия нового насоса при 2 л и 1 м, Дж",
+          "explanation": "Обычный затратил 80 Дж, новый — 60 Дж.",
+          "reviewLabel": "Экономия нового насоса при 2 л и 1 м, Дж",
+          "mode": "short",
+          "answer": "20",
+          "accepted": [
+            "20"
+          ],
+          "match": "quantity",
+          "unit": "Дж"
+        },
+        {
+          "id": "s9q2",
+          "title": "На какой высоте обещание опровергается, м?",
+          "explanation": "При 2 л новый насос израсходовал 120 Дж, обычный — 100 Дж.",
+          "reviewLabel": "На какой высоте обещание опровергается, м?",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": "м",
+          "picks": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pickSuffix": " м"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что нужно для сравнения на 3 м?",
+          "explanation": "Подъём разных объёмов воды означает разную работу.",
+          "reviewLabel": "Что нужно для сравнения на 3 м?",
+          "options": [
+            "Одинаковый объём воды",
+            "Разные высоты подъёма",
+            "Только расход нового насоса"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Итоги курса",
+      "body": "<p>Закончите фразу «Прежде чем доверять обещанию о технике, я…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

@@ -5,6 +5,56 @@ const params = new URLSearchParams(location.search);
 const number = Number(params.get('lesson'));
 const grade = Number(params.get('grade') || 5);
 const isGrade5 = grade === 5;
+if (Number.isInteger(grade) && Number.isInteger(number)) {
+  document.title = grade + " класс · Занятие " + number + " · Практикум";
+}
+function enableZoom() {
+  if (!window.HTMLDialogElement) return;
+  for (const img of root.querySelectorAll(".practice-content img")) {
+    const original = img.closest("a");
+    if (original && original.href === img.src && original.childElementCount === 1) original.replaceWith(img);
+    if (img.closest("a,button,label,[role=button]")) continue;
+    img.setAttribute("role","button");
+    img.tabIndex = 0;
+    img.title = "Увеличить изображение";
+    img.setAttribute("aria-label", "Увеличить изображение. " + img.alt);
+    img.onkeydown = e => {
+      if(e.key==="Enter" || e.key===" ") { e.preventDefault(); img.click(); }
+    };
+    img.onclick = () => {
+      const dialog = document.createElement("dialog");
+      dialog.className = "picture-view";
+      dialog.setAttribute("aria-label", "Просмотр изображения");
+      dialog.innerHTML = `<header><button aria-label="Уменьшить">−</button><output></output><button aria-label="Увеличить">+</button><button autofocus>Закрыть</button></header><div><img></div>`;
+      const picture = dialog.querySelector("img");
+      picture.alt = img.alt;
+      picture.src = img.currentSrc || img.src;
+      const area = picture.parentElement;
+      const [minus,plus,close] = dialog.querySelectorAll("button");
+      let scale = 1;
+      function resize(value) {
+        const x = (area.scrollLeft+area.clientWidth/2)/scale;
+        const y = (area.scrollTop+area.clientHeight/2)/scale;
+        scale = Math.min(5,Math.max(1,value));
+        picture.style.width = scale*100+"%";
+        minus.disabled = scale===1;
+        plus.disabled = scale===5;
+        dialog.querySelector("output").textContent = scale*100+"%";
+        area.scrollLeft=x*scale-area.clientWidth/2;
+        area.scrollTop=y*scale-area.clientHeight/2;
+      }
+      minus.onclick = () => resize(scale-.5);
+      plus.onclick = () => resize(scale+.5);
+      close.onclick = () => dialog.close();
+      dialog.onclick = e => { if(e.target===dialog) dialog.close(); };
+      dialog.onclose = () => { dialog.remove(); img.focus({preventScroll:true}); };
+      document.body.append(dialog);
+      dialog.showModal();
+      resize(innerWidth<680 ? 2 : 1);
+      area.scrollLeft=area.scrollTop=0;
+    };
+  }
+}
 const escapeText = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 }[char]));
@@ -13,7 +63,7 @@ async function start() {
   if (![5, 6, 7, 8].includes(grade) || !Number.isInteger(number) || number < 1 || number > (grade >= 7 ? 34 : 17)) throw new Error('Урок не найден.');
   document.querySelector('#lesson-link').href = `index.html#lesson-${grade}-${number}`;
   const base = `assets/lessons/${grade}/${String(number).padStart(2, '0')}/`;
-  const response = await fetch(base + 'practice.json?v=practice-picks-1');
+  const response = await fetch(base + 'practice.json?v=review-3');
   if (!response.ok) throw new Error('Не удалось загрузить задания. Обнови страницу.');
   const course = await response.json();
   if (course.lesson !== number || (course.grade || 5) !== grade) throw new Error('Материалы относятся к другому занятию. Обнови страницу.');
@@ -160,7 +210,7 @@ async function start() {
 
   function resultsHtml() {
     return activeSteps().map(stage => {
-      const choices = stage.questions.filter(q => isAnsweredQuestion(q) && (!q.optional || recorded(q.id).trim()));
+      const choices = stage.questions.filter(q => isAnsweredQuestion(q) && recorded(q.id).trim() && (!q.optional || recorded(q.id).trim()));
       if (!choices.length) return '';
       const checked = choices.filter(question => expectedAnswer(question) !== null);
       const correct = checked.filter(question => isCorrect(question, recorded(question.id), expectedAnswer(question))).length;
@@ -223,6 +273,110 @@ async function start() {
     return '';
   }
 
+  function criteria(step, i) {
+    const title = step.questions.filter(q => q.mode === 'write').map(q => q.title).join(' ').toLowerCase();
+    if (step.questions.some(q=>q.id==='noteFinal')) return ['Своими словами объясняю главную мысль','Есть пример из урока','Говорю, как проверить результат'];
+    if (grade === 7 && number === 1) {
+      const byStep = {
+        0:['Указаны линии для сравнения','Я знаю, какую часть корпуса отслеживать','Объясняю, как сравню отставание'],
+        3:['Описаны оба кадра','Я учитываю промежуток между кадрами','Объясняю, можно ли установить порядок'],
+        5:['Назван объект проверки','Указана контрольная линия','Я сверю найденный кадр с предыдущим'],
+        8:['Есть ответ на вопрос помощника','Есть наблюдения по кадрам 14 и 17','Объясняю, зачем нужны пропущенные кадры']
+      };
+      if (byStep[i]) return byStep[i];
+    }
+    if (step.revealContent) return ['Есть мой вывод','Привожу данные для сравнения с ИИ','Объясняю, что принимаю или исправляю'];
+    if (/запрос|вопрос.*автор/.test(title)) return ['Ясно, что нужно узнать','Есть конкретные условия','Понятно, как проверить ответ'];
+    if (/предполож|версии|версия|прогноз/.test(title)) return ['Есть моя версия','Объясняю, почему так думаю','Предлагаю способ проверки'];
+    if (/подпис|фраз|текст|для чата/.test(title)) return ['Основная мысль понятна','Есть факт из задания','Отделяю факт от предположения'];
+    if (/измер|провер|сравн|взвешив|мой первый шаг|данные нужны|что.*узнать|условия|как проверю/.test(title))
+      return ['Назван объект проверки','Я указал, какие нужны данные','Понятно, что я сделаю с ними'];
+    if (/изменил|что видно|признак|наблюда|показало|произошло/.test(title)) return ['Названо наблюдение','Есть конкретный признак или число','Я отделяю увиденное от догадки'];
+    if (/итог|замечание|науч|улучш|правк/.test(title)) return ['Есть конкретный пример','Объясняю свой выбор','Есть следующий шаг'];
+    return ['Есть ответ на вопрос','Привожу пример или данные из задания','Объясняю, как они связаны с ответом'];
+  }
+
+  function reviewPanel(steps, final) {
+    const items = [];
+    let total = 0, right = 0;
+    steps.forEach((s,i) => {
+      const r = state.records[i];
+      if (!r) return;
+      const notes = [];
+      const draft = state.conclusions?.[i]?.trim();
+      if (draft && s.revealContent) notes.push(['До сверки с ИИ',draft]);
+      for (const q of s.questions) {
+        const value = r.answers[q.id];
+        if (!isAnsweredQuestion(q) || !value?.trim() || value === 'Устное обсуждение') continue;
+        if (q.mode === 'write') notes.push([q.title || 'Моя запись',value]);
+        if (!final && (s.diagnostic || s.deferFeedback || q.answerCountOf || q.answer === 'dynamic')) continue;
+        const key = expectedAnswer(q);
+        if (key == null || isMissing(q,value)) continue;
+        total++;
+        if (isCorrect(q,value,key)) right++;
+      }
+      if (notes.length) items.push({i,notes,points:criteria(s,i),s});
+    });
+    const panel = document.createElement('section');
+    panel.className = 'review-score';
+    panel.innerHTML = '<div role="status"></div><details><summary>Как считается результат?</summary><p>За каждый верный ответ с ключом даётся один балл. За самопроверку этапа — по трети балла за каждый отмеченный пункт. Делим набранные баллы на возможные и округляем до целого процента. Учитываем последние ответы. Отложенные проверки добавим в конце.</p><p>Пропущенные самопроверки не учитываем. Смысл текста программа не оценивает. Это твоя оценка своей работы.</p></details>';
+    const heading = root.querySelector('h1');
+    heading.insertAdjacentElement('afterend',panel);
+    function refresh() {
+      let count=0, ticks=0;
+      for (const {i} of items) {
+        const marks=state.reviews?.[i]?.marks;
+        if (marks) { count++; ticks+=marks.length; }
+      }
+      const percent = total+count ? Math.round((3*right+ticks)*100/(3*(total+count)))+'%' : '—';
+      panel.firstElementChild.innerHTML = '<strong>Результат практикума · '+percent+'</strong><span>По ключу · '+right+' из '+total+'</span><span>Самопроверка · '+ticks+' из '+3*count+' пунктов</span>';
+      panel.dataset.result = percent;
+      panel.hidden = !total && !items.length;
+      if (!count) panel.firstElementChild.lastElementChild.textContent = items.length ? 'Самопроверка пока не пройдена' : '';
+      if (!total) panel.firstElementChild.children[1].textContent = 'Пока нет ответов с ключом';
+    }
+    refresh();
+    const target = final ? root.querySelector('.practice-actions') : root.querySelector('#next').parentElement;
+    if (final) {
+      const print = document.createElement('button');
+      print.type='button'; print.className='secondary'; print.textContent='Распечатать лист исследователя';
+      print.onclick=()=>window.print(); target.prepend(print);
+      if (items.length) target.insertAdjacentHTML('beforebegin','<h2>Мои выводы и самопроверка</h2>');
+    }
+    for (const {i,notes,points,s} of items) {
+      if (!final && (i!==state.index || s.deferFeedback)) continue;
+      state.reviews ||= {};
+      const entry=state.reviews[i] ||= {};
+      const box=document.createElement('section');
+      box.className='review-box';
+      box.innerHTML='<h3>'+ (final ? 'Этап '+(i+1)+' · '+escapeText(s.title) : 'Сверь свою мысль')+'</h3>'+
+        notes.map(([label,value])=>'<p><b>'+escapeText(label)+'</b><br>'+escapeText(value)+'</p>').join('')+
+        '<p>Отметь только то, что есть в твоём ответе. Можно дополнить его и изменить отметки.</p>'+
+        '<div class="theses">'+points.concat('Пока ничего').map(t=>'<button type="button" aria-pressed="false">'+escapeText(t)+'</button>').join('')+'</div>'+
+        '<p role="status"></p><label>Мой уточнённый ответ (по желанию)<textarea maxlength="1200" rows="2" class="written-answer"></textarea></label><p class="revision-print"></p>';
+      target.before(box);
+      const buttons=[...box.querySelectorAll('button')], text=box.querySelector('textarea');
+      function show() {
+        const m=entry.marks;
+        buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===3 ? m?.length===0 : !!m?.includes(j))));
+        const missing=points.find((_,j)=>!m?.includes(j));
+        box.querySelector('[role=status]').textContent = !m ? 'Можно пропустить без потери баллов.' :
+          'Отмечено '+m.length+' из 3. '+(missing ? 'Проверь, подходит ли ещё один пункт. «'+missing+'»' : 'Найди в своём ответе подтверждение каждого пункта.');
+        if(m && !final) box.querySelector('[role=status]').textContent+=' Общий результат · '+panel.dataset.result;
+      }
+      buttons.forEach((b,j)=>b.onclick=()=>{
+        const m=entry.marks || [];
+        entry.marks=j===3 ? (entry.marks?.length===0 ? undefined : []) :
+          m.includes(j) ? (m.length===1 ? undefined : m.filter(k=>k!==j)) : [...m,j];
+        persist();refresh();show();
+      });
+      text.value=entry.text || '';
+      const copy=()=>box.lastElementChild.textContent=text.value.trim() ? 'После уточнения — '+text.value : '';
+      text.oninput=()=>{entry.text=text.value;copy();persist();};
+      show();copy();
+    }
+  }
+
   function render() {
     clearInterval(timerInterval);
     const steps = activeSteps();
@@ -230,7 +384,7 @@ async function start() {
     root.innerHTML = `<p class="kicker">${grade} класс · урок ${number}</p>
       <div class="practice-top"><strong>Исследовательский практикум</strong>
       ${step ? '<button class="secondary" id="restart" type="button">Начать заново</button>' : ''}</div>
-      <p class="practice-status">${storageAvailable ? 'Ответы сохраняются в этом браузере на компьютере.' : 'Браузер не разрешает сохранение. Не закрывай страницу до завершения работы.'}</p>`;
+      <p class="practice-status">${storageAvailable ? 'Ответы сохраняются в этом браузере на устройстве.' : 'Браузер не разрешает сохранение. Не закрывай страницу до завершения работы.'}</p>`;
     if (!step) {
       root.innerHTML += `<section class="panel practice-content"><h1 tabindex="-1">Мои результаты</h1>
         <p>Посмотри, что получилось и к каким вопросам стоит вернуться.</p>
@@ -386,7 +540,7 @@ async function start() {
         }
         state.records[state.index] = { answers, savedAt: new Date().toISOString() };
         if (step.reviewPrevious) state.records[state.index].keyOpenedAt = new Date().toISOString();
-        if (step.questions.every(q => !isAnsweredQuestion(q) || q.optional)) state.index++;
+        if (step.questions.every(q => !isAnsweredQuestion(q) || q.optional) && !state.conclusions?.[state.index]?.trim() && !step.questions.some(q=>q.mode==="write" && answers[q.id]?.trim())) state.index++;
         persist();
         render();
       });
@@ -423,6 +577,7 @@ async function start() {
           state.firstAnswers ||= {};
           for (const [id, value] of Object.entries(record.answers)) state.firstAnswers[id] ??= value;
           state.drafts[state.index] = {...record.answers};
+          if (state.reviews) delete state.reviews[state.index];
           state.records.splice(state.index, 1);
           persist(); render();
           root.querySelector('#answers input, #answers textarea')?.focus();
@@ -465,6 +620,8 @@ async function start() {
       if (dialog.returnValue === 'restart') restart();
       else restartButton.focus();
     });
+    reviewPanel(steps,!step);
+    enableZoom();
     root.querySelector('h1').focus();
   }
   window.addEventListener('pagehide', persist);

@@ -1,0 +1,258 @@
+{
+  "grade": 7,
+  "lesson": 6,
+  "title": "Как узнать, прогнётся ли полка?",
+  "theme": "Нагрузка, расстояние между опорами и прогиб",
+  "summary": "Для тележки рассматривают три полки одного размера.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_06_7_klass.docx",
+    "sha256": "35465909f11350491bba81c2cd686d59badd413bbdc98564bbd6ba6a11816bb6",
+    "materials": {
+      "handout-1.pdf": "887a35fa82edfe01f862d862ea820e2aa237d71d97d51daeb8f095beef2eb6e3",
+      "scenario.pdf": "289f7294d318e7ae325aa47ebea6a6570f8e8ac2dd787ec7935a1cc99037ff58",
+      "presentation.pdf": "045acf6a6a5d1bec5c64b70f3133461992616e68ff433c5f19abe7e174b79f90",
+      "handout-1.docx": "1fd9726f7be4b1dcedc22a9ed75fee032aadc25e1c42cd14d946b44f559c82d6",
+      "presentation.pptx": "cbe48a2d0f58909b79a4c0cc8229294ff2e32bab0baaeb496588b125327550a1",
+      "scenario.docx": "35465909f11350491bba81c2cd686d59badd413bbdc98564bbd6ba6a11816bb6"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Какую полку предложить библиотеке",
+      "body": "<p>Для тележки рассматривают три полки одного размера. А имеет массу 650 г, Б — 750 г, В — 950 г. Полка должна иметь массу не больше 800 г и прогибаться не больше чем на 3 мм под грузом массой 2 кг. Какие полки проходят по массе? Что нужно проверить, чтобы сделать выбор?</p>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что нужно измерить?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Полка до и после установки груза",
+      "body": "<p>На схеме одна и та же тренировочная полка на двух опорах. Слева полка без груза, справа груз в центре. Точкой отмечена середина нижней кромки. Куда переместилась точка? Какие два положения надо сравнить?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что измеряем для расчёта прогиба?",
+          "explanation": "Сравниваем высоту одной точки до и после установки груза.",
+          "reviewLabel": "Что измеряем для расчёта прогиба?",
+          "options": [
+            "Толщину полки",
+            "Смещение середины вниз",
+            "Расстояние между опорами"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Два отсчёта по шкале",
+      "body": "<p>Высоту отметки в середине тренировочной полки измерили от основания. Прочитайте по шкале два отсчёта: до установки груза и через 5 секунд после неё. На сколько миллиметров опустилась середина?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Прогиб, мм",
+          "explanation": "30 мм — высота под нагрузкой. Вычти её из исходных 34 мм.",
+          "reviewLabel": "Прогиб, мм",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Расстояние между опорами",
+      "body": "<p>На тележке между центрами опор 32 см. На схеме два способа поставить полку для испытания. Груз в обоих случаях расположен посередине. Какой способ соответствует тележке?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-4-3.svg\" alt=\"Схема к заданию «Расстояние между опорами». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Расстояние между центрами опор, см",
+          "explanation": "Условия испытания должны повторять расположение опор на тележке.",
+          "reviewLabel": "Расстояние между центрами опор, см",
+          "mode": "short",
+          "answer": "32",
+          "accepted": [
+            "32"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Как сравнить три полки",
+      "body": "<p>Полки А, Б и В одинакового размера. Во всех вариантах один и тот же груз массой 2 кг. Высоту середины измеряют до установки груза и через 5 секунд после неё. Выберите план, по которому можно сравнить прогибы для тележки с расстоянием между опорами 32 см.</p><p>1. У всех опоры в 32 см друг от друга. На А груз в центре, на Б и В ближе к опоре.</p><p>2. У всех груз в центре. У А и В между опорами 32 см, у Б — 24 см.</p><p>3. У всех опоры в 32 см друг от друга, груз в центре. Что должно отличаться в трёх испытаниях?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-4-3.svg\" alt=\"Схема к заданию «Расстояние между опорами». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Номер подходящего плана",
+          "explanation": "При смене материала сохраняем положение груза и расстояние между опорами.",
+          "reviewLabel": "Номер подходящего плана",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Два отсчёта по шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Полка до и после установки груза</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Как уточнить запрос помощнику",
+      "body": "<p>Библиотекарь предложил запрос «Какой материал выбрать для полки?». Улучшите запрос, чтобы помощник проверил данные испытаний. Укажите, как найти прогиб и с какими двумя пределами сравнить результат.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-4-3.svg\" alt=\"Схема к заданию «Расстояние между опорами». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note6x0",
+          "title": "Мой уточнённый запрос",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Два отсчёта по шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Полка до и после установки груза</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure></details>",
+      "slide": "7–8"
+    },
+    {
+      "screen": 7,
+      "title": "Результаты испытания с грузом 2 кг",
+      "body": "<p>Испытали три полки по плану 3. Между опорами 32 см, в центре груз 2 кг. До установки груза отметка в середине каждой полки была на высоте 34 мм. В таблице записали высоту через 5 секунд после установки груза. Найдите три прогиба. Проверьте условия «масса не больше 800 г» и «прогиб не больше 3 мм».</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Полка</th><th scope=\"col\">Масса полки</th><th scope=\"col\">Высота под грузом</th></tr></thead><tbody><tr><td>А</td><td>650 г</td><td>29 мм</td></tr><tr><td>Б</td><td>750 г</td><td>31 мм</td></tr><tr><td>В</td><td>950 г</td><td>32 мм</td></tr></tbody></table></div><blockquote>Ответ ИИ на исходный запрос. «Выбирайте полку А. Её масса 650 г, это самый лёгкий вариант».</blockquote>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Прогиб полки А, мм",
+          "explanation": "Вычти высоту середины под грузом из исходной высоты.",
+          "reviewLabel": "Прогиб полки А, мм",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        },
+        {
+          "id": "s7q2",
+          "title": "Какая полка проходит по обоим условиям?",
+          "explanation": "А прогнулась слишком сильно, В слишком тяжёлая. Прогиб ровно 3 мм допустим.",
+          "reviewLabel": "Какая полка проходит по обоим условиям?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Расстояние между опорами</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-4-3.svg\" alt=\"Схема к заданию «Расстояние между опорами». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Два отсчёта по шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Полка до и после установки груза</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Рекомендация для библиотекаря",
+      "body": "<p>Сверьте ответ ИИ с таблицей. Составьте рекомендацию для библиотекаря. Назовите полку, её массу, прогиб и массу груза, для которого проверен результат.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Полка</th><th scope=\"col\">Масса полки</th><th scope=\"col\">Прогиб при 2 кг</th></tr></thead><tbody><tr><td>А</td><td>650 г</td><td>5 мм</td></tr><tr><td>Б</td><td>750 г</td><td>3 мм</td></tr><tr><td>В</td><td>950 г</td><td>2 мм</td></tr></tbody></table></div><blockquote>Ответ ИИ на уточнённый запрос. «При испытании с грузом 2 кг подходит полка Б. Её масса 750 г, прогиб 3 мм».</blockquote>",
+      "questions": [
+        {
+          "id": "note8",
+          "mode": "write",
+          "title": "Какую полку вы рекомендуете и почему?",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Результаты испытания с грузом 2 кг</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Полка</th><th scope=\"col\">Масса полки</th><th scope=\"col\">Высота под грузом</th></tr></thead><tbody><tr><td>А</td><td>650 г</td><td>29 мм</td></tr><tr><td>Б</td><td>750 г</td><td>31 мм</td></tr><tr><td>В</td><td>950 г</td><td>32 мм</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Расстояние между опорами</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-4-3.svg\" alt=\"Схема к заданию «Расстояние между опорами». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Два отсчёта по шкале</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-3-2.svg\" alt=\"Схема к заданию «Два отсчёта по шкале». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Полка до и после установки груза</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/06/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/06/fig-2-1.svg\" alt=\"Схема к заданию «Полка до и после установки груза». Открыть крупнее\"></a></figure></details>",
+      "slide": "11–12"
+    },
+    {
+      "screen": 9,
+      "title": "На тележке повезут более тяжёлую коробку",
+      "body": "<p>В ту же коробку добавили книги. Теперь её масса 3 кг. Библиотекарь хочет возить её на полке Б. Пределы прежние: полка до 800 г, прогиб до 3 мм включительно. Полка Б имеет массу 750 г. В журнале только испытание с грузом 2 кг: груз в центре, между опорами 32 см, прогиб через 5 секунд равен 3 мм.</p><blockquote>Ответ ИИ. «Полка Б подходит и для коробки 3 кг. Её масса 750 г, а прогиб по журналу 3 мм».</blockquote><p>1. Какое требование к полке Б уже подтверждено для нового случая? Назовите число.</p><p>2. Достаточно ли записи в журнале, чтобы проверить прогиб при 3 кг? Почему?</p><p>3. Как провести нужное испытание и по какому результату принять решение?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Что уже подтверждено для полки Б?",
+          "explanation": "Масса полки известна, но прогиб измеряли только при грузе 2 кг.",
+          "reviewLabel": "Что уже подтверждено для полки Б?",
+          "options": [
+            "Только её масса в пределах нормы",
+            "Выполнение обоих требований при 3 кг",
+            "Прогиб при 3 кг"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q2",
+          "title": "Какой груз поставить в центр для новой проверки, кг?",
+          "explanation": "Требуется воспроизвести массу коробки после добавления книг.",
+          "reviewLabel": "Какой груз поставить в центр для новой проверки, кг?",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "кг"
+        },
+        {
+          "id": "s9q3",
+          "title": "Наибольший допустимый прогиб через 5 секунд, мм",
+          "explanation": "В предел входит и значение на границе.",
+          "reviewLabel": "Наибольший допустимый прогиб через 5 секунд, мм",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "13–14"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы сравнить прогибы, я обеспечу…» или «Если груз изменился, в ответе ИИ я сначала проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "15"
+    }
+  ]
+}

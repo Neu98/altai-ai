@@ -1,0 +1,268 @@
+{
+  "grade": 7,
+  "lesson": 2,
+  "title": "Как по записи забега определить скорость?",
+  "theme": "Путь, время и средняя скорость",
+  "summary": "Путь, время и средняя скорость.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_02_7_klass.docx",
+    "sha256": "0e3b5f99d36978ce1f027d6d5b97718e76804da005104b47893dc0db7e1ca5d1",
+    "materials": {
+      "handout-1.pdf": "ee2adbda894f95686eb80062783f3348323b6ee6afa973b8fdd1550fc4ebf2fb",
+      "scenario.pdf": "bcab2d17485aaadaf5923e4b75d12e63e95ccb09ced2d2a755c5f31a72947c19",
+      "presentation.pdf": "c69c42ab2739b7ac45fd9a40d99cac63f56ba8de81c0de0851162931d5ebdcb5",
+      "handout-1.docx": "056f5eb9a040817b0ef8884ab6780ea198e789052afa289a42a7954e071b9db9",
+      "presentation.pptx": "fae2161e801c923d210ffd8237128f5c9271d5cef67d9f76ec0e2d770c23ba33",
+      "scenario.docx": "0e3b5f99d36978ce1f027d6d5b97718e76804da005104b47893dc0db7e1ca5d1"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Два участка одной эстафеты",
+      "body": "<p>На прошлом занятии мы узнали, где выросло отставание команды Б. У линии К2 разница между отметками команд была 1 кадровый шаг, у К3 — 4 шага. Тренер спрашивает: «Средняя скорость Б на втором участке снизилась?» Назовите, какие данные помогут ответить.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Какие данные нужны для проверки?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Сколько кадровых шагов прошло",
+      "body": "<p>Перед вами кадры 11, 12, 13 и 14. Нас интересует время от отметки кадра 11 до отметки кадра 14. Сколько промежутков между этими отметками прошло?</p><p>1. Два.</p><p>2. Три.</p><p>3. Четыре. Покажите, что именно вы считаете.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Сколько прошло промежутков?",
+          "explanation": "Считаем переходы между кадрами. Получается 14 − 11.",
+          "reviewLabel": "Сколько прошло промежутков?",
+          "options": [
+            "Четыре",
+            "Три",
+            "Два"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Как получить секунды из кадров",
+      "body": "<p>Исходная запись сделана с частотой 12 кадров в секунду. От кадра 11 до кадра 14 прошло 3 кадровых шага. Какую часть секунды они составляют? Время в секундах = (номер последнего кадра − номер первого кадра) ÷ частота съёмки. Для этих кадров запишите 3 ÷ 12 = … с.</p>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Длительность трёх шагов, с",
+          "explanation": "За секунду проходит 12 шагов. Три шага занимают четверть секунды.",
+          "reviewLabel": "Длительность трёх шагов, с",
+          "mode": "short",
+          "answer": "0,25",
+          "accepted": [
+            "0,25"
+          ],
+          "match": "quantity",
+          "unit": "с"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Скорость по записи",
+      "body": "<p>Для времени движения берём частоту исходной съёмки. На экране ролик можно просмотреть медленнее. Новая тренировочная запись сделана с частотой 24 кадра в секунду. Тележка прошла 0,40 м между кадрами 12 и 24. Найдите время и среднюю скорость. Средняя скорость = путь ÷ время движения.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Время движения тележки, с",
+          "explanation": "Между отметками 12 шагов. Делим их число на частоту съёмки 24.",
+          "reviewLabel": "Время движения тележки, с",
+          "mode": "short",
+          "answer": "0,5",
+          "accepted": [
+            "0,5"
+          ],
+          "match": "quantity",
+          "unit": "с"
+        },
+        {
+          "id": "s4q2",
+          "title": "Средняя скорость тележки, м/с",
+          "explanation": "Тележка прошла 0,40 м за полсекунды.",
+          "reviewLabel": "Средняя скорость тележки, м/с",
+          "mode": "short",
+          "answer": "0,8",
+          "accepted": [
+            "0,8"
+          ],
+          "match": "quantity",
+          "unit": "м/с"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Данные эстафеты",
+      "body": "<p>Возвращаемся к записи тренера. Частота исходной съёмки — 12 кадров в секунду. От К1 до К2 — 3 м, от К2 до К3 — 5 м. Все отметки перепроверены по кадрам на прошлом занятии. Для команды Б сначала найдите число кадровых шагов, затем время.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>38</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Время Б от К2 до К3, с",
+          "explanation": "Разность кадров 38 − 23 делим на 12.",
+          "reviewLabel": "Время Б от К2 до К3, с",
+          "mode": "short",
+          "answer": "1,25",
+          "accepted": [
+            "1,25"
+          ],
+          "match": "quantity",
+          "unit": "с"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Скорость по записи</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Сколько кадровых шагов прошло</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Два участка одной эстафеты</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Участки разной длины",
+      "body": "<p>На первом участке Б прошла 3 м за 1 с. На втором — 5 м за 1,25 с. Найдите среднюю скорость Б на обоих участках. Затем выберите верное объяснение.</p><p>1. Скорость выше на первом участке, потому что он занял меньше времени.</p><p>2. Скорость выше на втором участке, потому что там Б проходила больше метров в расчёте на одну секунду.</p><p>3. Скорости одинаковы, потому что участки пройдены в одной эстафете.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>38</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Выбери объяснение",
+          "explanation": "На первом участке Б проходила в среднем 3 м за секунду, на втором 4 м.",
+          "reviewLabel": "Выбери объяснение",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 4. Скорость по записи</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Сколько кадровых шагов прошло</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Два участка одной эстафеты</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какие данные использовал ИИ",
+      "body": "<p>Перед вами учебный пример расчёта ИИ для команды Б. Сверьте обе строки с данными записи. Какую строку можно использовать? В какой строке надо заменить исходное число? Запишите правильные время и скорость.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Расчёт времени в ответе ИИ</th><th scope=\"col\">Расчёт скорости в ответе ИИ</th></tr></thead><tbody><tr><td>К1–К2</td><td>12 шагов ÷ 12 = 1 с</td><td>3 м ÷ 1 с = 3 м/с</td></tr><tr><td>К2–К3</td><td>15 шагов ÷ 24 = 0,625 с</td><td>5 м ÷ 0,625 с = 8 м/с</td></tr></tbody></table></div><p>Данные исходной записи эстафеты. Частота съёмки — 12 кадров в секунду. Длины участков — 3 и 5 м. В повторном расчёте должны быть видны номера кадров, частота съёмки, время и скорость. Составьте одно короткое указание для повторного расчёта.</p><details class=\"case-reference\"><summary>Сравнить после своего ответа</summary><p>Возможное указание ИИ. «Пересчитай второй участок для команды Б. Возьми кадры 23 и 38, частоту исходной съёмки 12 кадров в секунду и длину 5 м. Покажи число шагов, время в секундах и среднюю скорость в метрах в секунду».</p></details>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой должна быть частота во второй строке, кадров в секунду?",
+          "explanation": "Оба участка сняты одной камерой при одной частоте.",
+          "reviewLabel": "Какой должна быть частота во второй строке, кадров в секунду?",
+          "mode": "short",
+          "answer": "12",
+          "accepted": [
+            "12"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Данные эстафеты</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>38</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Скорость по записи</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Сколько кадровых шагов прошло</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Два участка одной эстафеты</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 8,
+      "title": "Что сказать тренеру",
+      "body": "<p>Для команды А оба участка заняли по 1 с. Сверьте по отметкам 10, 22 и 34. По таблице коротко объясните тренеру, как изменилась скорость Б и почему выросло отставание.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1–К2</td><td>3 м/с</td><td>3 м/с</td></tr><tr><td>К2–К3</td><td>5 м/с</td><td>4 м/с</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Что произошло со скоростью Б на втором участке?",
+          "explanation": "Команда Б ускорилась с 3 до 4 м/с, хотя А прошла второй участок быстрее.",
+          "reviewLabel": "Что произошло со скоростью Б на втором участке?",
+          "options": [
+            "Снизилась",
+            "Выросла",
+            "Не изменилась"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Какие данные использовал ИИ</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Участок</th><th scope=\"col\">Расчёт времени в ответе ИИ</th><th scope=\"col\">Расчёт скорости в ответе ИИ</th></tr></thead><tbody><tr><td>К1–К2</td><td>12 шагов ÷ 12 = 1 с</td><td>3 м ÷ 1 с = 3 м/с</td></tr><tr><td>К2–К3</td><td>15 шагов ÷ 24 = 0,625 с</td><td>5 м ÷ 0,625 с = 8 м/с</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Данные эстафеты</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Контрольная линия</th><th scope=\"col\">Команда А</th><th scope=\"col\">Команда Б</th></tr></thead><tbody><tr><td>К1</td><td>10</td><td>11</td></tr><tr><td>К2</td><td>22</td><td>23</td></tr><tr><td>К3</td><td>34</td><td>38</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 4. Скорость по записи</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-4-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-4-3.svg\" alt=\"Схема к заданию «Скорость по записи». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Сколько кадровых шагов прошло</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-2-2.svg\" alt=\"Схема к заданию «Сколько кадровых шагов прошло». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Два участка одной эстафеты</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-1-1.svg\" alt=\"Схема к заданию «Два участка одной эстафеты». Открыть крупнее\"></a></figure></details>",
+      "slide": "9"
+    },
+    {
+      "screen": 9,
+      "title": "Два отрезка новой тренировки",
+      "body": "<p>На новой тренировке у одного участника отметили пересечения линий Л1, Л2 и Л3 на кадрах 40, 50 и 70. Частота исходной съёмки — 20 кадров в секунду. Участок Л1–Л2 имеет длину 2 м, Л2–Л3 — 6 м. Учебный помощник получил 0,5 с и 1 с и написал: «Средняя скорость на первом участке выше, потому что он занял меньше времени». Тренер просит выбрать для разбора участок с меньшей средней скоростью.</p><p>1. Проверьте оба времени.</p><p>2. Найдите обе средние скорости.</p><p>3. Какой участок выберете для тренера? Объясните свой выбор.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/02/fig-9-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/02/fig-9-4.svg\" alt=\"Схема к заданию «Два отрезка новой тренировки». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Средняя скорость на Л1–Л2, м/с",
+          "explanation": "Между кадрами 40 и 50 прошло 0,5 с. Делим 2 м на это время.",
+          "reviewLabel": "Средняя скорость на Л1–Л2, м/с",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "м/с"
+        },
+        {
+          "id": "s9q2",
+          "title": "Средняя скорость на Л2–Л3, м/с",
+          "explanation": "20 кадровых шагов заняли секунду. За это время участник прошёл 6 м.",
+          "reviewLabel": "Средняя скорость на Л2–Л3, м/с",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": "м/с"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что показать тренеру?",
+          "explanation": "На первом участке средняя скорость меньше, хотя сам отрезок занял меньше времени.",
+          "reviewLabel": "Что показать тренеру?",
+          "options": [
+            "Л2–Л3",
+            "Л1–Л2",
+            "Оба участка одинаковы по скорости"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "10"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы сравнить скорость на двух участках, я…» или «Если ИИ посчитал скорость по записи, я сначала проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "11"
+    }
+  ]
+}

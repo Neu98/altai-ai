@@ -1,0 +1,336 @@
+{
+  "grade": 8,
+  "lesson": 34,
+  "title": "Помогает ли охлаждающая подставка телефону в любой игре?",
+  "theme": "Проверка обещания в разных условиях",
+  "summary": "Можно ли обещать меньший нагрев в любой игре?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_34_8_klass.docx",
+    "sha256": "1a82106a2641bfb3474bf82351c11492f2762b3bab99aac9fa7976ef42a968c8",
+    "materials": {
+      "handout-1.pdf": "97eb9949b45dca562ae9de00a17f2f51d1ecf8509a6bafde915cbd19df2df0f8",
+      "scenario.pdf": "59d5da5df348abf061ad749845a2388115b1c77b637b2c64dd1c983d48ce9779",
+      "presentation.pdf": "dc52a3add952574962479fe1da96c5ad9ec19dd43a7ae558f191e68d08a9c4da",
+      "handout-1.docx": "3d35ac8afbf381173ebb9a47aef0bdb1835c2fc413fc524c91e996d9b169d071",
+      "presentation.pptx": "09fa2986e612a362cd8c159f15e5e868db6762bea50a48fefc7a4b6f63d60600",
+      "scenario.docx": "1a82106a2641bfb3474bf82351c11492f2762b3bab99aac9fa7976ef42a968c8"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Можно ли обещать меньший нагрев в любой игре?",
+      "body": "<p>Одноклассник увидел ролик с подставкой для телефона. Автор обещает «Подставка уменьшит нагрев телефона в любой игре». В кадре показаны 43 °C и 29 °C. Подписи к пробам в ролике обрезаны. Одноклассник спрашивает, подтверждают ли эти числа обещание.</p>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Достаточно ли двух конечных температур?",
+          "explanation": "Неизвестны температуры в начале и длительность игр.",
+          "reviewLabel": "Достаточно ли двух конечных температур?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Какое сравнение проверит обещание?",
+      "body": "<p>Вентилятор подставки направляет воздух к корпусу. Движущийся воздух может уносить тепло. В учебном журнале оцениваем, насколько выросла температура отмеченной точки корпуса за один и тот же промежуток времени.</p><p>Условия журнала. Во всех пробах использовали один телефон с одинаковыми настройками. Снимали показания в одной точке задней поверхности. Температура воздуха 22 °C. Телефон во время пробы не заряжали. Подставку с вентилятором включали только в пробах с отметкой «Да».</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Прирост с 25 до 33 °C, в градусах",
+          "explanation": "Из конечного показания вычитаем начальное.",
+          "reviewLabel": "Прирост с 25 до 33 °C, в градусах",
+          "mode": "short",
+          "answer": "8",
+          "accepted": [
+            "8"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какие два сравнения вы выберете из журнала?",
+      "body": "<p>Редакция открыла новый журнал. Выберите одну пару для гонок и одну для головоломки. Внутри каждой пары должна меняться только подставка. Сначала сделайте выбор самостоятельно.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Пара для гонок",
+          "explanation": "В Р3 игра длилась 8 минут вместо 12.",
+          "reviewLabel": "Пара для гонок",
+          "options": [
+            "Р1 и Р2",
+            "Р2 и Р3",
+            "Р1 и Р3"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s3q2",
+          "title": "Пара для головоломки",
+          "explanation": "В Р6 стартовая температура 22 °C вместо 26 °C.",
+          "reviewLabel": "Пара для головоломки",
+          "options": [
+            "Р5 и Р6",
+            "Р4 и Р5",
+            "Р4 и Р6"
+          ],
+          "answer": "1"
+        }
+      ],
+      "deferFeedback": true,
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как проверить собственный выбор?",
+      "body": "<p>Какие условия в каждой паре совпадают? Что изменилось?</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Что показывает ваш расчёт?",
+      "body": "<p>По каждой выбранной строке вычтите из конечной температуры начальную. Сравните приросты в двух играх. Запишите, в какой ситуации журнал показывает меньший нагрев с подставкой.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Гонки</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Головоломка</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Первый вывод</td><td>Результат по каждой игре и что он говорит об обещании «в любой игре».</td></tr><tr><td>Мой способ сверки</td><td>Сверю сам, попрошу ИИ проверить расчёт или попрошу его оценить вывод.</td></tr></tbody></table></div><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Прирост в гонках без подставки, °C",
+          "explanation": "Вычти 26 из 43.",
+          "reviewLabel": "Прирост в гонках без подставки, °C",
+          "mode": "short",
+          "answer": "17",
+          "accepted": [
+            "17"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s5q2",
+          "title": "Прирост в гонках с подставкой за те же 12 минут, °C",
+          "explanation": "Вычти 26 из 37.",
+          "reviewLabel": "Прирост в гонках с подставкой за те же 12 минут, °C",
+          "mode": "short",
+          "answer": "11",
+          "accepted": [
+            "11"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s5q3",
+          "title": "Прирост в головоломке без подставки, °C",
+          "explanation": "Для Р4 вычти начальные 26 градусов из 32.",
+          "reviewLabel": "Прирост в головоломке без подставки, °C",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s5q4",
+          "title": "Прирост в головоломке с подставкой при том же старте, °C",
+          "explanation": "В Р5 тоже получаем 32 минус 26 градусов.",
+          "reviewLabel": "Прирост в головоломке с подставкой при том же старте, °C",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "choice5",
+          "title": "Как будете проверять?",
+          "options": [
+            "Самостоятельно",
+            "Проверю вычитание с ИИ",
+            "Попрошу ИИ оценить вывод"
+          ],
+          "answer": null
+        },
+        {
+          "id": "draft5",
+          "mode": "write",
+          "title": "Первый вывод",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Как проверите своё решение?",
+      "body": "<p>Выберите карточку сверки для уже готового ответа. Если пользуетесь ответом ИИ, проверьте его по журналу. Если сверяете самостоятельно, отметьте совпадающие условия и пересчитайте разницы.</p><details class=\"case-reference\"><summary>Сверяю самостоятельно</summary><p>Для каждой пары проверь игру, время и старт. Прибавь рассчитанный прирост к начальной температуре, чтобы получить конечную.</p></details><details class=\"case-reference\"><summary>Проверяю вычитание с ИИ</summary><p>Готовый ответ ИИ для Р1, Р2, Р4 и Р5. Приросты 17, 11, 6 и 6 °C соответственно.</p></details><details class=\"case-reference\"><summary>Прошу ИИ оценить вывод</summary><p>«В Р1 получилось 43 °C, в Р6 — 29 °C. С подставкой на 14 °C прохладнее. Значит, она помогает в любой игре».</p></details><details class=\"case-reference\"><summary>Сравнить после своего ответа</summary><p>Запрос по выбору. «Проверь мои пары по игре, стартовой температуре и времени. Выведи коды и приросты, укажи строки. Если условий для сравнения нет, отметь, что различается». Для краткого вывода дополнить просьбой назвать условия каждого результата.</p></details><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "note6x0",
+          "title": "Что сверил?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reviewPrevious": [
+        "s3q1",
+        "s3q2",
+        "s5q1",
+        "s5q2",
+        "s5q3",
+        "s5q4"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "showPrevious": [
+        "choice5",
+        "draft5"
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Что показывает ваш расчёт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Гонки</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Головоломка</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Первый вывод</td><td>Результат по каждой игре и что он говорит об обещании «в любой игре».</td></tr><tr><td>Мой способ сверки</td><td>Сверю сам, попрошу ИИ проверить расчёт или попрошу его оценить вывод.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
+      "slide": "7–8"
+    },
+    {
+      "screen": 7,
+      "title": "Что исправить перед окончательным выводом?",
+      "body": "<p>Что вы сверили с журналом? Если изменили вывод, объясните почему.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что кроме подставки различалось в Р1 и Р6?",
+          "explanation": "Сменили гонки на головоломку и стартовали с 22 °C вместо 26 °C.",
+          "reviewLabel": "Что кроме подставки различалось в Р1 и Р6?",
+          "options": [
+            "Только длительность",
+            "Только игра",
+            "Игра и начальная температура"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Как проверите своё решение?</summary><details class=\"case-reference\"><summary>Сверяю самостоятельно</summary><p>Для каждой пары проверь игру, время и старт. Прибавь рассчитанный прирост к начальной температуре, чтобы получить конечную.</p></details><details class=\"case-reference\"><summary>Проверяю вычитание с ИИ</summary><p>Готовый ответ ИИ для Р1, Р2, Р4 и Р5. Приросты 17, 11, 6 и 6 °C соответственно.</p></details><details class=\"case-reference\"><summary>Прошу ИИ оценить вывод</summary><p>«В Р1 получилось 43 °C, в Р6 — 29 °C. С подставкой на 14 °C прохладнее. Значит, она помогает в любой игре».</p></details></details><details class=\"case-reference\"><summary>Экран 5. Что показывает ваш расчёт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Гонки</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Головоломка</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Первый вывод</td><td>Результат по каждой игре и что он говорит об обещании «в любой игре».</td></tr><tr><td>Мой способ сверки</td><td>Сверю сам, попрошу ИИ проверить расчёт или попрошу его оценить вывод.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
+      "slide": "9"
+    },
+    {
+      "screen": 8,
+      "title": "Как уточнить подпись под роликом?",
+      "body": "<p>Сверьте свой результат с диаграммой. В первом предложении назовите результат для гонок. Во втором сообщите результат для головоломки и уточните обещание о любой игре.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/34/fig-8-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/34/fig-8-1.svg\" alt=\"Схема к заданию «Как уточнить подпись под роликом?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Подпись из двух предложений",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Как проверите своё решение?</summary><details class=\"case-reference\"><summary>Сверяю самостоятельно</summary><p>Для каждой пары проверь игру, время и старт. Прибавь рассчитанный прирост к начальной температуре, чтобы получить конечную.</p></details><details class=\"case-reference\"><summary>Проверяю вычитание с ИИ</summary><p>Готовый ответ ИИ для Р1, Р2, Р4 и Р5. Приросты 17, 11, 6 и 6 °C соответственно.</p></details><details class=\"case-reference\"><summary>Прошу ИИ оценить вывод</summary><p>«В Р1 получилось 43 °C, в Р6 — 29 °C. С подставкой на 14 °C прохладнее. Значит, она помогает в любой игре».</p></details></details><details class=\"case-reference\"><summary>Экран 5. Что показывает ваш расчёт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Гонки</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Головоломка</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Первый вывод</td><td>Результат по каждой игре и что он говорит об обещании «в любой игре».</td></tr><tr><td>Мой способ сверки</td><td>Сверю сам, попрошу ИИ проверить расчёт или попрошу его оценить вывод.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Какой способ проверки вы освоили?",
+      "body": "<p>Завершите личный ответ. Используйте проверенные записи, сохраните условия вывода и отметьте способ сверки.</p><p>Цель самостоятельной работы. Проверьте обещание «в любой игре» по записям. Самостоятельно выберите способ сверки и сформулируйте вывод с условиями.</p><p>1. Какие две пары выбрали и какие четыре прироста получили?</p><p>2. Что журнал показывает для каждой игры? Как уточните обещание «в любой игре»?</p><p>3. Как вы проверили своё решение? Если использовали подсказку ИИ, укажите, с какой записью её сверили.</p><p>4. В каком другом случае курса помогло одно из сегодняшних действий? Назовите случай и действие.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "На сколько градусов подставка уменьшила прирост в гонках?",
+          "explanation": "Сравниваем 17 и 11 °C за 12 минут.",
+          "reviewLabel": "На сколько градусов подставка уменьшила прирост в гонках?",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q2",
+          "title": "Разница приростов в головоломке при одинаковом старте, °C",
+          "explanation": "В обеих пробах температура выросла на 6 °C.",
+          "reviewLabel": "Разница приростов в головоломке при одинаковом старте, °C",
+          "mode": "short",
+          "answer": "0",
+          "accepted": [
+            "0"
+          ],
+          "match": "quantity",
+          "unit": "°C"
+        },
+        {
+          "id": "s9q3",
+          "title": "Где журнал подтвердил уменьшение нагрева?",
+          "explanation": "В головоломке приросты совпали.",
+          "reviewLabel": "Где журнал подтвердил уменьшение нагрева?",
+          "options": [
+            "Только в гонках этой серии",
+            "В любой игре",
+            "В обеих играх"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "draft9",
+          "mode": "write",
+          "title": "Мой итог курса",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 8. Как уточнить подпись под роликом?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/34/fig-8-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/34/fig-8-1.svg\" alt=\"Схема к заданию «Как уточнить подпись под роликом?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 6. Как проверите своё решение?</summary><details class=\"case-reference\"><summary>Сверяю самостоятельно</summary><p>Для каждой пары проверь игру, время и старт. Прибавь рассчитанный прирост к начальной температуре, чтобы получить конечную.</p></details><details class=\"case-reference\"><summary>Проверяю вычитание с ИИ</summary><p>Готовый ответ ИИ для Р1, Р2, Р4 и Р5. Приросты 17, 11, 6 и 6 °C соответственно.</p></details><details class=\"case-reference\"><summary>Прошу ИИ оценить вывод</summary><p>«В Р1 получилось 43 °C, в Р6 — 29 °C. С подставкой на 14 °C прохладнее. Значит, она помогает в любой игре».</p></details></details><details class=\"case-reference\"><summary>Экран 5. Что показывает ваш расчёт?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поле</th><th scope=\"col\">Что записать</th></tr></thead><tbody><tr><td>Гонки</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Головоломка</td><td>Два кода и два изменения температуры в градусах.</td></tr><tr><td>Первый вывод</td><td>Результат по каждой игре и что он говорит об обещании «в любой игре».</td></tr><tr><td>Мой способ сверки</td><td>Сверю сам, попрошу ИИ проверить расчёт или попрошу его оценить вывод.</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какие два сравнения вы выберете из журнала?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Код</th><th scope=\"col\">Игра</th><th scope=\"col\">Подставка</th><th scope=\"col\">Время, мин</th><th scope=\"col\">В начале, °C</th><th scope=\"col\">В конце, °C</th></tr></thead><tbody><tr><td>Р1</td><td>Гонки</td><td>Нет</td><td>12</td><td>26</td><td>43</td></tr><tr><td>Р2</td><td>Гонки</td><td>Да</td><td>12</td><td>26</td><td>37</td></tr><tr><td>Р3</td><td>Гонки</td><td>Да</td><td>8</td><td>26</td><td>35</td></tr><tr><td>Р4</td><td>Головоломка</td><td>Нет</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р5</td><td>Головоломка</td><td>Да</td><td>12</td><td>26</td><td>32</td></tr><tr><td>Р6</td><td>Головоломка</td><td>Да</td><td>12</td><td>22</td><td>29</td></tr></tbody></table></div></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 10,
+      "title": "Итог курса",
+      "body": "<p>Закончите фразу «Когда увижу убедительный ролик, я сначала…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "12"
+    }
+  ]
+}

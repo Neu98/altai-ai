@@ -1,0 +1,245 @@
+{
+  "grade": 8,
+  "lesson": 8,
+  "title": "Кошка видит в полной темноте. Доказывает ли это запись?",
+  "theme": "Свет, поведение и контрольные пробы",
+  "summary": "Что показала камера?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_08_8_klass.docx",
+    "sha256": "0f6c94e6ed9e78a9a8fe38c57df966641b57bb856372ccc0d6836dbba1edf72d",
+    "materials": {
+      "handout-1.pdf": "540dc832e198dc5b6fa4535f7cce73fe27a01fc38e5bf2d42983ddd823418698",
+      "scenario.pdf": "9df87a0812caa615797053c0254a1d486413fd2df290e6337223404a1af4ef20",
+      "presentation.pdf": "9949c6c0917e0c7b18557c71d5b3d2f19e2923971b8057ddf873dd9ed17e9c26",
+      "handout-1.docx": "933cd737e166fefcccf810731ff9579685e0545aa0781b00a2337e3018348b8c",
+      "presentation.pptx": "6e399516fc167b10cd38668c5631ddae46c4573f73fee3c7a750fa7d34f17392",
+      "scenario.docx": "0f6c94e6ed9e78a9a8fe38c57df966641b57bb856372ccc0d6836dbba1edf72d"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что показала камера?",
+      "body": "<p>В ролике кошка обходит коробку в коридоре. Автор подписал «Кошка увидела коробку в полной темноте». Назовите одно наблюдение по кадрам и один факт, который надо проверить.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-1-1.svg\" alt=\"Схема к заданию «Что показала камера?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Что можно установить по кадрам?",
+          "explanation": "Кадры показывают перемещение, а условия освещения надо проверять отдельно.",
+          "reviewLabel": "Что можно установить по кадрам?",
+          "options": [
+            "Кошка оказалась по другую сторону коробки",
+            "В комнате не было света",
+            "Кошка ориентировалась только зрением"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Почему в кадре заметны яркие глаза?",
+      "body": "<p>Палочки помогают кошке видеть при слабом свете. Отражающий слой за сетчаткой возвращает часть света. Поэтому на снимке глаза могут выглядеть светящимися. Для зрения нужен свет, который глаз способен воспринимать. При полном отсутствии такого света кошка не видит. ИК-подсветка в модели даёт излучение за пределами видимого диапазона. Ночная камера улавливает его.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Откуда на снимке яркие блики в глазах?",
+          "explanation": "Часть падающего света отражается от слоя за сетчаткой.",
+          "reviewLabel": "Откуда на снимке яркие блики в глазах?",
+          "options": [
+            "Глаза сами освещают коридор",
+            "Отражается свет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Откуда на кадре берётся изображение?",
+      "body": "<p>На трёх учебных кадрах одна обстановка. Камера, её настройки и положение коробки одинаковы. По журналу найдите два режима, в которых видимый свет выключен. Предскажите, в каком из них камера покажет коробку.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">ИК-подсветка камеры</th></tr></thead><tbody><tr><td>А</td><td>Слабый</td><td>Выключена</td></tr><tr><td>Б</td><td>Выключен</td><td>Включена</td></tr><tr><td>В</td><td>Выключен</td><td>Выключена</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-3-2.svg\" alt=\"Схема к заданию «Откуда на кадре берётся изображение?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "В каких режимах выключен видимый свет?",
+          "explanation": "В режиме А остался слабый видимый свет.",
+          "reviewLabel": "В каких режимах выключен видимый свет?",
+          "options": [
+            "А и Б",
+            "Б и В",
+            "А и В"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "4–5"
+    },
+    {
+      "screen": 4,
+      "title": "Что мы измерили этим сравнением?",
+      "body": "<p>На Б видимый свет выключен, ИК-подсветка включена. На В выключено и то и другое. Что позволяет сравнить эта пара?</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "6"
+    },
+    {
+      "screen": 5,
+      "title": "Чем заменить один проход по коридору?",
+      "body": "<p>Кошка может идти знакомым путём или ориентироваться по звуку. В учебной модели кошке знакома задача выбрать карточку с полоской среди двух карточек. Рисунки на одинаковом материале. Полоска бывает слева или справа. ИК-подсветка остаётся включённой в обеих сериях.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-5-3.svg\" alt=\"Схема к заданию «Чем заменить один проход по коридору?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Зачем менять сторону полоски?",
+          "explanation": "При одном положении можно всегда выбирать привычную сторону.",
+          "reviewLabel": "Зачем менять сторону полоски?",
+          "options": [
+            "Исключить преимущество привычного поворота",
+            "Отключить подсветку",
+            "Сделать карточку ярче"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Откуда на кадре берётся изображение?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">ИК-подсветка камеры</th></tr></thead><tbody><tr><td>А</td><td>Слабый</td><td>Выключена</td></tr><tr><td>Б</td><td>Выключен</td><td>Включена</td></tr><tr><td>В</td><td>Выключен</td><td>Выключена</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-3-2.svg\" alt=\"Схема к заданию «Откуда на кадре берётся изображение?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что показала камера?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-1-1.svg\" alt=\"Схема к заданию «Что показала камера?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 6,
+      "title": "Что показывает журнал выбора?",
+      "body": "<p>Посмотрите результаты учебной модели. В каждой серии сторону полоски меняли в случайном порядке при равном числе левых и правых положений. Другие подсказки, включая различия в звуке и запахе, в модели исключены.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Серия</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">Где была полоска</th><th scope=\"col\">Верных выборов</th></tr></thead><tbody><tr><td>Г</td><td>Слабый</td><td>5 слева, 5 справа</td><td>9 из 10</td></tr><tr><td>Д</td><td>Выключен</td><td>5 слева, 5 справа</td><td>5 из 10</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Число верных выборов при слабом свете",
+          "explanation": "Сверь строку Г с условием освещения.",
+          "reviewLabel": "Число верных выборов при слабом свете",
+          "mode": "short",
+          "answer": "9",
+          "accepted": [
+            "9"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s6q2",
+          "title": "Сколько попаданий даст постоянный выбор левой стороны за десять попыток?",
+          "explanation": "Полоска пять раз слева и пять раз справа.",
+          "reviewLabel": "Сколько попаданий даст постоянный выбор левой стороны за десять попыток?",
+          "mode": "short",
+          "answer": "5",
+          "accepted": [
+            "5"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Чем заменить один проход по коридору?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-5-3.svg\" alt=\"Схема к заданию «Чем заменить один проход по коридору?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Откуда на кадре берётся изображение?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">ИК-подсветка камеры</th></tr></thead><tbody><tr><td>А</td><td>Слабый</td><td>Выключена</td></tr><tr><td>Б</td><td>Выключен</td><td>Включена</td></tr><tr><td>В</td><td>Выключен</td><td>Выключена</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-3-2.svg\" alt=\"Схема к заданию «Откуда на кадре берётся изображение?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что показала камера?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-1-1.svg\" alt=\"Схема к заданию «Что показала камера?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Какие части ответов выдерживают проверку?",
+      "body": "<p>Сначала сформулируйте свой вывод. Затем проверьте каждую фразу в двух ответах по записям. Можно объединить подтверждённые части или уточнить оба ответа.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Серия</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">Где была полоска</th><th scope=\"col\">Верных выборов</th></tr></thead><tbody><tr><td>Г</td><td>Слабый</td><td>5 слева, 5 справа</td><td>9 из 10</td></tr><tr><td>Д</td><td>Выключен</td><td>5 слева, 5 справа</td><td>5 из 10</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "К какому вопросу относится ответ А?",
+          "explanation": "В ответе А рассмотрена подсветка камеры в режиме Б.",
+          "reviewLabel": "К какому вопросу относится ответ А?",
+          "options": [
+            "Сколько раз кошка выбрала полоску",
+            "Как камера получила кадр"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «В кадре Б при выключенном видимом свете камера работала с ИК-подсветкой. Поэтому предмет различим на записи. Для проверки зрения кошки понадобятся отдельно записанные выборы при заданном освещении.»</blockquote><blockquote>Ответ ИИ Б. «При слабом видимом свете в Г кошка сделала 9 верных выборов из 10. Пять попаданий в Д совместимы с выбором одной стороны. Для оценки ориентации нужны условия и результаты серии.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Чем заменить один проход по коридору?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-5-3.svg\" alt=\"Схема к заданию «Чем заменить один проход по коридору?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Откуда на кадре берётся изображение?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">ИК-подсветка камеры</th></tr></thead><tbody><tr><td>А</td><td>Слабый</td><td>Выключена</td></tr><tr><td>Б</td><td>Выключен</td><td>Включена</td></tr><tr><td>В</td><td>Выключен</td><td>Выключена</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-3-2.svg\" alt=\"Схема к заданию «Откуда на кадре берётся изображение?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что показала камера?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-1-1.svg\" alt=\"Схема к заданию «Что показала камера?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Что запросить, если к ролику нет журнала?",
+      "body": "<p>Вам прислали серый кадр с кошкой и коробкой. В описании указано «ночной режим». Помощник решил, что видимый свет точно был выключен. Проверьте, достаточно ли условий для такого вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Серия</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">Где была полоска</th><th scope=\"col\">Верных выборов</th></tr></thead><tbody><tr><td>Г</td><td>Слабый</td><td>5 слева, 5 справа</td><td>9 из 10</td></tr><tr><td>Д</td><td>Выключен</td><td>5 слева, 5 справа</td><td>5 из 10</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Два вопроса автору записи",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Чем заменить один проход по коридору?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-5-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-5-3.svg\" alt=\"Схема к заданию «Чем заменить один проход по коридору?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 3. Откуда на кадре берётся изображение?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Кадр</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">ИК-подсветка камеры</th></tr></thead><tbody><tr><td>А</td><td>Слабый</td><td>Выключена</td></tr><tr><td>Б</td><td>Выключен</td><td>Включена</td></tr><tr><td>В</td><td>Выключен</td><td>Выключена</td></tr></tbody></table></div><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-3-2.svg\" alt=\"Схема к заданию «Откуда на кадре берётся изображение?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что показала камера?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/08/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/08/fig-1-1.svg\" alt=\"Схема к заданию «Что показала камера?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Доказывают ли восемь попаданий, что кошка видела?",
+      "body": "<p>В новой учебной записи кошка выбирает между полоской и кругом. ИК-подсветка включена в обеих сериях, карточки видны на видео. В Е сторону полоски меняли в случайном порядке. ИИ заявил «В Ж кошка увидела полоску, ведь она выбрала её 8 раз из 12».</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Серия</th><th scope=\"col\">Видимый свет</th><th scope=\"col\">Где была полоска</th><th scope=\"col\">Верных выборов</th></tr></thead><tbody><tr><td>Е</td><td>Слабый</td><td>6 слева, 6 справа</td><td>10 из 12</td></tr><tr><td>Ж</td><td>Выключен</td><td>Все 12 справа</td><td>8 из 12</td></tr></tbody></table></div><p>1. Почему камера показывает карточки в серии Ж?</p><p>2. Что в расстановке карточек мешает принять вывод ИИ? Как можно получить восемь попаданий при такой расстановке?</p><p>3. Как изменить серию Ж, чтобы проверить роль видимого света сравнением с Е?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Как можно объяснить восемь попаданий без различения рисунка?",
+          "explanation": "В Ж полоска каждый раз справа.",
+          "reviewLabel": "Как можно объяснить восемь попаданий без различения рисунка?",
+          "options": [
+            "Восемью поворотами вправо",
+            "Восемью поворотами влево",
+            "Только распознаванием полоски"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q2",
+          "title": "Как изменить Ж, сохранив 12 попыток?",
+          "explanation": "Стороны должны меняться так же, как в Е, чтобы проверить влияние видимого света.",
+          "reviewLabel": "Как изменить Ж, сохранив 12 попыток?",
+          "options": [
+            "Всегда справа",
+            "Случайный порядок, по 6 раз с каждой стороны",
+            "Всегда слева"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если камера показала животное в темноте, для вывода о его зрении я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

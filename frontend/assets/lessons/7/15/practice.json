@@ -1,0 +1,271 @@
+{
+  "grade": 7,
+  "lesson": 15,
+  "title": "Откуда берётся выигрыш в силе?",
+  "theme": "Давление и сила в гидравлической системе",
+  "summary": "Почему домкрат помогает поднять автомобиль?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_15_7_klass.docx",
+    "sha256": "92305bb791d9e8b8c9e8a683c4dee1fcb82a721cbf5cf515d997c8fbc1e6222f",
+    "materials": {
+      "handout-1.pdf": "867608971689030277c41d4ce30f8f288e9b759703e629fea071f7dfd85ee51f",
+      "scenario.pdf": "a66dc2b9ee6bfd67590908913621fb9dcae0dbac9d39ae58ccf28f8867dbe5e8",
+      "presentation.pdf": "121e2cc89057ae9baa0190d3f169655c5512a99523aeca79e88511981b4f75a6",
+      "handout-1.docx": "5aa41621449b7e9fad586157d1b0cf8e2a680f6727016fb5f2eb010470d31f91",
+      "presentation.pptx": "bbd99bc7cc81eb50f1757570ef1c44d77fff8d96e6c3296b42540ac10224c4d8",
+      "scenario.docx": "92305bb791d9e8b8c9e8a683c4dee1fcb82a721cbf5cf515d997c8fbc1e6222f"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему домкрат помогает поднять автомобиль?",
+      "body": "<p>В автомастерской гидравлический домкрат помогает приподнять часть автомобиля. Внутри такого устройства работает жидкость. Как небольшое усилие на одном поршне приводит к большей силе на другом?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему домкрат помогает поднять автомобиль?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Моё предположение",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Где прикладывают силу и где получают результат",
+      "body": "<p>В учебной модели есть узкий и широкий цилиндры. Они соединены каналом с жидкостью. Сверху жидкость закрыта подвижными поршнями. На малый поршень нажимают сверху, жидкость действует снизу на большой.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "На какой поршень нажимают в этой схеме?",
+          "explanation": "Малый поршень передаёт воздействие через жидкость большому.",
+          "reviewLabel": "На какой поршень нажимают в этой схеме?",
+          "options": [
+            "На малый",
+            "На большой",
+            "Сразу на оба"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какое давление создаёт малый поршень",
+      "body": "<p>На малый поршень площадью 0,002 м² действует сила 100 Н. Найдите прибавку давления по знакомой формуле p = F ÷ S. Какую единицу получим?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-3-2.svg\" alt=\"Схема к заданию «Какое давление создаёт малый поршень». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Прибавка давления, Па",
+          "explanation": "Раздели 100 Н на площадь малого поршня 0,002 м².",
+          "reviewLabel": "Прибавка давления, Па",
+          "mode": "short",
+          "answer": "50000",
+          "accepted": [
+            "50000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какую величину передаёт жидкость",
+      "body": "<p>По закону Паскаля прибавка давления передаётся в замкнутой жидкости без изменения. На сколько изменится давление жидкости под большим поршнем?</p>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Что передаётся без изменения?",
+          "explanation": "В замкнутой жидкости прибавка давления одинакова, а сила зависит от площади.",
+          "reviewLabel": "Что передаётся без изменения?",
+          "options": [
+            "Перемещение поршня",
+            "Сила",
+            "Прибавка давления"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Как получить силу на большом поршне",
+      "body": "<p>Вычислите прибавку давления. Затем найдите силу жидкости на большом поршне по формуле F = p × S. Во сколько раз эта сила больше силы на малом поршне?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поршень</th><th scope=\"col\">Площадь, м²</th><th scope=\"col\">Сила, Н</th></tr></thead><tbody><tr><td>Малый</td><td>0,002</td><td>100</td></tr><tr><td>Большой</td><td>0,020</td><td>Найдите</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Сила на большом поршне, Н",
+          "explanation": "Умножь прибавку давления 50 000 Па на 0,020 м².",
+          "reviewLabel": "Сила на большом поршне, Н",
+          "mode": "short",
+          "answer": "1000",
+          "accepted": [
+            "1000"
+          ],
+          "match": "quantity",
+          "unit": "Н"
+        },
+        {
+          "id": "s5q2",
+          "title": "Во сколько раз выросла сила?",
+          "explanation": "Раздели 1000 Н на исходные 100 Н.",
+          "reviewLabel": "Во сколько раз выросла сила?",
+          "mode": "short",
+          "answer": "10",
+          "accepted": [
+            "10"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое давление создаёт малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-3-2.svg\" alt=\"Схема к заданию «Какое давление создаёт малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему домкрат помогает поднять автомобиль?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему домкрат помогает поднять автомобиль?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Соберите запрос для проверки формулы",
+      "body": "<p>Запишите запрос к ИИ, по которому можно отдельно проверить прибавку давления и силу на большом поршне. Назовите числа, которые приложите, и единицы результата.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поршень</th><th scope=\"col\">Площадь, м²</th><th scope=\"col\">Сила, Н</th></tr></thead><tbody><tr><td>Малый</td><td>0,002</td><td>100</td></tr><tr><td>Большой</td><td>0,020</td><td>Найдите</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "note6",
+          "mode": "write",
+          "title": "Ваш запрос для проверки формулы",
+          "hint": "Можно ответить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какое давление создаёт малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-3-2.svg\" alt=\"Схема к заданию «Какое давление создаёт малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему домкрат помогает поднять автомобиль?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему домкрат помогает поднять автомобиль?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Одинаковое давление и разные силы",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поршень</th><th scope=\"col\">Площадь, м²</th><th scope=\"col\">Сила, Н</th></tr></thead><tbody><tr><td>Малый</td><td>0,002</td><td>100</td></tr><tr><td>Большой</td><td>0,020</td><td>Найдите</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какое исправление нужно внести в ответ ИИ?",
+          "explanation": "При общей прибавке давления большую силу получаем на большей площади.",
+          "reviewLabel": "Какое исправление нужно внести в ответ ИИ?",
+          "options": [
+            "Увеличить давление под большим поршнем",
+            "Учесть разницу площадей",
+            "Уравнять силы"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «По закону Паскаля действие передаётся без изменения. Если на малый поршень нажали с силой 100 Н, жидкость действует и на большой поршень с силой 100 Н».</blockquote>",
+      "reviewPrevious": [
+        "s5q1",
+        "s5q2"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Как получить силу на большом поршне</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поршень</th><th scope=\"col\">Площадь, м²</th><th scope=\"col\">Сила, Н</th></tr></thead><tbody><tr><td>Малый</td><td>0,002</td><td>100</td></tr><tr><td>Большой</td><td>0,020</td><td>Найдите</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое давление создаёт малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-3-2.svg\" alt=\"Схема к заданию «Какое давление создаёт малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему домкрат помогает поднять автомобиль?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему домкрат помогает поднять автомобиль?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что изменится при замене поршня",
+      "body": "<p>В той же модели площадь большого поршня уменьшили с 0,020 до 0,010 м². Прибавка давления по-прежнему 50 000 Па. Какой станет сила на большом поршне?</p>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Новая сила, Н",
+          "explanation": "Площадь уменьшилась вдвое. Умножь 50 000 на 0,010.",
+          "reviewLabel": "Новая сила, Н",
+          "mode": "short",
+          "answer": "500",
+          "accepted": [
+            "500"
+          ],
+          "match": "quantity",
+          "unit": "Н"
+        }
+      ],
+      "afterAttempt": "<figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-8-3.svg\" alt=\"Схема к заданию «Что изменится при замене поршня». Открыть крупнее\"></a></figure>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Одинаковое давление и разные силы</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поршень</th><th scope=\"col\">Площадь, м²</th><th scope=\"col\">Сила, Н</th></tr></thead><tbody><tr><td>Малый</td><td>0,002</td><td>100</td></tr><tr><td>Большой</td><td>0,020</td><td>Найдите</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Как получить силу на большом поршне</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поршень</th><th scope=\"col\">Площадь, м²</th><th scope=\"col\">Сила, Н</th></tr></thead><tbody><tr><td>Малый</td><td>0,002</td><td>100</td></tr><tr><td>Большой</td><td>0,020</td><td>Найдите</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какое давление создаёт малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-3-2.svg\" alt=\"Схема к заданию «Какое давление создаёт малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему домкрат помогает поднять автомобиль?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/15/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/15/fig-1-1.svg\" alt=\"Схема к заданию «Почему домкрат помогает поднять автомобиль?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Другая гидравлическая модель",
+      "body": "<p>В такой же учебной схеме на малый поршень действует сила 80 Н. Цилиндры соединены и заполнены жидкостью. Площади поршней указаны в таблице.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Поршень</th><th scope=\"col\">Площадь, м²</th></tr></thead><tbody><tr><td>Малый</td><td>0,002</td></tr><tr><td>Большой</td><td>0,012</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Площадь большого поршня в 6 раз больше, поэтому прибавка давления под ним тоже в 6 раз больше».</blockquote><p>1. Найдите прибавку давления под каждым поршнем.</p><p>2. Вычислите силу жидкости на большом поршне. Во сколько раз она больше силы на малом?</p><p>3. Какая величина в ответе ИИ ошибочно увеличена в 6 раз?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Прибавка давления под большим поршнем, Па",
+          "explanation": "Раздели 80 на 0,002. Эта прибавка одинакова под обоими поршнями.",
+          "reviewLabel": "Прибавка давления под большим поршнем, Па",
+          "mode": "short",
+          "answer": "40000",
+          "accepted": [
+            "40000"
+          ],
+          "match": "quantity",
+          "unit": "Па"
+        },
+        {
+          "id": "s9q2",
+          "title": "Сила на большом поршне, Н",
+          "explanation": "Умножь 40 000 Па на площадь 0,012 м².",
+          "reviewLabel": "Сила на большом поршне, Н",
+          "mode": "short",
+          "answer": "480",
+          "accepted": [
+            "480"
+          ],
+          "match": "quantity",
+          "unit": "Н"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что выросло в шесть раз?",
+          "explanation": "Отношение площадей даёт выигрыш в силе при одной и той же прибавке давления.",
+          "reviewLabel": "Что выросло в шесть раз?",
+          "options": [
+            "Обе величины",
+            "Сила",
+            "Прибавка давления"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Жидкость передаёт без изменения…» или «При том же давлении сила больше там, где…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

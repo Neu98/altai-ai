@@ -1,0 +1,259 @@
+{
+  "grade": 7,
+  "lesson": 10,
+  "title": "Как выяснить, повлияло ли покрытие?",
+  "theme": "Сравнение заездов в одинаковых условиях",
+  "summary": "Сравнение заездов в одинаковых условиях.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_10_7_klass.docx",
+    "sha256": "9e81907c26dd0d96734611a2b38cbce1896a5172bdcd226a920ea5371ee3395a",
+    "materials": {
+      "handout-1.pdf": "724fff998fbffe2e302853e78dda19e34a92f71a317a5aabff40ef653519eab1",
+      "scenario.pdf": "2655a19b6d8bf6c297e04f9b0f87537c851fd61b2a5374a0dbb63a99efe74a65",
+      "presentation.pdf": "e7936c584ee9174087f5e8899d677cc9666f62b4894d0025e6c9dbf29c27c12d",
+      "handout-1.docx": "2ed23afd8564a85775966a8b190e6ab6494c2021ca44fefec40ef4e5011374a5",
+      "presentation.pptx": "e69c94abf06aae2c4fa857df48c1cbea2f124e580fb312c1fdd5754584e9b1cb",
+      "scenario.docx": "9e81907c26dd0d96734611a2b38cbce1896a5172bdcd226a920ea5371ee3395a"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Почему за линией?",
+      "body": "<p>Для школьного спортивного дня готовят объяснение к двум учебным записям. На сухой дорожке самокат остановился до линии, на мокрой — за ней. Автор подписи решил, что причина в мокрой поверхности. Что вы проверили бы перед публикацией?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему за линией?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что проверю?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Две отметки одного заезда",
+      "body": "<p>В заезде А из занятия № 9 переднее колесо было у отметки 3 м в момент начала торможения и у отметки 7,5 м в момент остановки. Найдите тормозной путь.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Тормозной путь в А, м",
+          "explanation": "От отметки остановки 7,5 м отними исходные 3 м.",
+          "reviewLabel": "Тормозной путь в А, м",
+          "mode": "short",
+          "answer": "4,5",
+          "accepted": [
+            "4,5"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что изменилось в двух заездах",
+      "body": "<p>Появились данные о заездах А и Б. Сравните дорожку, скорость в начале торможения и режим тормоза. Какие условия изменились одновременно?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось в двух заездах». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Что изменилось вместе с поверхностью?",
+          "explanation": "В А скорость 3 м/с, в Б она выше.",
+          "reviewLabel": "Что изменилось вместе с поверхностью?",
+          "options": [
+            "Отметка начала торможения",
+            "Начальная скорость",
+            "Режим тормоза"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Каким должен быть второй заезд",
+      "body": "<p>Возьмите сухой заезд А за образец. Подберите условия второго заезда, чтобы проверить влияние мокрой поверхности. Какой должна быть скорость? Какой режим тормоза подойдёт?</p>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Что нужно сохранить при переходе на мокрую дорожку?",
+          "explanation": "Иначе различие путей можно объяснить несколькими изменениями.",
+          "reviewLabel": "Что нужно сохранить при переходе на мокрую дорожку?",
+          "options": [
+            "Только режим тормоза",
+            "Начальную скорость и режим тормоза",
+            "Только начальную скорость"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какие строки можно сравнить",
+      "body": "<p>Сегодня проверяем, как покрытие влияет на тормозной путь. Сформулируйте условия к архивной записи, которую запросите для сравнения с А. Полный журнал откроется после выбора.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Какую запись запросить к А?",
+          "explanation": "В заезде В скорость и режим тормоза такие же, как в А.",
+          "reviewLabel": "Какую запись запросить к А?",
+          "options": [
+            "Б",
+            "В",
+            "Г"
+          ],
+          "answer": "1"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что изменилось в двух заездах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось в двух заездах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему за линией?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему за линией?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Запросите запись из архива",
+      "body": "<p>Откройте журнал по запросу и сравните пути выбранных заездов. Что у них одинаково?</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th><th scope=\"col\">Начало торможения</th><th scope=\"col\">Остановка</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>7,5 м</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td><td>3 м</td><td>13,7 м</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>9 м</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td><td>3 м</td><td>11 м</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Разность путей в сопоставимых заездах, м",
+          "explanation": "При равной скорости и одном режиме пути равны 6 м и 4,5 м.",
+          "reviewLabel": "Разность путей в сопоставимых заездах, м",
+          "mode": "short",
+          "answer": "1,5",
+          "accepted": [
+            "1,5"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какие строки можно сравнить</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось в двух заездах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось в двух заездах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему за линией?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему за линией?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Верное вычитание и вывод о покрытии",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th><th scope=\"col\">Начало торможения</th><th scope=\"col\">Остановка</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>7,5 м</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td><td>3 м</td><td>13,7 м</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>9 м</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td><td>3 м</td><td>11 м</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Почему разность 6,2 м нельзя объяснить только покрытием?",
+          "explanation": "Вычитания верны, но заезды А и Б начинали торможение с разной скоростью.",
+          "reviewLabel": "Почему разность 6,2 м нельзя объяснить только покрытием?",
+          "options": [
+            "Различны скорости",
+            "Различны режимы тормоза",
+            "Неверно выполнено вычитание"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «На сухом покрытии в А тормозной путь 7,5 − 3 = 4,5 м, а на мокром в Б — 13,7 − 3 = 10,7 м. Значит, мокрое покрытие увеличило тормозной путь на 6,2 м».</blockquote>",
+      "reviewPrevious": [
+        "s5q1"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 6. Запросите запись из архива</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th><th scope=\"col\">Начало торможения</th><th scope=\"col\">Остановка</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>7,5 м</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td><td>3 м</td><td>13,7 м</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>9 м</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td><td>3 м</td><td>11 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие строки можно сравнить</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось в двух заездах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось в двух заездах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему за линией?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему за линией?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что написать для зрителей",
+      "body": "<p>Назовите, где остановился самокат в двух сопоставимых заездах. Составьте короткую подпись к схеме. Укажите, при каких условиях тормозной путь на мокрой дорожке оказался длиннее и на сколько.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-8-3.svg\" alt=\"Схема к заданию «Что написать для зрителей». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "На сколько метров колесо в В оказалось за линией?",
+          "explanation": "Остановка у отметки 9 м, линия у отметки 8 м.",
+          "reviewLabel": "На сколько метров колесо в В оказалось за линией?",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Верное вычитание и вывод о покрытии</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th><th scope=\"col\">Начало торможения</th><th scope=\"col\">Остановка</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>7,5 м</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td><td>3 м</td><td>13,7 м</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>9 м</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td><td>3 м</td><td>11 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 6. Запросите запись из архива</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th><th scope=\"col\">Начало торможения</th><th scope=\"col\">Остановка</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>7,5 м</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td><td>3 м</td><td>13,7 м</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td><td>3 м</td><td>9 м</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td><td>3 м</td><td>11 м</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какие строки можно сравнить</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th></tr></thead><tbody><tr><td>А</td><td>Сухая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Б</td><td>Мокрая</td><td>4 м/с</td><td>Обычный</td></tr><tr><td>В</td><td>Мокрая</td><td>3 м/с</td><td>Обычный</td></tr><tr><td>Г</td><td>Мокрая</td><td>3 м/с</td><td>Ослабленный</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что изменилось в двух заездах</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-3-2.svg\" alt=\"Схема к заданию «Что изменилось в двух заездах». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Почему за линией?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/10/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/10/fig-1-1.svg\" alt=\"Схема к заданию «Почему за линией?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Новая запись и новый вывод",
+      "body": "<p>На другой дорожке той же учебной модели сравнивают сухую и мокрую поверхность. Во всех трёх заездах самокат, колёса, нагрузка и материал дорожки одинаковы.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Заезд</th><th scope=\"col\">Поверхность</th><th scope=\"col\">Скорость в начале</th><th scope=\"col\">Режим тормоза</th><th scope=\"col\">Начало торможения</th><th scope=\"col\">Остановка</th></tr></thead><tbody><tr><td>Д</td><td>Сухая</td><td>3,5 м/с</td><td>Обычный</td><td>2 м</td><td>7,5 м</td></tr><tr><td>Е</td><td>Мокрая</td><td>3,5 м/с</td><td>Обычный</td><td>2 м</td><td>9 м</td></tr><tr><td>Ж</td><td>Мокрая</td><td>3,5 м/с</td><td>Ослабленный</td><td>2 м</td><td>10,5 м</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Скорость в Д и Ж одинаковая. Путь в Д равен 5,5 м, в Ж — 8,5 м. Мокрая поверхность прибавила 3 м».</blockquote><p>1. Какие два заезда подходят? Что в них совпадает?</p><p>2. Каковы оба тормозных пути? На сколько один путь длиннее другого?</p><p>3. Почему вывод ИИ по заездам Д и Ж нельзя отнести только к поверхности?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какая пара подходит?",
+          "explanation": "В Д и Е скорость и режим совпадают, а покрытие различается.",
+          "reviewLabel": "Какая пара подходит?",
+          "options": [
+            "Д и Ж",
+            "Д и Е",
+            "Е и Ж"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s9q2",
+          "title": "Разность тормозных путей для подходящей пары, м",
+          "explanation": "В Д путь равен 7,5 − 2, в Е он равен 9 − 2. Сравни результаты.",
+          "reviewLabel": "Разность тормозных путей для подходящей пары, м",
+          "mode": "short",
+          "answer": "1,5",
+          "accepted": [
+            "1,5"
+          ],
+          "match": "quantity",
+          "unit": "м"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что упустил ИИ в заезде Ж?",
+          "explanation": "В Ж тормоз ослаблен. Это дополнительное отличие от Д.",
+          "reviewLabel": "Что упустил ИИ в заезде Ж?",
+          "options": [
+            "Режим тормоза",
+            "Изменение нагрузки",
+            "Смену самоката"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы проверить влияние дорожки, я подберу заезды, в которых…» или «Когда ИИ предлагает сравнить два заезда, я сначала сверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "grade": 7,
+  "lesson": 20,
+  "title": "Почему одна и та же поклажа даёт разный крен?",
+  "theme": "Расположение груза и наклон лодки",
+  "summary": "Расположение груза и наклон лодки.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_20_7_klass.docx",
+    "sha256": "27bd4f68adf0a89d2f7d74d2c60439c3235a837785ff86c7f8ece12f8865441d",
+    "materials": {
+      "handout-1.pdf": "8924f3f572aa3fd74886b4388f5155493ecd57ef3002e4b4130564afbf3e7cf0",
+      "scenario.pdf": "7469d47f094e3d6c8150f6d58c9b086bd1e31568542c9615b8f8b5a7059a4436",
+      "presentation.pdf": "76f84599addcb67b412eef402ba289175540bdada2066f709677256be327e12e",
+      "handout-1.docx": "6af4ff9b198b593fb04fe9572f5e4918e7fd6e326c3867f215aa3956978e99d9",
+      "presentation.pptx": "30449cafbeea708dc2353b84ac9d7db3903eab237e7256a5b7b0104af86315a5",
+      "scenario.docx": "27bd4f68adf0a89d2f7d74d2c60439c3235a837785ff86c7f8ece12f8865441d"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что меняется при том же грузе?",
+      "body": "<p>В занятии № 19 мы измерили осадку лодки с ящиком посередине. Теперь этот же ящик в виртуальном макете сдвинули к правому борту. Сравните два кадра. Что изменилось в положении лодки?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-1-1.svg\" alt=\"Схема к заданию «Что меняется при том же грузе?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Что изменилось?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Два борта и поверхность воды",
+      "body": "<p>Высоту борта над водой измеряют по вертикали. При наклоне сравнивают обе стороны. Сторона, у которой край ближе к воде, показывает, куда наклонён макет.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Как измерить высоту борта над водой?",
+          "explanation": "Нужно расстояние по высоте от поверхности воды до края борта.",
+          "reviewLabel": "Как измерить высоту борта над водой?",
+          "options": [
+            "Вдоль наклонного борта",
+            "По вертикали",
+            "По поверхности воды"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Как читать результаты макета",
+      "body": "<p>Сравните высоту левого и правого бортов с ящиком по центру и у правого борта. Угол крена взят из показаний учебного макета.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-3-2.svg\" alt=\"Схема к заданию «Как читать результаты макета». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Куда наклонён макет с ящиком справа?",
+          "explanation": "Край правого борта ближе к воде.",
+          "reviewLabel": "Куда наклонён макет с ящиком справа?",
+          "options": [
+            "Влево",
+            "Наклона нет",
+            "Вправо"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Почему лодка поворачивается",
+      "body": "<p>Когда тот же ящик передвигают к правому борту, общий центр тяжести лодки с грузом смещается вправо. Как это связано с наклоном макета?</p>",
+      "questions": [
+        {
+          "id": "note4x0",
+          "title": "Причина крена",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Что зависит от положения груза",
+      "body": "<p>Сравните три опыта. Для каждого положения ящика назовите угол крена и меньшую высоту борта. Если высоты равны, запишите их общее значение. Для Б и В укажите сторону наклона.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение ящика</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>А. По центру</td><td>0°</td><td>5</td><td>5</td></tr><tr><td>Б. Справа</td><td>8°</td><td>7</td><td>3</td></tr><tr><td>В. Слева</td><td>8°</td><td>3</td><td>7</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Меньшая высота в опыте Б, см",
+          "explanation": "Из двух значений 7 и 3 выбираем меньшее.",
+          "reviewLabel": "Меньшая высота в опыте Б, см",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        },
+        {
+          "id": "s5q2",
+          "title": "В какую сторону крен в опыте В?",
+          "explanation": "Над водой слева всего 3 см, справа 7 см.",
+          "reviewLabel": "В какую сторону крен в опыте В?",
+          "options": [
+            "Влево",
+            "Крена нет",
+            "Вправо"
+          ],
+          "answer": "0"
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как читать результаты макета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-3-2.svg\" alt=\"Схема к заданию «Как читать результаты макета». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что меняется при том же грузе?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-1-1.svg\" alt=\"Схема к заданию «Что меняется при том же грузе?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Проверьте решение соседней команды",
+      "body": "<p>Предложите положение ящика для показа макета и запишите основание. Обменяйтесь выводами. Отметьте, указаны ли угол и меньшая из двух высот борта. Допишите один вопрос к автору.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение ящика</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>А. По центру</td><td>0°</td><td>5</td><td>5</td></tr><tr><td>Б. Справа</td><td>8°</td><td>7</td><td>3</td></tr><tr><td>В. Слева</td><td>8°</td><td>3</td><td>7</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какое положение даёт наибольший запас по меньшей высоте?",
+          "explanation": "У А с обеих сторон по 5 см. У Б и В один борт всего в 3 см над водой.",
+          "reviewLabel": "Какое положение даёт наибольший запас по меньшей высоте?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Как читать результаты макета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-3-2.svg\" alt=\"Схема к заданию «Как читать результаты макета». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что меняется при том же грузе?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-1-1.svg\" alt=\"Схема к заданию «Что меняется при том же грузе?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Одинаковый объём и разный наклон",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение ящика</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>А. По центру</td><td>0°</td><td>5</td><td>5</td></tr><tr><td>Б. Справа</td><td>8°</td><td>7</td><td>3</td></tr><tr><td>В. Слева</td><td>8°</td><td>3</td><td>7</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что может измениться при переносе того же груза?",
+          "explanation": "Центр тяжести смещается, хотя масса остаётся прежней.",
+          "reviewLabel": "Что может измениться при переносе того же груза?",
+          "options": [
+            "Вес лодки с грузом",
+            "Масса груза",
+            "Угол крена"
+          ],
+          "answer": "2"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «Во всех опытах масса лодки с грузом одинакова, поэтому объём вытесненной воды одинаков. Значит, лодка во всех случаях плавает без крена».</blockquote>",
+      "reviewPrevious": [
+        "s5q1",
+        "s5q2"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Что зависит от положения груза</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение ящика</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>А. По центру</td><td>0°</td><td>5</td><td>5</td></tr><tr><td>Б. Справа</td><td>8°</td><td>7</td><td>3</td></tr><tr><td>В. Слева</td><td>8°</td><td>3</td><td>7</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Как читать результаты макета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-3-2.svg\" alt=\"Схема к заданию «Как читать результаты макета». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что меняется при том же грузе?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-1-1.svg\" alt=\"Схема к заданию «Что меняется при том же грузе?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "При каком положении подходят оба борта",
+      "body": "<p>По условию макета у каждого борта над водой должно остаться не менее 5 см. Если несколько положений подходят, выбирайте меньшее значение угла крена.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-8-3.svg\" alt=\"Схема к заданию «При каком положении подходят оба борта». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "При каком положении выполняется требование к обоим бортам?",
+          "explanation": "С ящиком по центру оба борта на высоте 5 см.",
+          "reviewLabel": "При каком положении выполняется требование к обоим бортам?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Одинаковый объём и разный наклон</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение ящика</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>А. По центру</td><td>0°</td><td>5</td><td>5</td></tr><tr><td>Б. Справа</td><td>8°</td><td>7</td><td>3</td></tr><tr><td>В. Слева</td><td>8°</td><td>3</td><td>7</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Что зависит от положения груза</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Положение ящика</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>А. По центру</td><td>0°</td><td>5</td><td>5</td></tr><tr><td>Б. Справа</td><td>8°</td><td>7</td><td>3</td></tr><tr><td>В. Слева</td><td>8°</td><td>3</td><td>7</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Как читать результаты макета</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-3-2.svg\" alt=\"Схема к заданию «Как читать результаты макета». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что меняется при том же грузе?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/20/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/20/fig-1-1.svg\" alt=\"Схема к заданию «Что меняется при том же грузе?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Выбор крепления на другом макете",
+      "body": "<p>Для того же ящика на другом макете предусмотрены три места крепления. Нужно не менее 5 см над водой у каждого борта. Среди подходящих вариантов выберите меньший угол крена.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Крепление</th><th scope=\"col\">Угол крена</th><th scope=\"col\">Высота Л, см</th><th scope=\"col\">Высота П, см</th></tr></thead><tbody><tr><td>1</td><td>4°</td><td>6</td><td>8</td></tr><tr><td>2</td><td>8°</td><td>9</td><td>5</td></tr><tr><td>3</td><td>12°</td><td>4</td><td>10</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Вариант 3 подходит, потому что средняя высота бортов равна (4 + 10) ÷ 2 = 7 см, а требуется всего 5 см».</blockquote><p>1. Назовите меньшую высоту для каждого варианта.</p><p>2. Какие варианты проходят порог? Какой из них выбрать по углу крена?</p><p>3. Почему верное среднее из ответа ИИ не подтверждает его вывод?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Меньшая высота у крепления 3, см",
+          "explanation": "Проверяем каждый борт отдельно. Левый борт ниже порога.",
+          "reviewLabel": "Меньшая высота у крепления 3, см",
+          "mode": "short",
+          "answer": "4",
+          "accepted": [
+            "4"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        },
+        {
+          "id": "s9q2",
+          "title": "Какие крепления проходят по высоте?",
+          "explanation": "У креплений 1 и 2 меньшие высоты равны 6 и 5 см.",
+          "reviewLabel": "Какие крепления проходят по высоте?",
+          "options": [
+            "1 и 2",
+            "Все три",
+            "Только 1"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q3",
+          "title": "Какое крепление выбрать?",
+          "explanation": "Среди подходящих креплений угол 4° меньше 8°.",
+          "reviewLabel": "Какое крепление выбрать?",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «При той же массе груза крен может меняться, потому что…» или «Прежде чем сравнивать углы крена, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

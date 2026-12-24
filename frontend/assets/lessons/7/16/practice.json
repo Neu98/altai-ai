@@ -1,0 +1,265 @@
+{
+  "grade": 7,
+  "lesson": 16,
+  "title": "Почему ручкой приходится работать несколько раз?",
+  "theme": "Объём жидкости и ход поршня",
+  "summary": "Объём жидкости и ход поршня.",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_16_7_klass.docx",
+    "sha256": "e0f1f74139b0638c1968349b3e46894b054f960ee4dbfd62025a0fa59ead9de7",
+    "materials": {
+      "handout-1.pdf": "a5f8ad59985ad34d83f1399c0b683e5128c177d3e8b99b4f8728f0521c82af08",
+      "scenario.pdf": "41bb78aedf60d543694ebab3f8f16c68ebc0bdd7129c0164a4db6a3c418cc789",
+      "presentation.pdf": "a7095e3f58026562d9d8d526ae88d4e31b8022664e542ddfb81ecaa52c2e31d0",
+      "handout-1.docx": "dd72924a226219082008322bd687cf624c4cbcccf124792d88909d20f2f72684",
+      "presentation.pptx": "8ca6d690fddfdcaeaf433b3505b489b1935f705d3f2cb1672e9c02f7961f0c99",
+      "scenario.docx": "e0f1f74139b0638c1968349b3e46894b054f960ee4dbfd62025a0fa59ead9de7"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Хватит ли одного нажатия?",
+      "body": "<p>На прошлом занятии по схеме домкрата мы установили, почему сила на большом поршне больше. Теперь в этой модели нужно поднять большой поршень хотя бы на 3 см. Малый поршень за одно полное нажатие перемещается на 5 см. Хватит ли одного нажатия?</p>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Моё предположение и причина",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что происходит при нажатии и возврате",
+      "body": "<p>При нажатии малый поршень вытесняет порцию жидкости в большой цилиндр. При возврате насос набирает следующую порцию из резервуара. Большой поршень сохраняет полученную высоту благодаря обратному клапану.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-2-1.svg\" alt=\"Схема к заданию «Что происходит при нажатии и возврате». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что удерживает жидкость в большом цилиндре при возврате?",
+          "explanation": "Клапан не даёт жидкости вытечь обратно.",
+          "reviewLabel": "Что удерживает жидкость в большом цилиндре при возврате?",
+          "options": [
+            "Обратный клапан",
+            "Резервуар",
+            "Рукоятка"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Какой объём вытесняет малый поршень",
+      "body": "<p>Площадь малого поршня 20 см², его рабочий ход 5 см. Площадь большого поршня 200 см². Площади те же, что на занятии № 15, здесь они записаны в квадратных сантиметрах. Найдите объём жидкости за одно полное нажатие по формуле V = S × h, где S — площадь малого поршня, h — его ход.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-3-2.svg\" alt=\"Схема к заданию «Какой объём вытесняет малый поршень». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Объём за одно нажатие, см³",
+          "explanation": "Умножь 20 см² на рабочий ход 5 см.",
+          "reviewLabel": "Объём за одно нажатие, см³",
+          "mode": "short",
+          "answer": "100",
+          "accepted": [
+            "100"
+          ],
+          "match": "quantity",
+          "unit": "см³"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "На сколько поднимается большой поршень",
+      "body": "<p>В модели все 100 см³ поступают под большой поршень площадью 200 см². Найдите его подъём. Разделите объём на площадь.</p>",
+      "questions": [
+        {
+          "id": "s4q1",
+          "title": "Подъём большого поршня за ход, см",
+          "explanation": "Объём 100 см³ распределяется по площади 200 см².",
+          "reviewLabel": "Подъём большого поршня за ход, см",
+          "mode": "short",
+          "answer": "0,5",
+          "accepted": [
+            "0,5"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Сколько полных нажатий нужно",
+      "body": "<p>Используйте данные модели. Рассчитайте подъём за одно полное нажатие. Найдите наименьшее число нажатий для высоты 3 см. Проверьте, позволяет ли максимальный ход достичь этой высоты.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Данные модели</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Площадь малого поршня</td><td>20 см²</td></tr><tr><td>Площадь большого поршня</td><td>200 см²</td></tr><tr><td>Ход малого поршня за одно нажатие</td><td>5 см</td></tr><tr><td>Необходимая высота подъёма</td><td>Не менее 3 см</td></tr><tr><td>Максимальный ход большого поршня</td><td>4 см</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Минимальное число полных нажатий",
+          "explanation": "Каждое нажатие даёт 0,5 см. Для подъёма на 3 см раздели 3 на 0,5.",
+          "reviewLabel": "Минимальное число полных нажатий",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какой объём вытесняет малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-3-2.svg\" alt=\"Схема к заданию «Какой объём вытесняет малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что происходит при нажатии и возврате</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-2-1.svg\" alt=\"Схема к заданию «Что происходит при нажатии и возврате». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Прогноз перед расчётом",
+      "body": "<p>Сперва предскажите число полных нажатий. Укажите, чему равен подъём за один ход. Затем составьте запрос к ИИ для проверки прогноза и ограничения максимального хода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Данные модели</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Площадь малого поршня</td><td>20 см²</td></tr><tr><td>Площадь большого поршня</td><td>200 см²</td></tr><tr><td>Ход малого поршня за одно нажатие</td><td>5 см</td></tr><tr><td>Необходимая высота подъёма</td><td>Не менее 3 см</td></tr><tr><td>Максимальный ход большого поршня</td><td>4 см</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Сколько полных нажатий нужно для подъёма на 3 см?",
+          "explanation": "Один ход поднимает поршень на 0,5 см.",
+          "reviewLabel": "Сколько полных нажатий нужно для подъёма на 3 см?",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "deferFeedback": true,
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Какой объём вытесняет малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-3-2.svg\" alt=\"Схема к заданию «Какой объём вытесняет малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что происходит при нажатии и возврате</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-2-1.svg\" alt=\"Схема к заданию «Что происходит при нажатии и возврате». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какую величину перенёс ИИ",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Данные модели</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Площадь малого поршня</td><td>20 см²</td></tr><tr><td>Площадь большого поршня</td><td>200 см²</td></tr><tr><td>Ход малого поршня за одно нажатие</td><td>5 см</td></tr><tr><td>Необходимая высота подъёма</td><td>Не менее 3 см</td></tr><tr><td>Максимальный ход большого поршня</td><td>4 см</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Высота после пяти нажатий, см",
+          "explanation": "За пять ходов складываем пять подъёмов по 0,5 см.",
+          "reviewLabel": "Высота после пяти нажатий, см",
+          "mode": "short",
+          "answer": "2,5",
+          "accepted": [
+            "2,5"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «За ход малый поршень вытесняет 100 см³. Для 3 см подъёма нужно шесть полных нажатий. 3 см укладываются в максимальный ход 4 см».</blockquote>",
+      "reviewPrevious": [
+        "s5q1",
+        "s6q1"
+      ],
+      "reviewTitle": "Сверка первой попытки",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Сколько полных нажатий нужно</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Данные модели</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Площадь малого поршня</td><td>20 см²</td></tr><tr><td>Площадь большого поршня</td><td>200 см²</td></tr><tr><td>Ход малого поршня за одно нажатие</td><td>5 см</td></tr><tr><td>Необходимая высота подъёма</td><td>Не менее 3 см</td></tr><tr><td>Максимальный ход большого поршня</td><td>4 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какой объём вытесняет малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-3-2.svg\" alt=\"Схема к заданию «Какой объём вытесняет малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что происходит при нажатии и возврате</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-2-1.svg\" alt=\"Схема к заданию «Что происходит при нажатии и возврате». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Когда число нажатий решает задачу",
+      "body": "<p>Сравните высоты после пяти и шести нажатий с целью 3 см. Затем представьте, что в такой же схеме максимальный ход большого поршня составляет 2,5 см. Можно ли достичь цели?</p>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Достижимы ли 3 см при предельном ходе 2,5 см?",
+          "explanation": "Больше предельного хода поршень не поднимется.",
+          "reviewLabel": "Достижимы ли 3 см при предельном ходе 2,5 см?",
+          "options": [
+            "Нет",
+            "Да, нужно больше нажатий"
+          ],
+          "answer": "0"
+        }
+      ],
+      "afterAttempt": "<figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-8-3.svg\" alt=\"Схема к заданию «Когда число нажатий решает задачу». Открыть крупнее\"></a></figure>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Какую величину перенёс ИИ</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Данные модели</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Площадь малого поршня</td><td>20 см²</td></tr><tr><td>Площадь большого поршня</td><td>200 см²</td></tr><tr><td>Ход малого поршня за одно нажатие</td><td>5 см</td></tr><tr><td>Необходимая высота подъёма</td><td>Не менее 3 см</td></tr><tr><td>Максимальный ход большого поршня</td><td>4 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Сколько полных нажатий нужно</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Данные модели</th><th scope=\"col\">Значение</th></tr></thead><tbody><tr><td>Площадь малого поршня</td><td>20 см²</td></tr><tr><td>Площадь большого поршня</td><td>200 см²</td></tr><tr><td>Ход малого поршня за одно нажатие</td><td>5 см</td></tr><tr><td>Необходимая высота подъёма</td><td>Не менее 3 см</td></tr><tr><td>Максимальный ход большого поршня</td><td>4 см</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Какой объём вытесняет малый поршень</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-3-2.svg\" alt=\"Схема к заданию «Какой объём вытесняет малый поршень». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 2. Что происходит при нажатии и возврате</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/16/fig-2-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/16/fig-2-1.svg\" alt=\"Схема к заданию «Что происходит при нажатии и возврате». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Новая схема и дробный результат",
+      "body": "<p>В другой учебной модели нужно поднять поршень не менее чем на 2 см. Максимальный ход большого поршня 2,5 см.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Площадь малого, см²</th><th scope=\"col\">Ход малого, см</th><th scope=\"col\">Площадь большого, см²</th></tr></thead><tbody><tr><td>12</td><td>3</td><td>48</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Подъём за одно нажатие равен 0,75 см. Для высоты 2 см делим 2 на 0,75 и берём два полных нажатия».</blockquote><p>1. Сколько жидкости вытесняется за нажатие? На сколько поднимается большой поршень?</p><p>2. Хватит ли двух полных нажатий? Какое число полных нажатий нужно?</p><p>3. Какой будет высота после нужного числа нажатий? Допускает ли модель такой подъём?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Объём одной порции жидкости, см³",
+          "explanation": "Площадь малого поршня 12 см² умножаем на ход 3 см.",
+          "reviewLabel": "Объём одной порции жидкости, см³",
+          "mode": "short",
+          "answer": "36",
+          "accepted": [
+            "36"
+          ],
+          "match": "quantity",
+          "unit": "см³"
+        },
+        {
+          "id": "s9q2",
+          "title": "Минимальное число нажатий для цели",
+          "explanation": "Два нажатия дают лишь 1,5 см. Для достижения цели нужен ещё один ход.",
+          "reviewLabel": "Минимальное число нажатий для цели",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s9q3",
+          "title": "Высота после минимального числа нажатий, см",
+          "explanation": "За три хода по 0,75 см достигается цель без превышения предела.",
+          "reviewLabel": "Высота после минимального числа нажатий, см",
+          "mode": "short",
+          "answer": "2,25",
+          "accepted": [
+            "2,25"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Большой поршень за одно нажатие поднимается меньше, потому что…» или «Даже если я нашёл число полных нажатий, мне нужно проверить…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "grade": 7,
+  "lesson": 26,
+  "title": "Подойдёт ли распорка по размерам?",
+  "theme": "Расстояние между креплениями и допуск",
+  "summary": "Какие точки должна соединить распорка?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_26_7_klass.docx",
+    "sha256": "8cb2a2fd74def6ccf53a7c72a2a4af387153775ac275217080e0a639a33a7ee9",
+    "materials": {
+      "handout-1.pdf": "136c096021e82e5b42fb47c0ea1976a08f2877971786c9dfa2c1eb88254d4d45",
+      "scenario.pdf": "c4d7b931f1bb02e93ae77c82f4ebe81290f7f4c5e40650228400ab6d5c80e13f",
+      "presentation.pdf": "d8502517a205b5378be891d6ac677d782536a291dd7b8332dfa1d9b554cfead3",
+      "handout-1.docx": "d7eb566b02864ab6eff1fa27eac7bcc73f150db7d48553951da254a537fd1982",
+      "presentation.pptx": "533e38e56242809ee10d575afe6ac6bedd3fae5644f1b607072266372b9fc0b0",
+      "scenario.docx": "8cb2a2fd74def6ccf53a7c72a2a4af387153775ac275217080e0a639a33a7ee9"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Какие точки должна соединить распорка?",
+      "body": "<p>Для выставочного стенда нужна распорка между N и L. На чертеже между центрами этих креплений 100 см. Что должно совпасть при примерке детали?</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-1-1.svg\" alt=\"Схема к заданию «Какие точки должна соединить распорка?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "С чем должны совпасть центры отверстий?",
+          "explanation": "Именно через центры отверстий деталь крепится к раме.",
+          "reviewLabel": "С чем должны совпасть центры отверстий?",
+          "options": [
+            "С центрами креплений",
+            "С краями планки"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Как записать размер в миллиметрах?",
+      "body": "<p>На схеме рамы расстояние между N и L дано в сантиметрах. В карточках распорок размеры заданы в миллиметрах. Для сравнения приведите длины к одной единице. В 1 см — 10 мм.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Расстояние NL, мм",
+          "explanation": "В каждом из 100 см по 10 мм.",
+          "reviewLabel": "Расстояние NL, мм",
+          "mode": "short",
+          "answer": "1000",
+          "accepted": [
+            "1000"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Между какими точками отложены размеры?",
+      "body": "<p>У проектируемой планки два отверстия. Центр первого находится в 20 мм от левого края, центр второго — в 30 мм от правого. Между центрами требуется 1000 мм. Найдите на схеме все три отрезка.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-3-2.svg\" alt=\"Схема к заданию «Между какими точками отложены размеры?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Сумма двух отступов, мм",
+          "explanation": "Сложи 20 мм слева и 30 мм справа.",
+          "reviewLabel": "Сумма двух отступов, мм",
+          "mode": "short",
+          "answer": "50",
+          "accepted": [
+            "50"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Какой длины должна быть вся планка?",
+      "body": "<p>Найдите полную длину по трём отрезкам. Затем объясните, как из полной длины и двух отступов снова найти расстояние между центрами.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Как найти расстояние между отверстиями?",
+      "body": "<p>Для каждой детали дана полная длина. Левый и правый отступы измерены от соответствующего края до центра ближайшего отверстия. Рассчитайте расстояние между центрами в А, Б и В.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Длина, мм</th><th scope=\"col\">Левый отступ, мм</th><th scope=\"col\">Правый отступ, мм</th></tr></thead><tbody><tr><td>А</td><td>1000</td><td>20</td><td>30</td></tr><tr><td>Б</td><td>1050</td><td>20</td><td>30</td></tr><tr><td>В</td><td>1050</td><td>20</td><td>20</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Расстояние между центрами в А, мм",
+          "explanation": "Из 1000 мм вычти 20 и 30 мм.",
+          "reviewLabel": "Расстояние между центрами в А, мм",
+          "mode": "short",
+          "answer": "950",
+          "accepted": [
+            "950"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        },
+        {
+          "id": "s5q2",
+          "title": "Расстояние между центрами в Б, мм",
+          "explanation": "Вычти оба отступа из 1050 мм.",
+          "reviewLabel": "Расстояние между центрами в Б, мм",
+          "mode": "short",
+          "answer": "1000",
+          "accepted": [
+            "1000"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        },
+        {
+          "id": "s5q3",
+          "title": "Расстояние между центрами в В, мм",
+          "explanation": "У В оба отступа по 20 мм.",
+          "reviewLabel": "Расстояние между центрами в В, мм",
+          "mode": "short",
+          "answer": "1010",
+          "accepted": [
+            "1010"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Между какими точками отложены размеры?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-3-2.svg\" alt=\"Схема к заданию «Между какими точками отложены размеры?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какие точки должна соединить распорка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-1-1.svg\" alt=\"Схема к заданию «Какие точки должна соединить распорка?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что нужно сравнить с размером NL?",
+      "body": "<p>На раме требуется расстояние между центрами 1000 мм. Проверьте каждое полученное число. Выберите деталь, которая подойдёт по положению отверстий.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Длина, мм</th><th scope=\"col\">Левый отступ, мм</th><th scope=\"col\">Правый отступ, мм</th></tr></thead><tbody><tr><td>А</td><td>1000</td><td>20</td><td>30</td></tr><tr><td>Б</td><td>1050</td><td>20</td><td>30</td></tr><tr><td>В</td><td>1050</td><td>20</td><td>20</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какая деталь подходит по расстоянию между центрами?",
+          "explanation": "У Б между центрами 1000 мм. В А не хватает 50 мм, в В лишние 10 мм.",
+          "reviewLabel": "Какая деталь подходит по расстоянию между центрами?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Между какими точками отложены размеры?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-3-2.svg\" alt=\"Схема к заданию «Между какими точками отложены размеры?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какие точки должна соединить распорка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-1-1.svg\" alt=\"Схема к заданию «Какие точки должна соединить распорка?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какие размеры сравнил ИИ?",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Между центрами, мм</th><th scope=\"col\">Совмещение с креплениями</th></tr></thead><tbody><tr><td>А</td><td>1000 − 20 − 30 = 950</td><td>Не совпадает</td></tr><tr><td>Б</td><td>1050 − 20 − 30 = 1000</td><td>Совпадает</td></tr><tr><td>В</td><td>1050 − 20 − 20 = 1010</td><td>Не совпадает</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "В чём ошибка ИИ?",
+          "explanation": "1000 мм у А — полная длина. Между отверстиями всего 950 мм.",
+          "reviewLabel": "В чём ошибка ИИ?",
+          "options": [
+            "Перепутал стороны рамы",
+            "Неверно перевёл сантиметры",
+            "Сравнил разные отрезки"
+          ],
+          "answer": "2"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «100 см — это 1000 мм. У детали А длина 1000 мм, поэтому её отверстия совпадут с креплениями».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Как найти расстояние между отверстиями?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Длина, мм</th><th scope=\"col\">Левый отступ, мм</th><th scope=\"col\">Правый отступ, мм</th></tr></thead><tbody><tr><td>А</td><td>1000</td><td>20</td><td>30</td></tr><tr><td>Б</td><td>1050</td><td>20</td><td>30</td></tr><tr><td>В</td><td>1050</td><td>20</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Между какими точками отложены размеры?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-3-2.svg\" alt=\"Схема к заданию «Между какими точками отложены размеры?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какие точки должна соединить распорка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-1-1.svg\" alt=\"Схема к заданию «Какие точки должна соединить распорка?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Где окажется второе отверстие?",
+      "body": "<p>Представьте, что левый центр детали уже совмещён с креплением N. Проверьте, где окажется правый центр Б и В.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-8-3.svg\" alt=\"Схема к заданию «Где окажется второе отверстие?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Куда и на сколько смещён правый центр",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Какие размеры сравнил ИИ?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Между центрами, мм</th><th scope=\"col\">Совмещение с креплениями</th></tr></thead><tbody><tr><td>А</td><td>1000 − 20 − 30 = 950</td><td>Не совпадает</td></tr><tr><td>Б</td><td>1050 − 20 − 30 = 1000</td><td>Совпадает</td></tr><tr><td>В</td><td>1050 − 20 − 20 = 1010</td><td>Не совпадает</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Как найти расстояние между отверстиями?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Длина, мм</th><th scope=\"col\">Левый отступ, мм</th><th scope=\"col\">Правый отступ, мм</th></tr></thead><tbody><tr><td>А</td><td>1000</td><td>20</td><td>30</td></tr><tr><td>Б</td><td>1050</td><td>20</td><td>30</td></tr><tr><td>В</td><td>1050</td><td>20</td><td>20</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Между какими точками отложены размеры?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-3-2.svg\" alt=\"Схема к заданию «Между какими точками отложены размеры?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Какие точки должна соединить распорка?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/26/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/26/fig-1-1.svg\" alt=\"Схема к заданию «Какие точки должна соединить распорка?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10–11"
+    },
+    {
+      "screen": 9,
+      "title": "Две детали одинаковой длины",
+      "body": "<p>У другой рамы между центрами креплений 90 см. Мастер предлагает детали Г и Д. Определите по карточкам, какая подходит.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Деталь</th><th scope=\"col\">Длина, мм</th><th scope=\"col\">Левый отступ, мм</th><th scope=\"col\">Правый отступ, мм</th></tr></thead><tbody><tr><td>Г</td><td>970</td><td>25</td><td>45</td></tr><tr><td>Д</td><td>970</td><td>25</td><td>35</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Обе детали подойдут. У них одна и та же полная длина 970 мм, значит, отверстия расположены одинаково».</blockquote><p>1. Сколько миллиметров между центрами креплений на новой раме?</p><p>2. Найдите расстояние между центрами отверстий в Г и Д. Выберите деталь.</p><p>3. Объясните, почему вывод ИИ об обеих деталях ошибочен.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Расстояние между центрами в Г, мм",
+          "explanation": "Вычти 25 и 45 мм из 970 мм.",
+          "reviewLabel": "Расстояние между центрами в Г, мм",
+          "mode": "short",
+          "answer": "900",
+          "accepted": [
+            "900"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        },
+        {
+          "id": "s9q2",
+          "title": "Расстояние между центрами в Д, мм",
+          "explanation": "Правый отступ на 10 мм меньше, чем в Г.",
+          "reviewLabel": "Расстояние между центрами в Д, мм",
+          "mode": "short",
+          "answer": "910",
+          "accepted": [
+            "910"
+          ],
+          "match": "quantity",
+          "unit": "мм"
+        },
+        {
+          "id": "s9q3",
+          "title": "Что подойдёт для новой рамы?",
+          "explanation": "90 см между креплениями соответствуют 900 мм между отверстиями.",
+          "reviewLabel": "Что подойдёт для новой рамы?",
+          "options": [
+            "Только Д",
+            "Ни одна",
+            "Только Г",
+            "Обе"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Перед изготовлением распорки я сверю…» или «Одинаковая длина двух деталей допускает разные расстояния между отверстиями, если…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "grade": 7,
+  "lesson": 24,
+  "title": "Как блок помогает поднять декорацию?",
+  "theme": "Сила и путь при подъёме груза",
+  "summary": "Что поможет поднять всю декорацию?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_24_7_klass.docx",
+    "sha256": "9a4f956a8c020d3c086a4aa9cf91b0d1091802ec1788d86cde662c15f5c7bf91",
+    "materials": {
+      "handout-1.pdf": "2decd7de5004380537260213e3338a9d170568e5c9581a3dbe3a7daaeae50ea6",
+      "scenario.pdf": "cf7c3ad8ecb166628595e5ae3ffbfd15f908791672ad4a37ac6cb29374c13692",
+      "presentation.pdf": "95140bc6f0f65010a0798d4a0f2ef8bc858749df29c99225a77ad7be0a40eb6f",
+      "handout-1.docx": "45d0edd47ef696a5ac4cd57161dfe4e47e0ded2f593c7357a5c76ec4296493c9",
+      "presentation.pptx": "99afb0a6b30428e2726ff89bfd604e5b307506f4923282b186d50722f58c08df",
+      "scenario.docx": "9a4f956a8c020d3c086a4aa9cf91b0d1091802ec1788d86cde662c15f5c7bf91"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что поможет поднять всю декорацию?",
+      "body": "<p>В прошлом занятии рычаг помог приподнять край декорации. Теперь надо поднять её целиком на 30 см. Вес декорации на макете — 200 Н. Сравните две схемы, в которых свободный конец верёвки тянут вниз.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-1-1.svg\" alt=\"Схема к заданию «Что поможет поднять всю декорацию?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Куда движется груз, когда тянут вниз?",
+          "explanation": "Верёвка проходит через верхний блок и тянет груз вверх.",
+          "reviewLabel": "Куда движется груз, когда тянут вниз?",
+          "options": [
+            "Вверх",
+            "Остаётся на месте",
+            "Вниз"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что движется вместе с грузом?",
+      "body": "<p>У неподвижного блока колесо вращается, а его ось остаётся на месте. Верхний блок помогает изменить направление тяги. Ось подвижного блока поднимается вместе с грузом.</p>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какая ось в Б поднимается?",
+          "explanation": "Верхняя ось закреплена, нижняя связана с грузом.",
+          "reviewLabel": "Какая ось в Б поднимается?",
+          "options": [
+            "Нижняя",
+            "Верхняя",
+            "Обе"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Сколько ветвей поддерживают груз?",
+      "body": "<p>Проследите верёвку. В А найдите ветвь, на которой висит груз. В Б найдите ветви, которые тянут нижний блок вверх. Стрелками отмечены силы со стороны этих ветвей.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-3-2.svg\" alt=\"Схема к заданию «Сколько ветвей поддерживают груз?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Сколько ветвей держат груз в А?",
+          "explanation": "К грузу идёт одна ветвь.",
+          "reviewLabel": "Сколько ветвей держат груз в А?",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": ""
+        },
+        {
+          "id": "s3q2",
+          "title": "Сколько ветвей тянут нижний блок в Б вверх?",
+          "explanation": "Считай обе стороны нижнего блока, без свободного конца.",
+          "reviewLabel": "Сколько ветвей тянут нижний блок в Б вверх?",
+          "mode": "short",
+          "answer": "2",
+          "accepted": [
+            "2"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как делится нагрузка?",
+      "body": "<p>В этом макете натяжение одинаково по всей верёвке. При равномерном подъёме сумма сил вверх равна весу груза. Найдите силу тяги в обеих схемах для груза весом 200 Н.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "На сколько нужно вытянуть верёвку?",
+      "body": "<p>Длина верёвки постоянна. Когда груз поднимают, каждая поддерживающая ветвь становится короче на высоту подъёма. Настолько, насколько укоротились все эти ветви вместе, перемещается свободный конец.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Схема</th><th scope=\"col\">Поддерживающие ветви</th><th scope=\"col\">Высота подъёма, см</th></tr></thead><tbody><tr><td>А</td><td>1</td><td>30</td></tr><tr><td>Б</td><td>2</td><td>30</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Ход конца верёвки в А, см",
+          "explanation": "Одна ветвь укорачивается на 30 см.",
+          "reviewLabel": "Ход конца верёвки в А, см",
+          "mode": "short",
+          "answer": "30",
+          "accepted": [
+            "30"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        },
+        {
+          "id": "s5q2",
+          "title": "Ход конца верёвки в Б, см",
+          "explanation": "Обе ветви укорачиваются по 30 см.",
+          "reviewLabel": "Ход конца верёвки в Б, см",
+          "mode": "short",
+          "answer": "60",
+          "accepted": [
+            "60"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько ветвей поддерживают груз?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-3-2.svg\" alt=\"Схема к заданию «Сколько ветвей поддерживают груз?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что поможет поднять всю декорацию?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-1-1.svg\" alt=\"Схема к заданию «Что поможет поднять всю декорацию?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Какая схема проходит оба ограничения?",
+      "body": "<p>Привод макета может тянуть с силой не более 120 Н и перемещать свободный конец не более чем на 70 см. Проверьте отдельно силу и ход для А и Б. Запишите свой выбор до показа ответа ИИ.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Схема</th><th scope=\"col\">Поддерживающие ветви</th><th scope=\"col\">Высота подъёма, см</th></tr></thead><tbody><tr><td>А</td><td>1</td><td>30</td></tr><tr><td>Б</td><td>2</td><td>30</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какая схема подходит приводу?",
+          "explanation": "В Б требуется 100 Н и 60 см. Для А не хватает силы.",
+          "reviewLabel": "Какая схема подходит приводу?",
+          "options": [
+            "Ни одна",
+            "Б",
+            "Обе",
+            "А"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько ветвей поддерживают груз?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-3-2.svg\" alt=\"Схема к заданию «Сколько ветвей поддерживают груз?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что поможет поднять всю декорацию?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-1-1.svg\" alt=\"Схема к заданию «Что поможет поднять всю декорацию?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Достаточно ли одного условия?",
+      "body": "<p>Сначала запишите своё решение. Потом прочитайте ответ ИИ. Можно ли использовать его для решения? Покажите строку журнала или расчёт.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Схема</th><th scope=\"col\">Сила тяги, Н</th><th scope=\"col\">Ход конца, см</th></tr></thead><tbody><tr><td>А</td><td>200</td><td>30</td></tr><tr><td>Б</td><td>100</td><td>60</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Что ещё нужно проверить после сравнения сил?",
+          "explanation": "Свободный конец должен пройти 60 см при пределе 70 см.",
+          "reviewLabel": "Что ещё нужно проверить после сравнения сил?",
+          "options": [
+            "Ход верёвки",
+            "Цвет блока",
+            "Число приводов"
+          ],
+          "answer": "0"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ для проверки. «Для схемы Б в модели требуется 100 Н, это меньше предела 120 Н».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. На сколько нужно вытянуть верёвку?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Схема</th><th scope=\"col\">Поддерживающие ветви</th><th scope=\"col\">Высота подъёма, см</th></tr></thead><tbody><tr><td>А</td><td>1</td><td>30</td></tr><tr><td>Б</td><td>2</td><td>30</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Сколько ветвей поддерживают груз?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-3-2.svg\" alt=\"Схема к заданию «Сколько ветвей поддерживают груз?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что поможет поднять всю декорацию?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-1-1.svg\" alt=\"Схема к заданию «Что поможет поднять всю декорацию?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Почему выбираем схему Б?",
+      "body": "<p>Сопоставьте путь груза и ход конца верёвки. Обоснуйте выбор для привода с пределами 120 Н и 70 см.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-8-3.svg\" alt=\"Схема к заданию «Почему выбираем схему Б?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note8x0",
+          "title": "Схема и два сравнения",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Достаточно ли одного условия?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Схема</th><th scope=\"col\">Сила тяги, Н</th><th scope=\"col\">Ход конца, см</th></tr></thead><tbody><tr><td>А</td><td>200</td><td>30</td></tr><tr><td>Б</td><td>100</td><td>60</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. На сколько нужно вытянуть верёвку?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Схема</th><th scope=\"col\">Поддерживающие ветви</th><th scope=\"col\">Высота подъёма, см</th></tr></thead><tbody><tr><td>А</td><td>1</td><td>30</td></tr><tr><td>Б</td><td>2</td><td>30</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Сколько ветвей поддерживают груз?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-3-2.svg\" alt=\"Схема к заданию «Сколько ветвей поддерживают груз?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Что поможет поднять всю декорацию?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/24/fig-1-1.svg\" alt=\"Схема к заданию «Что поможет поднять всю декорацию?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Хватит ли хода для нового подъёма?",
+      "body": "<p>Другой груз весит 240 Н. Его нужно поднять на 40 см. Привод даёт до 140 Н, свободный конец может пройти до 70 см. Проверьте обе схемы.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Схема</th><th scope=\"col\">Поддерживающие ветви</th><th scope=\"col\">Высота подъёма, см</th></tr></thead><tbody><tr><td>А</td><td>1</td><td>40</td></tr><tr><td>Б</td><td>2</td><td>40</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Схема Б подходит: 120 Н меньше 140 Н. Хода 70 см хватит на подъём груза на 40 см».</blockquote><p>1. Какая сила и какой ход нужны в А? Проходит ли схема обе проверки?</p><p>2. Какая сила и какой ход нужны в Б? Проходит ли схема обе проверки?</p><p>3. Выберите подходящую схему, если она есть. Объясните ошибку ИИ.</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какой ход потребуется в Б, см?",
+          "explanation": "Две ветви укорачиваются по 40 см.",
+          "reviewLabel": "Какой ход потребуется в Б, см?",
+          "mode": "short",
+          "answer": "80",
+          "accepted": [
+            "80"
+          ],
+          "match": "quantity",
+          "unit": "см"
+        },
+        {
+          "id": "s9q2",
+          "title": "Какой вариант можно использовать?",
+          "explanation": "В А нужны 240 Н вместо доступных 140 Н. В Б ход больше предела на 10 см.",
+          "reviewLabel": "Какой вариант можно использовать?",
+          "options": [
+            "Б",
+            "Ни один",
+            "А",
+            "Оба"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «В схеме с двумя поддерживающими ветвями тянуть легче, потому что…» или «Проверяя совет ИИ о подъёме, я сопоставлю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

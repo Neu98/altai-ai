@@ -1,0 +1,376 @@
+{
+  "lesson": 3,
+  "version": "20261124-scenario-audit-v1",
+  "steps": [
+    {
+      "title": "Готовый алгоритм",
+      "slide": 3,
+      "body": "<div class=\"procedure\"><span>1. Раздели по форме</span><span>2. Внутри групп раздели по цвету</span></div>",
+      "questions": [
+        {
+          "id": "round",
+          "title": "Какие плоды круглые?",
+          "options": [
+            "К1 и К2",
+            "К1 и К3",
+            "К3 и К4"
+          ],
+          "answer": "0",
+          "explanation": "На первом шаге используем только форму: К1 и К2 круглые."
+        },
+        {
+          "id": "long",
+          "title": "Какие плоды вытянутые?",
+          "options": [
+            "К1 и К2",
+            "К2 и К4",
+            "К3 и К4"
+          ],
+          "answer": "2",
+          "explanation": "К3 и К4 имеют вытянутую форму."
+        },
+        {
+          "id": "groups",
+          "title": "Сколько групп получится после разделения по форме, затем по цвету?",
+          "options": [
+            "Две",
+            "Три",
+            "Четыре"
+          ],
+          "answer": "2",
+          "explanation": "После второго шага сочетания формы и цвета дают четыре группы."
+        }
+      ],
+      "visual": {
+        "kind": "fruits",
+        "items": [
+          {
+            "number": 1,
+            "shape": "round",
+            "color": "red",
+            "mark": null
+          },
+          {
+            "number": 2,
+            "shape": "round",
+            "color": "green",
+            "mark": null
+          },
+          {
+            "number": 3,
+            "shape": "long",
+            "color": "red",
+            "mark": null
+          },
+          {
+            "number": 4,
+            "shape": "long",
+            "color": "green",
+            "mark": null
+          }
+        ],
+        "prefix": "К"
+      }
+    },
+    {
+      "title": "Первое правило",
+      "slide": 6,
+      "body": "<p>Оба правила подходят к этим примерам. Выбери одно для проверки.</p>",
+      "questions": [
+        {
+          "id": "rule",
+          "title": "Первое правило",
+          "options": [
+            "Цвет: красные — А, зелёные — Б",
+            "Форма: круглые — А, вытянутые — Б"
+          ],
+          "answer": null
+        }
+      ],
+      "visual": {
+        "kind": "fruits",
+        "items": [
+          {
+            "number": 1,
+            "shape": "round",
+            "color": "red",
+            "mark": "А"
+          },
+          {
+            "number": 2,
+            "shape": "round",
+            "color": "red",
+            "mark": "А"
+          },
+          {
+            "number": 3,
+            "shape": "long",
+            "color": "green",
+            "mark": "Б"
+          },
+          {
+            "number": 4,
+            "shape": "long",
+            "color": "green",
+            "mark": "Б"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Первый прогноз",
+      "slide": 6,
+      "body": "Применяй своё сохранённое правило к обоим плодам. Метки пока закрыты.",
+      "questions": [
+        {
+          "id": "p5",
+          "title": "Первый прогноз для 5",
+          "options": [
+            "А",
+            "Б"
+          ],
+          "answer": null
+        },
+        {
+          "id": "p6",
+          "title": "Первый прогноз для 6",
+          "options": [
+            "А",
+            "Б"
+          ],
+          "answer": null
+        },
+        {
+          "id": "reason",
+          "title": "Как выбранное правило объясняет прогноз для плода 5?",
+          "options": null,
+          "answer": null,
+          "oral": true
+        }
+      ],
+      "showPrevious": [
+        "rule"
+      ],
+      "visual": {
+        "kind": "fruits",
+        "items": [
+          {
+            "number": 5,
+            "shape": "round",
+            "color": "green",
+            "mark": null
+          },
+          {
+            "number": 6,
+            "shape": "long",
+            "color": "red",
+            "mark": null
+          }
+        ]
+      },
+      "forecastRule": {
+        "id": "rule",
+        "values": {
+          "0": {
+            "p5": "1",
+            "p6": "0"
+          },
+          "1": {
+            "p5": "0",
+            "p6": "1"
+          }
+        }
+      }
+    },
+    {
+      "title": "Сверка с метками",
+      "slide": 7,
+      "body": "Сравни открытые метки с первыми прогнозами. Одно несовпадение — одна ошибка.",
+      "questions": [
+        {
+          "id": "errors",
+          "title": "Сколько ошибок в твоих первых прогнозах?",
+          "options": null,
+          "mode": "short",
+          "answer": "dynamic",
+          "accepted": [
+            "0",
+            "1",
+            "2"
+          ],
+          "explanation": "Считаем несовпадения каждого первого прогноза с меткой."
+        }
+      ],
+      "showPrevious": [
+        "rule",
+        "p5",
+        "p6"
+      ],
+      "visual": {
+        "kind": "fruits",
+        "items": [
+          {
+            "number": 5,
+            "shape": "round",
+            "color": "green",
+            "mark": "А"
+          },
+          {
+            "number": 6,
+            "shape": "long",
+            "color": "red",
+            "mark": "Б"
+          }
+        ]
+      },
+      "reviewPrevious": [
+        "p5",
+        "p6"
+      ],
+      "reviewTitle": "Сравнение первых прогнозов с метками"
+    },
+    {
+      "title": "Уточнённое правило",
+      "slide": 8,
+      "body": "Уточни правило с учётом новых примеров и предыдущей проверки.",
+      "questions": [
+        {
+          "id": "revised",
+          "title": "Уточнённое правило",
+          "options": [
+            "Круглые — А, вытянутые — Б",
+            "Красные — А, зелёные — Б"
+          ],
+          "answer": "0",
+          "oral": false,
+          "explanation": "Жёлтые плоды относятся к разным группам. С учётом всех меток подходит форма: круглые — А, вытянутые — Б."
+        },
+        {
+          "id": "newtest",
+          "title": "Почему для новой проверки нужны плоды с ещё неизвестными метками?",
+          "options": null,
+          "answer": null,
+          "oral": true
+        }
+      ],
+      "showPrevious": [
+        "rule"
+      ],
+      "visual": {
+        "kind": "fruits",
+        "items": [
+          {
+            "number": 7,
+            "shape": "round",
+            "color": "yellow",
+            "mark": "А"
+          },
+          {
+            "number": 8,
+            "shape": "long",
+            "color": "yellow",
+            "mark": "Б"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Новая проверка",
+      "slide": 10,
+      "body": "Применяй уточнённое правило к новым плодам. Их метки ещё закрыты.",
+      "questions": [
+        {
+          "id": "p9",
+          "title": "Группа плода 9",
+          "options": [
+            "А",
+            "Б"
+          ],
+          "answer": "0",
+          "explanation": "У круглого плода по уточнённому правилу группа А."
+        },
+        {
+          "id": "p10",
+          "title": "Группа плода 10",
+          "options": [
+            "А",
+            "Б"
+          ],
+          "answer": "1",
+          "explanation": "У вытянутого плода по уточнённому правилу группа Б."
+        },
+        {
+          "id": "whynew",
+          "title": "Почему эти плоды подходят для проверки?",
+          "options": [
+            "Метки уже использовались",
+            "Метки ещё не видели и не использовали для уточнения",
+            "Синий цвет гарантирует правильность"
+          ],
+          "answer": "1",
+          "explanation": "Метки новых плодов не участвовали в уточнении правила."
+        }
+      ],
+      "showPrevious": [
+        "revised"
+      ],
+      "visual": {
+        "kind": "fruits",
+        "items": [
+          {
+            "number": 9,
+            "shape": "round",
+            "color": "blue",
+            "mark": null
+          },
+          {
+            "number": 10,
+            "shape": "long",
+            "color": "blue",
+            "mark": null
+          }
+        ]
+      },
+      "deferFeedback": true
+    },
+    {
+      "title": "Сверь новую проверку",
+      "slide": 11,
+      "body": "<p>Совпадение относится к этим двум плодам. Для более общего вывода нужны новые проверки.</p>",
+      "questions": [],
+      "reviewPrevious": [
+        "p9",
+        "p10",
+        "whynew"
+      ],
+      "reviewTitle": "Твои прогнозы и основание проверки"
+    },
+    {
+      "title": "Мой итог",
+      "slide": 12,
+      "body": "",
+      "questions": [
+        {
+          "id": "reflection",
+          "title": "Теперь я могу объяснить… Мне ещё нужно разобраться…",
+          "options": null,
+          "answer": null,
+          "oral": true,
+          "prompts": [
+            "Теперь я могу объяснить, зачем нужны новые примеры…",
+            "Мне ещё нужна помощь, чтобы…",
+            "Для меня главным оказалось…"
+          ]
+        },
+        {
+          "id": "noteFinal",
+          "title": "Мой вывод. Что я могу объяснить на примере из этого урока?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ]
+    }
+  ]
+}

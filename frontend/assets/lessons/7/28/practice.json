@@ -1,0 +1,283 @@
+{
+  "grade": 7,
+  "lesson": 28,
+  "title": "Какой затратит меньше энергии на тот же подъём?",
+  "theme": "Полезная работа и расход энергии",
+  "summary": "Хватит ли знать, кто быстрее?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_28_7_klass.docx",
+    "sha256": "c04ccde4e34d7c8a8130c696ebca97a1f718e6e42b5af86e3abf5457d9d2cf27",
+    "materials": {
+      "handout-1.pdf": "d5758d44481d89c3eb7eb0662d14a63633ddde2052f51c62d6ec7038b8def306",
+      "scenario.pdf": "cac14b2a71f74fdf1ef3978e6462cf079955586738e78ee679c7c9643bd15c4b",
+      "presentation.pdf": "5bc9ec02f1ed7f0fba6e069e6310c52de08c7fc1b55d9a73d53e506cd0671bc8",
+      "handout-1.docx": "a3d2cf1954c0cd47f0f04bcd355a175a5759dc08079739ca7da5a31217f405a2",
+      "presentation.pptx": "46a8feea3027877bc3be95568a1b40720dee63f8f364051fcbae85d31a7d174a",
+      "scenario.docx": "c04ccde4e34d7c8a8130c696ebca97a1f718e6e42b5af86e3abf5457d9d2cf27"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Хватит ли знать, кто быстрее?",
+      "body": "<p>В пункте выдачи подъёмники А и Б поднимают коробку весом 200 Н на одну полку. А выполняет подъём за 10 с, Б — за 15 с. Теперь сотрудникам важно узнать, какой подъёмник тратит меньше энергии за один подъём.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-1-1.svg\" alt=\"Схема к заданию «Хватит ли знать, кто быстрее?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Хватит ли двух значений времени для сравнения расхода?",
+          "explanation": "За одну секунду двигатели могут потреблять разное количество энергии.",
+          "reviewLabel": "Хватит ли двух значений времени для сравнения расхода?",
+          "options": [
+            "Нет",
+            "Да"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Куда идёт энергия от источника?",
+      "body": "<p>Часть энергии из источника идёт на подъём коробки. Часть энергии может пойти, например, на нагрев двигателя, движущихся деталей и окружающей среды. Полезную работу найдите по весу груза и высоте подъёма.</p>",
+      "questions": [
+        {
+          "id": "note2x0",
+          "title": "Полезная работа",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        },
+        {
+          "id": "note2x1",
+          "title": "Пример других затрат",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Сколько энергии затрачено за один подъём?",
+      "body": "<p>Счётчик показывает накопленную энергию. Чтобы узнать расход за подъём, из показания после подъёма вычтите показание до подъёма.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-3-2.svg\" alt=\"Схема к заданию «Сколько энергии затрачено за один подъём?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Расход А, Дж",
+          "explanation": "Вычти 1200 из 1700.",
+          "reviewLabel": "Расход А, Дж",
+          "mode": "short",
+          "answer": "500",
+          "accepted": [
+            "500"
+          ],
+          "match": "quantity",
+          "unit": "Дж"
+        },
+        {
+          "id": "s3q2",
+          "title": "Расход Б, Дж",
+          "explanation": "Из 2200 вычти 1800.",
+          "reviewLabel": "Расход Б, Дж",
+          "mode": "short",
+          "answer": "400",
+          "accepted": [
+            "400"
+          ],
+          "match": "quantity",
+          "unit": "Дж"
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Чем расход отличается от полезной работы?",
+      "body": "<p>Из затраченной энергии вычтите полезную работу. Узнайте, сколько энергии у каждого подъёмника пришлось на остальные процессы.</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "Какая доля энергии пошла на подъём?",
+      "body": "<p>Разделите полезную работу на затраченную энергию. Чтобы выразить КПД в процентах, умножьте полученное число на 100 и поставьте знак процента.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Полезная работа, Дж</th><th scope=\"col\">Затраченная энергия, Дж</th></tr></thead><tbody><tr><td>А</td><td>300</td><td>500</td></tr><tr><td>Б</td><td>300</td><td>400</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "КПД А при полезной работе 300 Дж, %",
+          "explanation": "300 Дж составляют три пятых от 500 Дж.",
+          "reviewLabel": "КПД А при полезной работе 300 Дж, %",
+          "mode": "short",
+          "answer": "60",
+          "accepted": [
+            "60"
+          ],
+          "match": "quantity",
+          "unit": "%"
+        },
+        {
+          "id": "s5q2",
+          "title": "КПД Б при той же полезной работе, %",
+          "explanation": "300 Дж составляют три четверти от 400 Дж.",
+          "reviewLabel": "КПД Б при той же полезной работе, %",
+          "mode": "short",
+          "answer": "75",
+          "accepted": [
+            "75"
+          ],
+          "match": "quantity",
+          "unit": "%"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько энергии затрачено за один подъём?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-3-2.svg\" alt=\"Схема к заданию «Сколько энергии затрачено за один подъём?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Хватит ли знать, кто быстрее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-1-1.svg\" alt=\"Схема к заданию «Хватит ли знать, кто быстрее?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Как выбор зависит от задачи?",
+      "body": "<p>Подготовьте две рекомендации сотрудникам пункта выдачи. Сначала выберите подъёмник, если важнее закончить быстрее. Затем выберите подъёмник, если важнее сэкономить энергию за один подъём.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Полезная работа, Дж</th><th scope=\"col\">Затраченная энергия, Дж</th></tr></thead><tbody><tr><td>А</td><td>300</td><td>500</td></tr><tr><td>Б</td><td>300</td><td>400</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой подъёмник экономит энергию за один подъём?",
+          "explanation": "Для одной работы Б потребляет 400 Дж, А — 500 Дж.",
+          "reviewLabel": "Какой подъёмник экономит энергию за один подъём?",
+          "options": [
+            "Одинаково",
+            "А",
+            "Б"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Сколько энергии затрачено за один подъём?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-3-2.svg\" alt=\"Схема к заданию «Сколько энергии затрачено за один подъём?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Хватит ли знать, кто быстрее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-1-1.svg\" alt=\"Схема к заданию «Хватит ли знать, кто быстрее?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Можно ли по времени определить расход?",
+      "body": "<p>Сначала запишите своё решение. Затем прочитайте ответ ИИ. Можно ли принять вывод? Укажите проверяемое основание и границы вывода.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Время, с</th><th scope=\"col\">Работа, Дж</th><th scope=\"col\">Затраты, Дж</th><th scope=\"col\">КПД</th></tr></thead><tbody><tr><td>А</td><td>10</td><td>300</td><td>500</td><td>60 %</td></tr><tr><td>Б</td><td>15</td><td>300</td><td>400</td><td>75 %</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "На сколько джоулей меньше потратил более экономный подъёмник?",
+          "explanation": "Сравни расходы за один подъём, 500 и 400 Дж.",
+          "reviewLabel": "На сколько джоулей меньше потратил более экономный подъёмник?",
+          "mode": "short",
+          "answer": "100",
+          "accepted": [
+            "100"
+          ],
+          "match": "quantity",
+          "unit": ""
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ. «А закончил подъём за 10 секунд, Б — за 15. А работал меньше времени, поэтому затратил меньше энергии».</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. Какая доля энергии пошла на подъём?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Полезная работа, Дж</th><th scope=\"col\">Затраченная энергия, Дж</th></tr></thead><tbody><tr><td>А</td><td>300</td><td>500</td></tr><tr><td>Б</td><td>300</td><td>400</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Сколько энергии затрачено за один подъём?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-3-2.svg\" alt=\"Схема к заданию «Сколько энергии затрачено за один подъём?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Хватит ли знать, кто быстрее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-1-1.svg\" alt=\"Схема к заданию «Хватит ли знать, кто быстрее?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что выбрать, если ждать можно только 12 секунд?",
+      "body": "<p>Примите решение для выставки. Подъём укладывается в 12 с. Среди подходящих выберите вариант с меньшим расходом энергии. Напишите обоснование в выбранном порядке.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-8-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-8-3.svg\" alt=\"Схема к заданию «Что выбрать, если ждать можно только 12 секунд?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Кто уложится в 12 секунд?",
+          "explanation": "А закончит за 10 с, а Б потребуется 15 с.",
+          "reviewLabel": "Кто уложится в 12 секунд?",
+          "options": [
+            "Только А",
+            "Только Б",
+            "Оба"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 7. Можно ли по времени определить расход?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Время, с</th><th scope=\"col\">Работа, Дж</th><th scope=\"col\">Затраты, Дж</th><th scope=\"col\">КПД</th></tr></thead><tbody><tr><td>А</td><td>10</td><td>300</td><td>500</td><td>60 %</td></tr><tr><td>Б</td><td>15</td><td>300</td><td>400</td><td>75 %</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 5. Какая доля энергии пошла на подъём?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Полезная работа, Дж</th><th scope=\"col\">Затраченная энергия, Дж</th></tr></thead><tbody><tr><td>А</td><td>300</td><td>500</td></tr><tr><td>Б</td><td>300</td><td>400</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Сколько энергии затрачено за один подъём?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-3-2.svg\" alt=\"Схема к заданию «Сколько энергии затрачено за один подъём?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Хватит ли знать, кто быстрее?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/7/28/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/7/28/fig-1-1.svg\" alt=\"Схема к заданию «Хватит ли знать, кто быстрее?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Две рекомендации для другого подъёма",
+      "body": "<p>В и Г поднимают груз весом 180 Н на 1 м, как в испытании на прошлом занятии. Сравните расход и время по журналу. Проверьте вывод ИИ.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Подъёмник</th><th scope=\"col\">Время, с</th><th scope=\"col\">До подъёма, Дж</th><th scope=\"col\">После подъёма, Дж</th></tr></thead><tbody><tr><td>В</td><td>9</td><td>2100</td><td>2400</td></tr><tr><td>Г</td><td>12</td><td>2700</td><td>2925</td></tr></tbody></table></div><blockquote>Ответ ИИ. «Итоговое показание В — 2400 Дж, у Г — 2925 Дж. В затратил меньше энергии».</blockquote><p>1. Сколько энергии затратил на подъём каждый?</p><p>2. Кого выбрать для скорости и кого для экономии энергии? Укажите числа.</p><p>3. Что следовало сравнить ИИ, чтобы проверить расход за один подъём?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Расход В, Дж",
+          "explanation": "Счётчик уже показывал 2100 Дж до подъёма.",
+          "reviewLabel": "Расход В, Дж",
+          "mode": "short",
+          "answer": "300",
+          "accepted": [
+            "300"
+          ],
+          "match": "quantity",
+          "unit": "Дж"
+        },
+        {
+          "id": "s9q2",
+          "title": "Расход Г, Дж",
+          "explanation": "Из 2925 Дж вычти начальные 2700 Дж.",
+          "reviewLabel": "Расход Г, Дж",
+          "mode": "short",
+          "answer": "225",
+          "accepted": [
+            "225"
+          ],
+          "match": "quantity",
+          "unit": "Дж"
+        },
+        {
+          "id": "s9q3",
+          "title": "Кого выбрать для скорости, а кого для экономии?",
+          "explanation": "В справился за 9 с вместо 12 с, но Г потратил на 75 Дж меньше.",
+          "reviewLabel": "Кого выбрать для скорости, а кого для экономии?",
+          "options": [
+            "В для скорости, Г для экономии",
+            "В для обеих задач",
+            "Г для скорости, В для экономии"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите одну фразу. «Чтобы узнать расход энергии за подъём, я…» или «Прежде чем выбрать подъёмник, я уточню…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

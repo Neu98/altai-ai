@@ -1,0 +1,254 @@
+{
+  "grade": 8,
+  "lesson": 24,
+  "title": "«Наушники убирают любой шум». Что останется слышно?",
+  "theme": "Ослабление шума и особенности речи",
+  "summary": "Станет ли тихо, если включить шумоподавление?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_24_8_klass.docx",
+    "sha256": "a0c20db9ee72eb6ebc3d8fcff5122bd7d69edd370e53088aa7e8fc0155d1d496",
+    "materials": {
+      "handout-1.pdf": "8ae6fd793484b83b9c4045c80bd7ebcc0093af8e4e45513bc066db13d1d4d141",
+      "scenario.pdf": "7273c285edfcbb31b6e9da09ca05235473bbc4b2744a473386e06bb5f1ec33e0",
+      "presentation.pdf": "92d7e9fbe7edd1c73077dd9556bc8254fcb146d155564fc8171922afd6302f8d",
+      "handout-1.docx": "e68582674a658cceb46d97fa51c7c03c53d7c8176df9e52a1c2e14a1403e0a4d",
+      "presentation.pptx": "8206a78a518c24ce39372b2eb3884761c4a86b830c32bed84d2fb599c16268a9",
+      "scenario.docx": "a0c20db9ee72eb6ebc3d8fcff5122bd7d69edd370e53088aa7e8fc0155d1d496"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Станет ли тихо, если включить шумоподавление?",
+      "body": "<p>Ребята готовятся к викторине в школьной библиотеке. Слышен гул вентиляции, а за соседним столом кто-то говорит. В обзоре обещают «Эти наушники убирают любой шум». Проверьте, что останется слышно при включённом режиме.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-1-1.svg\" alt=\"Схема к заданию «Станет ли тихо, если включить шумоподавление?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note1x0",
+          "title": "Прогноз для гула и голоса",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Как добавленный звук может ослабить гул?",
+      "body": "<p>Чашки наушников частично ослабляют звук уже при надевании. При включении активного режима микрофоны улавливают внешний звук. Динамик добавляет рассчитанный сигнал. Если в одной точке сжатие воздуха от одной волны совпало с разрежением от другой, суммарное колебание может стать меньше.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-2-2.svg\" alt=\"Схема к заданию «Как добавленный звук может ослабить гул?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Какие колебания могут частично компенсировать гул?",
+          "explanation": "При сложении противоположных отклонений их величина уменьшается.",
+          "reviewLabel": "Какие колебания могут частично компенсировать гул?",
+          "options": [
+            "Противоположные исходным",
+            "Совпадающие с исходными"
+          ],
+          "answer": "0"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что нужно сохранить одинаковым?",
+      "body": "<p>В архиве микрофон находится на макете уха под чашкой наушников. Выберите пару, по которой можно проверить, что изменилось именно при включении режима.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Первая запись</th><th scope=\"col\">Вторая запись</th></tr></thead><tbody><tr><td>1</td><td>Гул. Те же наушники, режим выключен</td><td>Тот же гул. Те же наушники, режим включён</td></tr><tr><td>2</td><td>Гул. Наушники сняты</td><td>Тот же гул. Наушники надеты, режим включён</td></tr><tr><td>3</td><td>Гул. Режим выключен</td><td>Фраза. Режим включён</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "В какой паре менялся только режим?",
+          "explanation": "Во второй паре ещё и надели наушники, в третьей сменили звук.",
+          "reviewLabel": "Номер пары, где менялся только режим",
+          "mode": "short",
+          "answer": "1",
+          "accepted": [
+            "1"
+          ],
+          "match": "quantity",
+          "unit": "",
+          "picks": [
+            "1",
+            "2",
+            "3"
+          ],
+          "pickPrefix": "Пара "
+        }
+      ],
+      "slide": "4"
+    },
+    {
+      "screen": 4,
+      "title": "Как провести такое же сравнение для речи?",
+      "body": "<p>Условия для гула определены. Теперь составьте сопоставимую пару для фразы «Сбор после второго урока».</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "5"
+    },
+    {
+      "screen": 5,
+      "title": "На сколько децибел снизился каждый звук?",
+      "body": "<p>Гул и фразу записывали отдельно. В каждой паре сравнивали один и тот же звуковой фрагмент на макете уха. Чтобы найти ослабление, вычтите из показания с выключенным режимом показание с включённым режимом.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Фрагмент</th><th scope=\"col\">Режим выключен, дБ</th><th scope=\"col\">Режим включён, дБ</th><th scope=\"col\">Заметка при включённом режиме</th></tr></thead><tbody><tr><td>А. Гул</td><td>62</td><td>44</td><td>Слабый гул слышен</td></tr><tr><td>Б. Фраза</td><td>62</td><td>56</td><td>Слышны отдельные слова</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Ослабление гула, дБ",
+          "explanation": "Разность равна 62 − 44.",
+          "reviewLabel": "Ослабление гула, дБ",
+          "mode": "short",
+          "answer": "18",
+          "accepted": [
+            "18"
+          ],
+          "match": "quantity",
+          "unit": "дБ"
+        },
+        {
+          "id": "s5q2",
+          "title": "Ослабление речи, дБ",
+          "explanation": "Разность равна 62 − 56.",
+          "reviewLabel": "Ослабление речи, дБ",
+          "mode": "short",
+          "answer": "6",
+          "accepted": [
+            "6"
+          ],
+          "match": "quantity",
+          "unit": "дБ"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что нужно сохранить одинаковым?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Первая запись</th><th scope=\"col\">Вторая запись</th></tr></thead><tbody><tr><td>1</td><td>Гул. Те же наушники, режим выключен</td><td>Тот же гул. Те же наушники, режим включён</td></tr><tr><td>2</td><td>Гул. Наушники сняты</td><td>Тот же гул. Наушники надеты, режим включён</td></tr><tr><td>3</td><td>Гул. Режим выключен</td><td>Фраза. Режим включён</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Как добавленный звук может ослабить гул?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-2-2.svg\" alt=\"Схема к заданию «Как добавленный звук может ослабить гул?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Станет ли тихо, если включить шумоподавление?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-1-1.svg\" alt=\"Схема к заданию «Станет ли тихо, если включить шумоподавление?». Открыть крупнее\"></a></figure></details>",
+      "slide": "6"
+    },
+    {
+      "screen": 6,
+      "title": "Что ещё слышно после включения?",
+      "body": "<p>Посмотрите на остаточный уровень и последнюю колонку журнала. Запишите отдельно, что измерил прибор и что отметил слушатель.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Фрагмент</th><th scope=\"col\">Режим выключен, дБ</th><th scope=\"col\">Режим включён, дБ</th><th scope=\"col\">Заметка при включённом режиме</th></tr></thead><tbody><tr><td>А. Гул</td><td>62</td><td>44</td><td>Слабый гул слышен</td></tr><tr><td>Б. Фраза</td><td>62</td><td>56</td><td>Слышны отдельные слова</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s6q1",
+          "title": "Какой источник подскажет, различил ли слушатель слова?",
+          "explanation": "Уровень не сообщает, что разобрал слушатель.",
+          "reviewLabel": "Какой источник подскажет, различил ли слушатель слова?",
+          "options": [
+            "Начальный уровень гула",
+            "Только число децибел",
+            "Заметка о прослушивании"
+          ],
+          "answer": "2"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что нужно сохранить одинаковым?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Первая запись</th><th scope=\"col\">Вторая запись</th></tr></thead><tbody><tr><td>1</td><td>Гул. Те же наушники, режим выключен</td><td>Тот же гул. Те же наушники, режим включён</td></tr><tr><td>2</td><td>Гул. Наушники сняты</td><td>Тот же гул. Наушники надеты, режим включён</td></tr><tr><td>3</td><td>Гул. Режим выключен</td><td>Фраза. Режим включён</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Как добавленный звук может ослабить гул?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-2-2.svg\" alt=\"Схема к заданию «Как добавленный звук может ослабить гул?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Станет ли тихо, если включить шумоподавление?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-1-1.svg\" alt=\"Схема к заданию «Станет ли тихо, если включить шумоподавление?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 7,
+      "title": "Какую часть обещания подтверждают записи?",
+      "body": "<p>Сначала сформулируйте собственный ответ для ребят в библиотеке. Затем проверьте ответы ИИ. Используйте и изменения уровня, и заметки о прослушивании.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Фрагмент</th><th scope=\"col\">Режим выключен, дБ</th><th scope=\"col\">Режим включён, дБ</th><th scope=\"col\">Заметка при включённом режиме</th></tr></thead><tbody><tr><td>А. Гул</td><td>62</td><td>44</td><td>Слабый гул слышен</td></tr><tr><td>Б. Фраза</td><td>62</td><td>56</td><td>Слышны отдельные слова</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Можно ли перенести ослабление гула на речь?",
+          "explanation": "У речи и гула получились разные изменения.",
+          "reviewLabel": "Можно ли перенести ослабление гула на речь?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ 1. «Гул ослаб на 18 дБ, речь — на 6 дБ. Отдельные слова слышны. Для библиотеки нужно отдельно проверить режим, когда оба звука идут одновременно.»</blockquote><blockquote>Ответ ИИ 2. «В записи режим ослабил гул на 18 дБ. Если сработало подавление шума, этот результат можно применить и к голосу. Библиотечный разговор за пределами наушников слушатель уже не различит.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что нужно сохранить одинаковым?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Первая запись</th><th scope=\"col\">Вторая запись</th></tr></thead><tbody><tr><td>1</td><td>Гул. Те же наушники, режим выключен</td><td>Тот же гул. Те же наушники, режим включён</td></tr><tr><td>2</td><td>Гул. Наушники сняты</td><td>Тот же гул. Наушники надеты, режим включён</td></tr><tr><td>3</td><td>Гул. Режим выключен</td><td>Фраза. Режим включён</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Как добавленный звук может ослабить гул?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-2-2.svg\" alt=\"Схема к заданию «Как добавленный звук может ослабить гул?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Станет ли тихо, если включить шумоподавление?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-1-1.svg\" alt=\"Схема к заданию «Станет ли тихо, если включить шумоподавление?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8–9"
+    },
+    {
+      "screen": 8,
+      "title": "Что осталось слышно в смешанной записи?",
+      "body": "<p>Открыта заметка о записи, где при включённом режиме гул и фраза звучали одновременно. Слушателю заранее не показывали текст. В заметке указано «Гул слышен слабо. Различил слова “после” и “урока”».</p>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "С чем сравнить смешанную запись?",
+          "explanation": "Чтобы проверить режим, сохраняем сочетание звуков.",
+          "reviewLabel": "С чем сравнить смешанную запись?",
+          "options": [
+            "С той же смесью при выключенном режиме",
+            "Только с гулом",
+            "С другой фразой без гула"
+          ],
+          "answer": "0"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 5. На сколько децибел снизился каждый звук?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Фрагмент</th><th scope=\"col\">Режим выключен, дБ</th><th scope=\"col\">Режим включён, дБ</th><th scope=\"col\">Заметка при включённом режиме</th></tr></thead><tbody><tr><td>А. Гул</td><td>62</td><td>44</td><td>Слабый гул слышен</td></tr><tr><td>Б. Фраза</td><td>62</td><td>56</td><td>Слышны отдельные слова</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 3. Что нужно сохранить одинаковым?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Пара</th><th scope=\"col\">Первая запись</th><th scope=\"col\">Вторая запись</th></tr></thead><tbody><tr><td>1</td><td>Гул. Те же наушники, режим выключен</td><td>Тот же гул. Те же наушники, режим включён</td></tr><tr><td>2</td><td>Гул. Наушники сняты</td><td>Тот же гул. Наушники надеты, режим включён</td></tr><tr><td>3</td><td>Гул. Режим выключен</td><td>Фраза. Режим включён</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Как добавленный звук может ослабить гул?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-2-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-2-2.svg\" alt=\"Схема к заданию «Как добавленный звук может ослабить гул?». Открыть крупнее\"></a></figure></details><details class=\"case-reference\"><summary>Экран 1. Станет ли тихо, если включить шумоподавление?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/24/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/24/fig-1-1.svg\" alt=\"Схема к заданию «Станет ли тихо, если включить шумоподавление?». Открыть крупнее\"></a></figure></details>",
+      "slide": "10"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли по начальному уровню предсказать результат?",
+      "body": "<p>В новом обзоре отдельно сравнили гул вентилятора и короткий стук по столу. Каждый фрагмент записали дважды при тех же настройках и положении наушников. Менялся только режим. ИИ написал «Оба звука начинались с 60 дБ, значит, режим одинаково справился с обоими».</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Фрагмент</th><th scope=\"col\">Режим выключен, дБ</th><th scope=\"col\">Режим включён, дБ</th><th scope=\"col\">Заметка при включённом режиме</th></tr></thead><tbody><tr><td>К. Гул вентилятора</td><td>60</td><td>45</td><td>Слышен слабый гул</td></tr><tr><td>Л. Стук по столу</td><td>60</td><td>57</td><td>Слышны отдельные удары</td></tr></tbody></table></div><p>1. На сколько децибел ослаб каждый звук?</p><p>2. Проверьте вывод ИИ. Что осталось слышно после включения режима?</p><p>3. Какие две записи запросите, чтобы проверить, слышны ли слова на фоне этого вентилятора? Что отметите в журнале?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Ослабление гула вентилятора, дБ",
+          "explanation": "Вычти 45 из 60.",
+          "reviewLabel": "Ослабление гула вентилятора, дБ",
+          "mode": "short",
+          "answer": "15",
+          "accepted": [
+            "15"
+          ],
+          "match": "quantity",
+          "unit": "дБ"
+        },
+        {
+          "id": "s9q2",
+          "title": "Ослабление стука, дБ",
+          "explanation": "Вычти 57 из 60.",
+          "reviewLabel": "Ослабление стука, дБ",
+          "mode": "short",
+          "answer": "3",
+          "accepted": [
+            "3"
+          ],
+          "match": "quantity",
+          "unit": "дБ"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "11–12"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Проверяя обещание о шумоподавлении, я сравню…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "13"
+    }
+  ]
+}

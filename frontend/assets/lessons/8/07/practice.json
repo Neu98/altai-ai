@@ -1,0 +1,251 @@
+{
+  "grade": 8,
+  "lesson": 7,
+  "title": "На ночном видео лиса или собака?",
+  "theme": "Признаки животного на ночной съёмке",
+  "summary": "Что видно у ограды?",
+  "version": "20261214-v1",
+  "source": {
+    "file": "Scenario_07_8_klass.docx",
+    "sha256": "dcf989295ed26d0ea8455e6b80f4a0bfdecb285574a44037d20b5430f892994f",
+    "materials": {
+      "handout-1.pdf": "cd1369c58607a259ff8ee1688e0c18340cb6a3620ba637684bcdbdd313330ca6",
+      "scenario.pdf": "7cc3b4e1b107d87c17605d7c534c8e248dbb9153e85610362100ed22d1d1f2de",
+      "presentation.pdf": "d2f7747d63ee28cf3e4571d55655d2ad9e7344cb1bfe42f192e8e3d0c1a22e20",
+      "handout-1.docx": "f939b9c968841e1d10723a036b65a7dee6b44986550ed8a6da1c7403e842ac9c",
+      "presentation.pptx": "5f148d6020885e14656813d9f0196f586661fae2eeb1cee76ecceed7d070f68b",
+      "scenario.docx": "dcf989295ed26d0ea8455e6b80f4a0bfdecb285574a44037d20b5430f892994f"
+    }
+  },
+  "steps": [
+    {
+      "screen": 1,
+      "title": "Что видно у ограды?",
+      "body": "<p>В учебном школьном чате опубликовали ночной кадр. Автор спрашивает «У ограды была лиса?» Перед ответом найдите один различимый признак и одну скрытую деталь.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-1-1.svg\" alt=\"Схема к заданию «Что видно у ограды?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s1q1",
+          "title": "Какая деталь на первом кадре видна отчётливо?",
+          "explanation": "Часть морды за столбом, а хвост частично за кустом.",
+          "reviewLabel": "Какая деталь на первом кадре видна отчётливо?",
+          "options": [
+            "Весь хвост",
+            "Вся морда",
+            "Острые уши"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "2"
+    },
+    {
+      "screen": 2,
+      "title": "Что общего у лисицы и некоторых собак?",
+      "body": "<p>Сравните обыкновенную лисицу с примером домашней собаки. У разных собак форма ушей, морды и хвоста различается. В записи есть только оттенки серого. Светлый участок показывает яркость на этом кадре, а цвет шерсти остаётся неизвестным.</p><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Обыкновенная лисица</th><th scope=\"col\">Домашняя собака. Пример — финский шпиц</th></tr></thead><tbody><tr><td>Уши и морда</td><td>Острые уши, вытянутая узкая морда</td><td>Стоячие острые уши, заострённая морда</td></tr><tr><td>Хвост</td><td>Длинный, пушистый</td><td>Пушистый, загибается над спиной</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s2q1",
+          "title": "Что показывает светлый участок на серой записи?",
+          "explanation": "Одинаковая яркость может соответствовать разным цветам.",
+          "reviewLabel": "Что показывает светлый участок на серой записи?",
+          "options": [
+            "Вид животного",
+            "Относительную яркость",
+            "Белый цвет шерсти"
+          ],
+          "answer": "1"
+        }
+      ],
+      "slide": "3"
+    },
+    {
+      "screen": 3,
+      "title": "Что добавляют кадры Б и В?",
+      "body": "<p>На кадрах А, Б и В один зверь. Для каждого признака укажите, где он виден лучше всего. Опишите наблюдение. Если деталь скрыта или размыта, отметьте это.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-3-2.svg\" alt=\"Схема к заданию «Что добавляют кадры Б и В?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Буква кадра</th><th scope=\"col\">Что видно или почему трудно описать</th></tr></thead><tbody><tr><td>Уши</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Морда</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Хвост</td><td>Вписать</td><td>Вписать</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s3q1",
+          "title": "Где лучше видна форма морды?",
+          "explanation": "На Б виден вытянутый узкий контур морды.",
+          "reviewLabel": "Где лучше видна форма морды?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "s3q2",
+          "title": "Где лучше виден кончик хвоста?",
+          "explanation": "На В различим длинный хвост со светлым кончиком.",
+          "reviewLabel": "Где лучше виден кончик хвоста?",
+          "options": [
+            "А",
+            "Б",
+            "В"
+          ],
+          "answer": "2"
+        }
+      ],
+      "slide": "4–5"
+    },
+    {
+      "screen": 4,
+      "title": "Где наблюдение, а где вывод?",
+      "body": "<p>Сравните фразы «На Б видны острые уши» и «На Б точно лиса». Какую из них можно проверить, просто посмотрев на кадр?</p>",
+      "questions": [
+        {
+          "id": "oral4",
+          "title": "Обсуждение в классе",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "pause": true,
+      "slide": "6"
+    },
+    {
+      "screen": 5,
+      "title": "Какой кадр запросить?",
+      "body": "<p>Выберите материал для первой проверки. Г — увеличенный кадр А с тем же столбом перед мордой. Д — кадр второй камеры, где тот же зверь целиком виден сбоку. Укажите, какой признак удастся проверить по выбранному материалу.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-3-2.svg\" alt=\"Схема к заданию «Что добавляют кадры Б и В?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Буква кадра</th><th scope=\"col\">Что видно или почему трудно описать</th></tr></thead><tbody><tr><td>Уши</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Морда</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Хвост</td><td>Вписать</td><td>Вписать</td></tr></tbody></table></div>",
+      "questions": [
+        {
+          "id": "s5q1",
+          "title": "Что запросить, чтобы увидеть зверя целиком?",
+          "explanation": "Увеличение А не уберёт столб.",
+          "reviewLabel": "Что запросить, чтобы увидеть зверя целиком?",
+          "options": [
+            "Г",
+            "Д"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 2. Что общего у лисицы и некоторых собак?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Обыкновенная лисица</th><th scope=\"col\">Домашняя собака. Пример — финский шпиц</th></tr></thead><tbody><tr><td>Уши и морда</td><td>Острые уши, вытянутая узкая морда</td><td>Стоячие острые уши, заострённая морда</td></tr><tr><td>Хвост</td><td>Длинный, пушистый</td><td>Пушистый, загибается над спиной</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что видно у ограды?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-1-1.svg\" alt=\"Схема к заданию «Что видно у ограды?». Открыть крупнее\"></a></figure></details>",
+      "slide": "7"
+    },
+    {
+      "screen": 6,
+      "title": "Что изменилось после проверки?",
+      "body": "<p>Сравните оба материала. Скажите, что удалось проверить по полному кадру и как теперь следует ответить в чате.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-6-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-6-3.svg\" alt=\"Схема к заданию «Что изменилось после проверки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "note6x0",
+          "title": "Что добавил Д?",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        },
+        {
+          "id": "note6x1",
+          "title": "Мой ответ для чата",
+          "mode": "write",
+          "answer": null,
+          "optional": true,
+          "hint": "Можно ответить устно или записать свою мысль для самопроверки."
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что добавляют кадры Б и В?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-3-2.svg\" alt=\"Схема к заданию «Что добавляют кадры Б и В?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Буква кадра</th><th scope=\"col\">Что видно или почему трудно описать</th></tr></thead><tbody><tr><td>Уши</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Морда</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Хвост</td><td>Вписать</td><td>Вписать</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Что общего у лисицы и некоторых собак?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Обыкновенная лисица</th><th scope=\"col\">Домашняя собака. Пример — финский шпиц</th></tr></thead><tbody><tr><td>Уши и морда</td><td>Острые уши, вытянутая узкая морда</td><td>Стоячие острые уши, заострённая морда</td></tr><tr><td>Хвост</td><td>Длинный, пушистый</td><td>Пушистый, загибается над спиной</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что видно у ограды?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-1-1.svg\" alt=\"Схема к заданию «Что видно у ограды?». Открыть крупнее\"></a></figure></details>",
+      "slide": "8"
+    },
+    {
+      "screen": 7,
+      "title": "Какой ответ ИИ опирается на кадры?",
+      "body": "<p>Сначала напишите свой вывод. Затем прочитайте два ответа помощника. Для каждого найдите наблюдение, ссылку на кадр и вывод о животном.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-6-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-6-3.svg\" alt=\"Схема к заданию «Что изменилось после проверки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s7q1",
+          "title": "Какой вывод выходит за пределы данных?",
+          "explanation": "Оттенки серого не позволяют установить цвет шерсти.",
+          "reviewLabel": "Какой вывод выходит за пределы данных?",
+          "options": [
+            "На Б морда узкая",
+            "На В хвост длинный",
+            "Кончик хвоста белый"
+          ],
+          "answer": "2"
+        }
+      ],
+      "revealContent": "<blockquote>Ответ ИИ А. «На Б видна узкая морда, на В — длинный пушистый хвост. На Д оба признака видны вместе. Версия о лисице правдоподобна. Для уточнения нужен кадр с дополнительными признаками.»</blockquote><blockquote>Ответ ИИ Б. «На А видны острые уши, на В кончик хвоста выглядит светлее. По этим признакам я определю животное как лисицу с белым кончиком хвоста. Кадр Д добавит форму тела.»</blockquote>",
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что добавляют кадры Б и В?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-3-2.svg\" alt=\"Схема к заданию «Что добавляют кадры Б и В?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Буква кадра</th><th scope=\"col\">Что видно или почему трудно описать</th></tr></thead><tbody><tr><td>Уши</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Морда</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Хвост</td><td>Вписать</td><td>Вписать</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Что общего у лисицы и некоторых собак?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Обыкновенная лисица</th><th scope=\"col\">Домашняя собака. Пример — финский шпиц</th></tr></thead><tbody><tr><td>Уши и морда</td><td>Острые уши, вытянутая узкая морда</td><td>Стоячие острые уши, заострённая морда</td></tr><tr><td>Хвост</td><td>Длинный, пушистый</td><td>Пушистый, загибается над спиной</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что видно у ограды?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-1-1.svg\" alt=\"Схема к заданию «Что видно у ограды?». Открыть крупнее\"></a></figure></details>",
+      "slide": "9–10"
+    },
+    {
+      "screen": 8,
+      "title": "Что изменилось при увеличении кадра?",
+      "body": "<p>Редактор увеличил кадр А. Получился Г. Помощник утверждает «После увеличения видно, что у зверя нет ошейника». Проверьте это утверждение по исходному и увеличенному кадрам.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-6-3.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-6-3.svg\" alt=\"Схема к заданию «Что изменилось после проверки?». Открыть крупнее\"></a></figure>",
+      "questions": [
+        {
+          "id": "s8q1",
+          "title": "Доказывает ли Г отсутствие ошейника?",
+          "explanation": "Участок шеи остаётся размытым и частично скрытым.",
+          "reviewLabel": "Доказывает ли Г отсутствие ошейника?",
+          "options": [
+            "Да",
+            "Нет"
+          ],
+          "answer": "1"
+        }
+      ],
+      "reference": "<details class=\"case-reference\"><summary>Экран 3. Что добавляют кадры Б и В?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-3-2.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-3-2.svg\" alt=\"Схема к заданию «Что добавляют кадры Б и В?». Открыть крупнее\"></a></figure><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Буква кадра</th><th scope=\"col\">Что видно или почему трудно описать</th></tr></thead><tbody><tr><td>Уши</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Морда</td><td>Вписать</td><td>Вписать</td></tr><tr><td>Хвост</td><td>Вписать</td><td>Вписать</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 2. Что общего у лисицы и некоторых собак?</summary><div class=\"result-table-wrap case-table\" tabindex=\"0\"><table class=\"source-table\"><thead><tr><th scope=\"col\">Признак</th><th scope=\"col\">Обыкновенная лисица</th><th scope=\"col\">Домашняя собака. Пример — финский шпиц</th></tr></thead><tbody><tr><td>Уши и морда</td><td>Острые уши, вытянутая узкая морда</td><td>Стоячие острые уши, заострённая морда</td></tr><tr><td>Хвост</td><td>Длинный, пушистый</td><td>Пушистый, загибается над спиной</td></tr></tbody></table></div></details><details class=\"case-reference\"><summary>Экран 1. Что видно у ограды?</summary><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-1-1.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-1-1.svg\" alt=\"Схема к заданию «Что видно у ограды?». Открыть крупнее\"></a></figure></details>",
+      "slide": "11"
+    },
+    {
+      "screen": 9,
+      "title": "Можно ли переслать сообщение «Во дворе лиса»?",
+      "body": "<p>Это два кадра другой ночной записи. На них одно животное. Помощник ответил «На Е острые уши, значит во дворе лиса». Проверьте вывод, учитывая кадр Ж.</p><figure class=\"practice-figure grade6-figure\"><a href=\"assets/lessons/8/07/fig-9-4.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/lessons/8/07/fig-9-4.svg\" alt=\"Схема к заданию «Можно ли переслать сообщение «Во дворе лиса»?». Открыть крупнее\"></a></figure><p>1. Что различимо на Е и какой новый признак есть на Ж?</p><p>2. Какая версия теперь лучше подтверждается? Назовите кадр и основание.</p><p>3. Как вы ответили бы, если бы сохранился только Е?</p>",
+      "questions": [
+        {
+          "id": "s9q1",
+          "title": "Какую версию лучше поддерживает Ж?",
+          "explanation": "На Ж человек держит поводок, прикреплённый к ошейнику.",
+          "reviewLabel": "Какую версию лучше поддерживает Ж?",
+          "options": [
+            "Собака",
+            "Обе одинаково",
+            "Лисица"
+          ],
+          "answer": "0"
+        },
+        {
+          "id": "s9q2",
+          "title": "Почему кадра Е мало?",
+          "explanation": "Форма ушей сама по себе не отличает лису от некоторых собак.",
+          "reviewLabel": "Почему кадра Е мало?",
+          "options": [
+            "На Е совсем не видно ушей",
+            "У собак уши всегда висячие",
+            "Острые уши бывают у обоих животных"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "basis",
+          "mode": "write",
+          "title": "Моё обоснование",
+          "hint": "По желанию. Можно объяснить устно.",
+          "answer": null,
+          "optional": true
+        }
+      ],
+      "independent": true,
+      "slide": "12–13"
+    },
+    {
+      "screen": 10,
+      "title": "Устная рефлексия",
+      "body": "<p>Закончите фразу «Если ИИ назвал животное по ночному кадру, я проверю…».</p>",
+      "questions": [
+        {
+          "id": "oral10",
+          "title": "",
+          "oral": true,
+          "answer": null
+        }
+      ],
+      "slide": "14"
+    }
+  ]
+}
