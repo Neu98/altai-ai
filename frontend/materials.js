@@ -71,9 +71,25 @@
       controls.smaller.disabled = controls.fit.disabled = !pdf || zoom <= 1;
       get("output").textContent = pdf ? number + " / " + pdf.numPages : "…";
     }
-    function failed(message = status) {
-      message.hidden = false;
-      message.textContent = "Не удалось показать страницу. ";
+    let idle, delayed, stopped = false;
+    function clearWait() {
+      clearTimeout(idle);
+      clearTimeout(delayed);
+    }
+    function offer(message, error) {
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.textContent = "Повторить";
+      retry.onclick = () => {
+        dialog.addEventListener("close", () => { if(link.isConnected) openMaterial(link); }, {once:true});
+        dialog.close();
+      };
+      message.append(retry);
+      if ([403,404,410].includes(error?.status) || error?.name==="MissingPDFException") {
+        get(".reader-external").remove();
+        get(".material-download").remove();
+        return;
+      }
       const fallback = document.createElement("a");
       fallback.href = link.href;
       fallback.target = "_blank";
@@ -81,6 +97,33 @@
       fallback.textContent = "Открыть PDF в новой вкладке";
       message.append(fallback);
     }
+    function failed(message = status, error) {
+      clearWait();
+      message.hidden = false;
+      const missing = [403,404,410].includes(error?.status) || error?.name==="MissingPDFException";
+      message.textContent = missing ? "Файл недоступен. Сообщите администратору номер класса и занятия. " :
+        "Не удалось показать страницу. Проверьте соединение и повторите попытку. ";
+      offer(message,error);
+    }
+    const progress = document.createElement("span");
+    progress.textContent = status.textContent;
+    status.replaceChildren(progress);
+    function watch() {
+      clearTimeout(idle);
+      idle = setTimeout(() => {
+        if (!dialog.open || status.hidden) return;
+        stopped = true;
+        pages.forEach(release);
+        task?.destroy().catch(() => {});
+        failed();
+      }, 45000);
+    }
+    delayed = setTimeout(() => {
+      if (!dialog.open || status.hidden) return;
+      status.append(document.createElement("br"),"Загрузка занимает больше времени. Можно подождать или открыть файл отдельно. ");
+      offer(status);
+    }, 8000);
+    watch();
     // Keep the entire scroll range stable. Only nearby pages need a bitmap.
     function release(item) {
       item.pending = null;
@@ -121,7 +164,7 @@
         await job.promise;
         if (item.pending === token && item.render === job && dialog.open) {
           node.replaceChildren(canvas);
-          status.hidden = true;
+          if (item.index === number-1) { clearWait(); status.hidden = true; }
         }
       } catch (error) {
         if (error.name !== "RenderingCancelledException" && dialog.open && item.pending === token) {
@@ -129,7 +172,7 @@
           const message = document.createElement("p");
           message.setAttribute("role", "status");
           item.node.replaceChildren(message);
-          failed(message);
+          failed(message,error);
         }
       } finally {
         if (item.pending === token) item.pending = null;
@@ -251,6 +294,8 @@
       if (pages.length) resizeTimer = setTimeout(layout, 100);
     });
     dialog.addEventListener("close", () => {
+      stopped = true;
+      clearWait();
       cancelAnimationFrame(frame);
       observer.disconnect();
       clearTimeout(resizeTimer);
@@ -266,21 +311,25 @@
     observer.observe(stage);
     try {
       const library = await loadViewer();
-      if (!dialog.open) return;
+      if (stopped || !dialog.open) return;
+      watch();
       const base = new URL("assets/pdfjs/", document.baseURI).href;
       library.GlobalWorkerOptions.workerSrc = base + "pdf.worker.min.mjs";
       task = library.getDocument({url: link.href, standardFontDataUrl: base + "standard_fonts/", wasmUrl: base + "wasm/", isEvalSupported: false});
       let lastPercent = -1;
       task.onProgress = ({loaded, total}) => {
-        if (!dialog.open || status.hidden || !total) return;
+        if (stopped || !dialog.open || status.hidden) return;
+        watch();
+        if (!total) return;
         const percent = Math.min(100, Math.floor(loaded / total * 100));
         if (percent === lastPercent) return;
         lastPercent = percent;
-        status.textContent = percent >= 100 ? "Открываем первую страницу…" : `Загружаем документ… ${percent}%`;
+        progress.textContent = percent >= 100 ? "Открываем первую страницу…" : `Загружаем документ… ${percent}%`;
       };
       pdf = await task.promise;
+      if (stopped || !dialog.open) return;
       const first = await pdf.getPage(1);
-      if (!dialog.open) return;
+      if (stopped || !dialog.open) return;
       const initialView = first.getViewport({scale: 1});
       const fragment = document.createDocumentFragment();
       for (let index = 0; index < pdf.numPages; index++) {
@@ -292,8 +341,8 @@
       holder.append(fragment);
       // Do not wait for metadata of every later slide to show the first one.
       layout();
-    } catch {
-      if (dialog.open) failed();
+    } catch (error) {
+      if (!stopped && dialog.open) { stopped = true; failed(status,error); }
     }
   }
 })();

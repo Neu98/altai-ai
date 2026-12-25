@@ -50,9 +50,9 @@ h3 { font-family: var(--font-body); font-weight: 500; line-height: 1.3; }
 .quick-card:last-child { border: 0; }
 .quick-card strong { font-size: 16px; margin-bottom: 6px; }
 .quick-card .icon { background: var(--lime); color: var(--ink); }
-.quick-card:nth-child(2) .icon { background: var(--amber); }
-.quick-card:nth-child(3) .icon { background: var(--pink); }
-.quick-card:nth-child(4) .icon { background: var(--blue); color: white; }
+.quick-card:nth-of-type(2) .icon { background: var(--amber); }
+.quick-card:nth-of-type(3) .icon { background: var(--pink); }
+.quick-card:nth-of-type(4) .icon { background: var(--blue); color: white; }
 .section { margin-top: 48px; }
 .section-head { margin-bottom: 24px; }
 .class-choice-card { background: var(--class-color); color: #fff; box-shadow: none; border-radius: 18px; padding: 24px; min-height: 385px; }
@@ -439,4 +439,19 @@ html:has(#grade-info[open]) { overflow:hidden; }
 .class-choice-card:is([href="#class-6"],[href="#class-7"]) p {
   color:#fff;
   text-shadow:0 1px 2px #4511334d;
+}
+
+#portal-link[hidden],.lesson-card[hidden],#clear-search[hidden]{display:none}
+#portal-link{color:#5234b6}
+.guide-label{grid-column:1/-1;font:750 17px/1.35 Manrope,sans-serif;letter-spacing:normal;margin:0 0 2px 6px}
+.lesson-search{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.lesson-search input{font:500 16px Manrope,sans-serif;min-width:0;width:min(100%,405px);padding:11px 16px;border:1px solid #b9b1d0;border-radius:12px;background:white;color:var(--ink)}
+.lesson-search input:focus{outline:2px solid #7048e8;outline-offset:2px}
+#found-count{color:#514860;font-size:14px}
+.classes-grid .class-choice-card:is([href="#class-6"],[href="#class-7"]) p{color:#fff;text-shadow:none;background:#40133370;padding:10px 12px;border-radius:12px}
+.classes-grid .class-choice-card:is([href="#class-5"],[href="#class-8"]) p{padding:10px 0}
+@media(max-width:680px){
+ .site-header:has(#portal-link:not([hidden])){flex-wrap:wrap}
+ .site-header:has(#portal-link:not([hidden])) .top-nav{width:100%;justify-content:space-between;flex-wrap:wrap;gap:6px}
+ .site-header .top-nav a{font-size:13px}
 }

@@ -28,6 +28,7 @@ jobs:
           unzip -q "$RUNNER_TEMP/portal.zip" -d site
           echo "030c03f22eca536b6bcf13d753a543c29851f124ad1a683668a7995d6834ad6d  diagrams.zip" | sha256sum -c -
           unzip -qo diagrams.zip -d site
+          rm -f site/assets/lessons/{7,8}/*/scenario.docx
           cp -a frontend/. site/
           rm -f site/assets/logo-aictioko-white.png
           test -s site/assets/logo-aictioko.png
@@ -35,7 +36,10 @@ jobs:
             if [[ "$art" != */motif.svg ]]; then rm -f "${art%.svg}.png"; fi
           done
           test "$(find site/assets/lessons/{6,7,8} -name '*.svg' | wc -l)" -eq 324
-          test "$(find site -type f | wc -l)" -eq 1191
+          test "$(find site -type f | wc -l)" -eq 1158
+          test "$(find site -name presentation.pptx | wc -l)" -eq 102
+          test "$(find site -name scenario.docx | wc -l)" -eq 0
+          (cd site && sha256sum --quiet -c ../tests/site-v10.sha256)
           test "$(find site -name '*.pdf' | wc -l)" -eq 310
           test -s site/assets/course/program.pdf
           test -s site/assets/course/method.pdf

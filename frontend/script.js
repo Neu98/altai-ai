@@ -61,9 +61,9 @@ const grade5Lessons = [
       display: [
         {
           name: "Презентация",
-          description: "слайды к занятию в PDF",
-          href: "assets/lessons/5/01/presentation.pdf",
-          type: "PDF",
+          description: "Слайды к занятию",
+          href: "assets/lessons/5/01/presentation.pptx",
+          type: "PPTX",
         },
       ],
       children: [],
@@ -80,7 +80,7 @@ const grade5Lessons = [
   },
   {
     number: 2,
-    presentation: "assets/lessons/5/02/presentation.pdf",
+    presentation: "assets/lessons/5/02/presentation.pptx",
     scenario: "assets/lessons/5/02/scenario.pdf",
     about: 'Ученики исследуют возможности и ограничения искусственного интеллекта: сравнивают ответ помощника с источником, различают подтверждённые сведения, противоречия и недостаток данных.',
     skills: ['Проверить утверждение по источнику.', 'Найти сведения, которые подтверждают или опровергают ответ.', 'Признать, когда данных для вывода недостаточно.', 'Исправить ошибку, опираясь на источник.'],
@@ -94,7 +94,7 @@ const grade5Lessons = [
     number: 3,
     game: {name: "Исследовательский практикум", description: "Задания по ходу занятия и итоговая проверка", href: "research-practice.html?lesson=3", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/03/scenario.pdf",
-    presentation: "assets/lessons/5/03/presentation.pdf",
+    presentation: "assets/lessons/5/03/presentation.pptx",
     about: 'Ученики выполняют готовый алгоритм, подбирают правило по размеченным примерам, сохраняют первоначальный прогноз и уточняют правило после проверки.',
     skills: ['Выполнить действия в заданном порядке.', 'Подобрать правило по признакам и меткам.', 'Сравнить сохранённый прогноз с результатом.', 'Уточнить правило и проверить его на новых примерах.'],
     name: "Алгоритмы и машинное обучение. Основные этапы развития искусственного интеллекта",
@@ -105,7 +105,7 @@ const grade5Lessons = [
   {
     number: 4,
     scenario: "assets/lessons/5/04/scenario.pdf",
-    presentation: "assets/lessons/5/04/presentation.pdf",
+    presentation: "assets/lessons/5/04/presentation.pptx",
     game: {name: "Исследовательский практикум", description: "Рассуждение по таблице, проверка образца и уточнение своего текста", href: "research-practice.html?lesson=4", interactive: true, type: "ПРАКТИКУМ"},
     about: "Ученики составляют рассуждение по учебной таблице о растворении сахара, проверяют образец и уточняют собственный текст с сохранением первой версии.",
     skills: ["Подтвердить вывод числами и единицами.", "Сохранить условия сравнения.", "Найти ошибку по таблице.", "Указать границы вывода и обосновать исправление."],
@@ -118,7 +118,7 @@ const grade5Lessons = [
     number: 5,
     game: {name: "Исследовательский практикум", description: "Измерение листа по шкале и проверка работы с данными", href: "research-practice.html?lesson=5", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/05/scenario.pdf",
-    presentation: "assets/lessons/5/05/presentation.pdf",
+    presentation: "assets/lessons/5/05/presentation.pptx",
     name: "Человек и компьютер. Получение и обработка информации",
     theme: "Описание, измерение и представление данных",
     summary:
@@ -127,7 +127,7 @@ const grade5Lessons = [
   {
     number: 6,
     scenario: "assets/lessons/5/06/scenario.pdf",
-    presentation: "assets/lessons/5/06/presentation.pdf",
+    presentation: "assets/lessons/5/06/presentation.pptx",
     game: {name: "Исследовательский практикум", description: "План опыта, четыре наблюдения и проверка вывода", href: "research-practice.html?lesson=6", interactive: true, type: "ПРАКТИКУМ"},
     about: 'Ученики планируют сравнение двух условий в цифровой модели, фиксируют результаты повторных наблюдений и обосновывают вывод по данным.',
     skills: ['Изменить одно условие, сохранив остальные одинаковыми.', 'Прочитать время контрольного кадра и записать результат с единицей.', 'Различить «180 с» и «более 180 с».', 'Сохранить все результаты и сформулировать вывод в границах наблюдений.'],
@@ -139,7 +139,7 @@ const grade5Lessons = [
   {
     number: 7,
     scenario: "assets/lessons/5/07/scenario.pdf",
-    presentation: "assets/lessons/5/07/presentation.pdf",
+    presentation: "assets/lessons/5/07/presentation.pptx",
     game: {name: "Исследовательский практикум", description: "Правило по примерам, проверка прогнозов и исправление метки", href: "research-practice.html?lesson=7", interactive: true, type: "ПРАКТИКУМ"},
     about: 'Ученики различают признаки и метки, проверяют подписи учебных примеров, дополняют набор разными сочетаниями признаков и отделяют обучение от проверки.',
     skills: ['Различить описание признака и метку класса.', 'Исправить неверную метку по описанию и учебному критерию.', 'Подобрать примеры с недостающими сочетаниями признаков.', 'Выбрать новые данные для проверки и сравнить сохранённый ответ с меткой.'],
@@ -152,7 +152,7 @@ const grade5Lessons = [
     number: 8,
     game: {name: "Исследовательский практикум", description: "Таблица наблюдений, связь и причина, проверка прогноза", href: "research-practice.html?lesson=8", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/08/scenario.pdf",
-    presentation: "assets/lessons/5/08/presentation.pdf",
+    presentation: "assets/lessons/5/08/presentation.pptx",
     name: "Анализ данных наблюдений. Связь и причина",
     theme: "Таблица, причинное объяснение и границы прогноза",
     summary:
@@ -162,7 +162,7 @@ const grade5Lessons = [
     number: 9,
     game: {name: "Исследовательский практикум", description: "Проверка правок по таблице и итоговый текст", href: "research-practice.html?lesson=9", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/09/scenario.pdf",
-    presentation: "assets/lessons/5/09/presentation.pdf",
+    presentation: "assets/lessons/5/09/presentation.pptx",
     name: "Подготовка и уточнение текста по результатам исследования",
     theme: "Редактирование вывода по исходным данным",
     summary:
@@ -172,7 +172,7 @@ const grade5Lessons = [
     number: 10,
     game: {name: "Исследовательский практикум", description: "Подписи рисунков, сверка прогнозов и план проверки", href: "research-practice.html?lesson=10", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/10/scenario.pdf",
-    presentation: "assets/lessons/5/10/presentation.pdf",
+    presentation: "assets/lessons/5/10/presentation.pptx",
     about: "В архиве шесть изображений. Разберись, сколько за ними объектов, где ошибся условный распознаватель и как проверить причину.",
     skills: ['Проверить решение по исходным данным.', 'Обосновать исправление и границы вывода.'],
     name: "Компьютерное зрение и распознавание природных объектов",
@@ -184,7 +184,7 @@ const grade5Lessons = [
     number: 11,
     game: {name: "Исследовательский практикум", description: "Запрос, гипотеза и проверка ответа", href: "research-practice.html?lesson=11", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/11/scenario.pdf",
-    presentation: "assets/lessons/5/11/presentation.pdf",
+    presentation: "assets/lessons/5/11/presentation.pptx",
     name: "Языковая модель. Составление запроса и проверка ответа",
     theme: "Точный запрос, гипотеза и независимая проверка",
     summary:
@@ -194,7 +194,7 @@ const grade5Lessons = [
     number: 12,
     game: {name: "Исследовательский практикум", description: "Расшифровка, озвучивание и проверка источника", href: "research-practice.html?lesson=12", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/12/scenario.pdf",
-    presentation: "assets/lessons/5/12/presentation.pdf",
+    presentation: "assets/lessons/5/12/presentation.pptx",
     about: "В учебной расшифровке потерялся смысл. Проверь источник, подготовь точное озвучивание и разберись с просьбой из сообщения.",
     skills: ['Проверить решение по исходным данным.', 'Обосновать исправление и границы вывода.'],
     name: "Распознавание и синтез речи",
@@ -206,7 +206,7 @@ const grade5Lessons = [
     number: 13,
     game: {name: "Исследовательский практикум", description: "Показания датчиков и проверка цифровой модели", href: "research-practice.html?lesson=13", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/13/scenario.pdf",
-    presentation: "assets/lessons/5/13/presentation.pdf",
+    presentation: "assets/lessons/5/13/presentation.pptx",
     about: "Помоги обновить цифровую модель растения. Проверь приборы, обработай записи и реши, когда показанию нельзя доверять.",
     skills: ['Проверить решение по исходным данным.', 'Обосновать исправление и границы вывода.'],
     name: "Датчики и цифровая модель природного объекта",
@@ -218,7 +218,7 @@ const grade5Lessons = [
     number: 14,
     game: {name: "Исследовательский практикум", description: "Выбор проекта, гипотеза и план", href: "research-practice.html?lesson=14", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/14/scenario.pdf",
-    presentation: "assets/lessons/5/14/presentation.pdf",
+    presentation: "assets/lessons/5/14/presentation.pptx",
     name: "Искусственный интеллект в науке и образовании. Планирование проекта",
     theme: "Исследовательский вопрос, гипотеза и роль цифрового инструмента",
     summary:
@@ -228,7 +228,7 @@ const grade5Lessons = [
     number: 15,
     game: {name: "Исследовательский практикум", description: "Сбор данных по одному из двух проектов", href: "research-practice.html?lesson=15", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/15/scenario.pdf",
-    presentation: "assets/lessons/5/15/presentation.pdf",
+    presentation: "assets/lessons/5/15/presentation.pptx",
     name: "Учебно-исследовательский проект. Получение данных",
     theme: "Первичная таблица, источник и собственный вклад",
     summary:
@@ -238,7 +238,7 @@ const grade5Lessons = [
     number: 16,
     game: {name: "Исследовательский практикум", description: "Проверка результата и итоговый лист", href: "research-practice.html?lesson=16", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/16/scenario.pdf",
-    presentation: "assets/lessons/5/16/presentation.pdf",
+    presentation: "assets/lessons/5/16/presentation.pptx",
     name: "Учебно-исследовательский проект. Проверка результата и подготовка вывода",
     theme: "Проверка текста по данным и итоговый лист",
     summary:
@@ -248,7 +248,7 @@ const grade5Lessons = [
     number: 17,
     game: {name: "Исследовательский практикум", description: "Выступление, самостоятельная проверка и самооценка", href: "research-practice.html?lesson=17", interactive: true, type: "ПРАКТИКУМ"},
     scenario: "assets/lessons/5/17/scenario.pdf",
-    presentation: "assets/lessons/5/17/presentation.pdf",
+    presentation: "assets/lessons/5/17/presentation.pptx",
     name: "Представление результатов учебного исследования",
     theme: "Обоснование результата и итог курса",
     summary:
@@ -319,6 +319,7 @@ function renderHome() {
           </div>
         </div>
         <aside class="hero-aside" aria-label="Справки о курсе по классам">
+          <h2 class="guide-label">О программе каждого класса</h2>
           <button type="button" class="quick-card" data-grade-info="5" aria-haspopup="dialog" aria-controls="grade-info">
             <span class="icon" aria-hidden="true">5</span>
             <span><strong>5 класс: 17 часов</strong><span>ИИ в повседневной жизни, данные и проверка результата</span></span>
@@ -426,7 +427,7 @@ function renderClassPage(grade) {
   appRoot().innerHTML = `
     <div class="page" style="--class-color:${classColors[grade]}">
       <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <a href="#home">Главная</a><span>›</span><a href="#classes">Занятия по классам</a><span>›</span><span>${grade} класс</span>
+        <a href="#home">К началу курса</a><span>›</span><a href="#classes">Занятия по классам</a><span>›</span><span>${grade} класс</span>
       </nav>
       <section class="class-hero">
         <div>
@@ -435,7 +436,7 @@ function renderClassPage(grade) {
           <p class="lead">${data.description}</p>
           <div class="hero-meta">
             <span>${data.hours} ${data.hours === 17 ? "часов" : "часа"}</span>
-            <span>${data.status}</span>
+            
             ${data.topics.map((topic) => `<span>${topic}</span>`).join("")}
           </div>
         </div>
@@ -446,7 +447,12 @@ function renderClassPage(grade) {
         <div class="section-head">
           <div>
             <h2>Все занятия класса</h2>
-            <p>Откройте занятие, чтобы перейти к материалам урока, сценарию, презентации и дополнительным ресурсам.</p>
+            <p>Введите номер или часть названия занятия.</p>
+            <div class="lesson-search">
+              <input id="find-lesson" type="search" placeholder="Номер или название занятия" aria-label="Номер или название занятия" autocomplete="off">
+              <button type="button" class="btn ghost" id="clear-search" hidden>Сбросить</button>
+              <span role="status" id="found-count"></span>
+            </div>
           </div>
         </div>
         <div class="lessons-grid">
@@ -473,7 +479,7 @@ function renderLessonCard(lesson, index) {
   const title = lesson.name.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
   return `
     <a class="lesson-card ${available ? "is-available" : "is-development"}" href="#lesson-${lesson.grade}-${lesson.number}">
-      <img class="lesson-cover-art has-image" src="${lesson.cover}" width="1600" height="900" decoding="async" loading="${index < 4 ? "eager" : "lazy"}" alt="" />
+      <img class="lesson-cover-art has-image" ${index < eagerCount() ? "src" : "data-cover"}="${lesson.cover}" width="1600" height="900" decoding="async" loading="${index < eagerCount() ? "eager" : "lazy"}" alt="" />
       <span class="lesson-card-body">
         <span class="lesson-num">${numberLabel}</span>
         <strong class="lesson-title">${title}</strong>
@@ -612,7 +618,7 @@ function renderLessonPage(grade, number) {
   appRoot().innerHTML = `
     <div class="page" style="--class-color:${classColors[grade]}">
       <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <a href="#home">Главная</a><span>›</span><a href="#class-${grade}">${grade} класс</a><span>›</span><span>Занятие ${lesson.number}</span>
+        <a href="#home">К началу курса</a><span>›</span><a href="#class-${grade}">${grade} класс</a><span>›</span><span>Занятие ${lesson.number}</span>
       </nav>
       ${lessonHero(lesson, `<div class="hero-meta">
             <span>40 минут</span>
@@ -665,7 +671,7 @@ function renderDevelopmentLesson(grade, number, lesson) {
   appRoot().innerHTML = `
     <div class="page" style="--class-color:${classColors[grade] || classColors[5]}">
       <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <a href="#home">Главная</a><span>›</span><a href="#class-${grade}">${grade} класс</a><span>›</span><span>Занятие ${displayNumber}</span>
+        <a href="#home">К началу курса</a><span>›</span><a href="#class-${grade}">${grade} класс</a><span>›</span><span>Занятие ${displayNumber}</span>
       </nav>
       <section class="lesson-hero">
         <div>
@@ -691,7 +697,7 @@ function renderPartialLesson(grade, number, lesson) {
   const pending = (name, description) => ({ name, description, status: "В разработке" });
   appRoot().innerHTML = `
     <div class="page" style="--class-color:${classColors[grade]}">
-      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="#home">Главная</a><span>›</span><a href="#class-${grade}">${grade} класс</a><span>›</span><span>Занятие ${number}</span></nav>
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="#home">К началу курса</a><span>›</span><a href="#class-${grade}">${grade} класс</a><span>›</span><span>Занятие ${number}</span></nav>
       ${lessonHero(lesson)}
       ${lesson.skills?.length ? `<section class="section two-col">
         <article class="panel"><h2>О занятии</h2><p>${lesson.about || lesson.summary}</p></article>
@@ -699,7 +705,7 @@ function renderPartialLesson(grade, number, lesson) {
       </section>` : ""}
       <section class="section"><div class="section-head"><h2>Материалы занятия</h2></div><div class="materials-grid">
         ${materialGroup("Для педагога", lesson.materials?.teacher || [lesson.scenario ? {name:"Сценарий урока",description:"Подробный ход занятия для педагога",type:lesson.scenario.endsWith(".pdf") ? "PDF" : "DOCX",href:lesson.scenario} : pending("Сценарий урока", "Подробный ход занятия")])}
-        ${materialGroup("Для показа на уроке", lesson.materials?.display || [lesson.presentation ? {name:"Презентация",description:"Слайды к занятию",type:"PDF",href:lesson.presentation} : pending("Презентация", "Слайды к занятию")])}
+        ${materialGroup("Для показа на уроке", lesson.materials?.display || [lesson.presentation ? {name:"Презентация",description:"Слайды к занятию",type:"PPTX",href:lesson.presentation} : pending("Презентация", "Слайды к занятию")])}
         ${materialGroup("Для детей", lesson.materials?.children || [pending("Рабочие материалы", "Задания для самостоятельной работы")])}
         ${materialGroup("Исследовательский практикум", lesson.materials?.interactive || [lesson.game || pending("Исследовательский практикум", "Задания к занятию")])}
       </div></section>
@@ -733,26 +739,96 @@ function materialCard(item) {
       ${disabled
         ? `<span class="btn ghost is-disabled">${item.status || "В разработке"}</span>`
         : `<div class="material-actions">
-            <a class="btn ghost material-open" href="${preview}" target="_blank" rel="noopener" ${openPdf ? 'title="Открыть PDF в новой вкладке"' : 'aria-haspopup="dialog"'} aria-label="Открыть — ${name}">Открыть${openPdf ? " PDF" : ""}</a>
+            <a class="btn ghost material-open" href="${preview}" target="_blank" rel="noopener" ${openPdf ? 'title="Открыть PDF в новой вкладке"' : 'aria-haspopup="dialog"'} aria-label="Смотреть PDF — ${name}">Смотреть PDF</a>
             <a class="material-download" href="${item.href}" download="${download}" title="Скачать ${icon}" aria-label="Скачать ${icon} — ${name}">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>
-              </svg>
+              </svg><span>Скачать ${icon}</span>
             </a>
           </div>`}
     </div>
   `;
 }
 
+let coverObserver;
+function eagerCount() { return window.innerWidth < 681 ? 1 : window.innerWidth < 1100 ? 2 : 4; }
+function setupCatalog() {
+  const input = document.getElementById("find-lesson");
+  if (!input) return;
+  const clear = document.getElementById("clear-search");
+  const count = document.getElementById("found-count");
+  const cards = [...document.querySelectorAll(".lesson-card")];
+  const clean = s => s.toLowerCase().replaceAll("ё","е").trim();
+  function load(img) {
+    if (!img.dataset.cover) return;
+    img.loading = "eager";
+    img.src = img.dataset.cover;
+    delete img.dataset.cover;
+  }
+  if (window.IntersectionObserver) {
+    coverObserver = new IntersectionObserver((entries, observer) => {
+      for (const e of entries) if(e.isIntersecting) {
+        observer.unobserve(e.target);
+        load(e.target);
+      }
+    }, {rootMargin:"260px 0px"});
+  }
+  for(const img of document.querySelectorAll("img[data-cover]")) {
+    if (coverObserver) coverObserver.observe(img);
+    else load(img);
+  }
+  function filter() {
+    const term = clean(input.value);
+    const number = term.match(/^(?:занятие *|урок *|№ *)?([0-9]+)$/);
+    let shown = 0;
+    for(const card of cards) {
+      card.hidden = number ? Number(card.hash.split("-").pop()) !== Number(number[1])
+        : !clean(card.querySelector(".lesson-title").textContent+" "+card.querySelector("p").textContent).includes(term);
+      if(!card.hidden) shown++;
+    }
+    clear.hidden = !input.value;
+    count.textContent = !term ? "" : shown ? "Найдено " + shown + " из " + cards.length : "Ничего не найдено. Попробуйте другое слово или номер.";
+  }
+  input.oninput = filter;
+  clear.onclick = () => { input.value = ""; filter(); input.focus(); };
+  input.onkeydown = e => {
+    if(e.key === "Enter") {
+      const match = cards.filter(c=>!c.hidden);
+      if(match.length===1) match[0].click();
+    }
+  };
+}
+async function setupPortal() {
+  const link = document.getElementById("portal-link");
+  if (!link) return;
+  try {
+    const res = await fetch("portal.json",{cache:"no-cache"});
+    if (!res.ok) return;
+    const {home} = await res.json();
+    if (typeof home !== "string" || !home.trim()) return;
+    const url = new URL(home,location.href);
+    const here = new URL(".",location.href);
+    if (!["https:","http:"].includes(url.protocol) || url.href===here.href ||
+        url.href===new URL("index.html",here).href) return;
+    link.href=url.href;
+    link.hidden=false;
+  } catch { /* The course also works without the parent link. */ }
+}
+setupPortal();
 function route() {
+  coverObserver?.disconnect();
+  document.title = "Естественные науки и ИИ · Траектория 2030";
   const hash = window.location.hash.replace("#", "") || "home";
   const classMatch = hash.match(/^class-(5|6|7|8)$/);
   const lessonMatch = hash.match(/^lesson-(5|6|7|8)-(\d+)$/);
   if (classMatch) {
     renderClassPage(classMatch[1]);
+    setupCatalog();
+    document.title = classMatch[1] + " класс · Естественные науки и ИИ";
     window.scrollTo({ top: 0, behavior: "instant" });
   } else if (lessonMatch) {
     renderLessonPage(lessonMatch[1], Number(lessonMatch[2]));
+    document.title = lessonMatch[1] + " класс · Занятие " + Number(lessonMatch[2]) + " · Естественные науки и ИИ";
     window.scrollTo({ top: 0, behavior: "instant" });
   } else {
     renderHome();
