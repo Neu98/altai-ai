@@ -428,6 +428,7 @@ html:has(#grade-info[open]) { overflow:hidden; }
   font-weight:600;
   line-height:1.5;
   letter-spacing:normal;
+  padding:10px 0;
 }
 .classes-grid .class-choice-card .topic-list li {
   font-size:13px;
@@ -448,8 +449,6 @@ html:has(#grade-info[open]) { overflow:hidden; }
 .lesson-search input{font:500 16px Manrope,sans-serif;min-width:0;width:min(100%,405px);padding:11px 16px;border:1px solid #b9b1d0;border-radius:12px;background:white;color:var(--ink)}
 .lesson-search input:focus{outline:2px solid #7048e8;outline-offset:2px}
 #found-count{color:#514860;font-size:14px}
-.classes-grid .class-choice-card:is([href="#class-6"],[href="#class-7"]) p{color:#fff;text-shadow:none;background:#40133370;padding:10px 12px;border-radius:12px}
-.classes-grid .class-choice-card:is([href="#class-5"],[href="#class-8"]) p{padding:10px 0}
 @media(max-width:680px){
  .site-header:has(#portal-link:not([hidden])){flex-wrap:wrap}
  .site-header:has(#portal-link:not([hidden])) .top-nav{width:100%;justify-content:space-between;flex-wrap:wrap;gap:6px}
